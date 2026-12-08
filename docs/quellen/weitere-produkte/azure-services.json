@@ -1,0 +1,239 @@
+{
+  "source": "Excel MCS Cost Calculator, Blatt OC-License, Gruppe Azure Services; Preise nur durch die Marketplace-Crew änderbar",
+  "services": [
+    {
+      "id": "aoaas-basis-ohne-waas",
+      "name": "AOaaS Basis Service ohne WaaS",
+      "group": "Basis",
+      "einheit": "pro Tenant",
+      "preisProMonat": 800,
+      "bemerkung": "AOaaS-Variante",
+      "aoaasVariant": "ohneWaas"
+    },
+    {
+      "id": "aoaas-basis-mit-waas",
+      "name": "AOaaS Basis Service mit WaaS",
+      "group": "Basis",
+      "einheit": "pro Tenant",
+      "preisProMonat": 400,
+      "bemerkung": "AOaaS-Variante",
+      "aoaasVariant": "mitWaas"
+    },
+    {
+      "id": "landingzone",
+      "name": "Landingzone",
+      "group": "Basis",
+      "einheit": "pro Tenant",
+      "preisProMonat": null,
+      "bemerkung": "Preis auf Anfrage"
+    },
+    {
+      "id": "weitere-workloads",
+      "name": "Weitere Workloads",
+      "group": "Basis",
+      "einheit": "pro Tenant",
+      "preisProMonat": null,
+      "bemerkung": "Preis auf Anfrage"
+    },
+    {
+      "id": "virtueller-server",
+      "name": "Virtueller Server",
+      "group": "Basis",
+      "einheit": "pro Tenant",
+      "preisProMonat": null,
+      "bemerkung": "Preis auf Anfrage"
+    },
+    {
+      "id": "backup-azure-sql-mi",
+      "name": "Backup für Azure SQL Managed Instance",
+      "group": "Backup",
+      "einheit": "pro Instanz",
+      "preisProMonat": 105,
+      "bemerkung": ""
+    },
+    {
+      "id": "backup-datenbanken",
+      "name": "Backup für Datenbanken",
+      "group": "Backup",
+      "einheit": "pro Instanz",
+      "preisProMonat": 35,
+      "bemerkung": ""
+    },
+    {
+      "id": "backup-fileshares",
+      "name": "Backup für Fileshares",
+      "group": "Backup",
+      "einheit": "pro Instanz",
+      "preisProMonat": 35,
+      "bemerkung": ""
+    },
+    {
+      "id": "backup-blob-container",
+      "name": "Backup für Blob-Container",
+      "group": "Backup",
+      "einheit": "pro Instanz",
+      "preisProMonat": 35,
+      "bemerkung": ""
+    },
+    {
+      "id": "backup-vms",
+      "name": "Backup für virtuelle Maschinen",
+      "group": "Backup",
+      "einheit": "pro Instanz",
+      "preisProMonat": 35,
+      "bemerkung": ""
+    },
+    {
+      "id": "backup-sql-auf-vm",
+      "name": "Backup für SQL auf virtuelle Maschine",
+      "group": "Backup",
+      "einheit": "pro Instanz",
+      "preisProMonat": 35,
+      "bemerkung": ""
+    },
+    {
+      "id": "update-mgmt-vms",
+      "name": "Update Management für virtuelle Maschinen",
+      "group": "Update Management",
+      "einheit": "pro Instanz",
+      "preisProMonat": 45,
+      "bemerkung": ""
+    },
+    {
+      "id": "update-mgmt-hybrid-identity",
+      "name": "Update Management für hybrid Identity",
+      "group": "Update Management",
+      "einheit": "pauschal",
+      "preisProMonat": 90,
+      "bemerkung": ""
+    },
+    {
+      "id": "monitoring-app-services",
+      "name": "AOaaS Monitoring für App Services",
+      "group": "Monitoring",
+      "einheit": "pro Instanz",
+      "preisProMonat": 35,
+      "bemerkung": ""
+    },
+    {
+      "id": "monitoring-datenbanken",
+      "name": "AOaaS Monitoring für Datenbanken",
+      "group": "Monitoring",
+      "einheit": "pro Instanz",
+      "preisProMonat": 35,
+      "bemerkung": ""
+    },
+    {
+      "id": "monitoring-vms",
+      "name": "AOaaS Monitoring für virtuelle Maschinen",
+      "group": "Monitoring",
+      "einheit": "pro Instanz",
+      "preisProMonat": 45,
+      "bemerkung": ""
+    },
+    {
+      "id": "monitoring-nsg",
+      "name": "Monitoring für Network Security Groups",
+      "group": "Monitoring",
+      "einheit": "pro Tenant",
+      "preisProMonat": 90,
+      "bemerkung": ""
+    },
+    {
+      "id": "monitoring-vnet",
+      "name": "Monitoring für virtuelle Netzwerke",
+      "group": "Monitoring",
+      "einheit": "pro Tenant",
+      "preisProMonat": 90,
+      "bemerkung": ""
+    },
+    {
+      "id": "monitoring-hybrid-connectivity",
+      "name": "Monitoring Hybrid Connectivity",
+      "group": "Monitoring",
+      "einheit": "pro Tenant",
+      "preisProMonat": 80,
+      "bemerkung": ""
+    },
+    {
+      "id": "monitoring-hybrid-identity",
+      "name": "Monitoring Hybrid Identity",
+      "group": "Monitoring",
+      "einheit": "pro Tenant",
+      "preisProMonat": 115,
+      "bemerkung": ""
+    },
+    {
+      "id": "monitoring-sql-mi",
+      "name": "Monitoring für SQL Managed Instances",
+      "group": "Monitoring",
+      "einheit": "pauschal",
+      "preisProMonat": 150,
+      "bemerkung": ""
+    },
+    {
+      "id": "monitoring-regeln-mit-basis",
+      "name": "Benutzerdefinierte Monitoring Regeln, mit Basispaket",
+      "group": "Monitoring",
+      "einheit": "pro Regel",
+      "preisProMonat": 5,
+      "bemerkung": ""
+    },
+    {
+      "id": "monitoring-regeln-ohne-basis",
+      "name": "Benutzerdefinierte Monitoring Regeln, ohne Basispaket",
+      "group": "Monitoring",
+      "einheit": "pro Regel",
+      "preisProMonat": 25,
+      "bemerkung": ""
+    },
+    {
+      "id": "azure-firewall-managed",
+      "name": "Azure Firewall Managed Service",
+      "group": "Firewall/WAF",
+      "einheit": "pauschal",
+      "preisProMonat": 400,
+      "bemerkung": ""
+    },
+    {
+      "id": "azure-waf",
+      "name": "Azure Web Application Firewall",
+      "group": "Firewall/WAF",
+      "einheit": "pauschal",
+      "preisProMonat": 500,
+      "bemerkung": ""
+    },
+    {
+      "id": "avd-bis-99",
+      "name": "Azure Virtual Desktop bis 99 Concurrent User",
+      "group": "Virtual Desktop",
+      "einheit": "pro Single-Host",
+      "preisProMonat": 180,
+      "bemerkung": ""
+    },
+    {
+      "id": "avd-bis-149",
+      "name": "Azure Virtual Desktop bis 149 Concurrent User",
+      "group": "Virtual Desktop",
+      "einheit": "pro Single-Host",
+      "preisProMonat": 280,
+      "bemerkung": ""
+    },
+    {
+      "id": "avd-150-plus",
+      "name": "Azure Virtual Desktop 150+ Concurrent User",
+      "group": "Virtual Desktop",
+      "einheit": "pro Single-Host",
+      "preisProMonat": null,
+      "bemerkung": "Single-Host oder Host-Pool; Preis auf Anfrage"
+    },
+    {
+      "id": "windows-365-basis",
+      "name": "Desktop Virtualization (Windows 365) Basis Service",
+      "group": "Virtual Desktop",
+      "einheit": "pauschal",
+      "preisProMonat": 400,
+      "bemerkung": ""
+    }
+  ]
+}

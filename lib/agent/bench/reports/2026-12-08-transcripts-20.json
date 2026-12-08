@@ -1,0 +1,542 @@
+{
+  "ranAt": "2026-12-08T08:36:43.331Z",
+  "deployment": "mcs-agent",
+  "rounds": 1,
+  "promptHash": "86ed1ae7e61f",
+  "suite": "transcripts-20",
+  "caseCount": 20,
+  "endToEndPassed": 13,
+  "cases": [
+    {
+      "id": "tr-001",
+      "title": "That's why I'm all since it shows a pool for cop",
+      "tags": [
+        "petter",
+        "asr",
+        "userzahl",
+        "kein-katalog"
+      ],
+      "recognition": {
+        "pass": true,
+        "misses": []
+      },
+      "mapping": {
+        "pass": true,
+        "misses": []
+      },
+      "endToEnd": {
+        "pass": true,
+        "misses": []
+      },
+      "latencyMs": 3060,
+      "setIds": []
+    },
+    {
+      "id": "tr-020",
+      "title": "So. No. Genau. Dann, äh, dann hat man, hat man d",
+      "tags": [
+        "petter",
+        "asr",
+        "userzahl",
+        "kein-katalog"
+      ],
+      "recognition": {
+        "pass": true,
+        "misses": []
+      },
+      "mapping": {
+        "pass": true,
+        "misses": []
+      },
+      "endToEnd": {
+        "pass": true,
+        "misses": []
+      },
+      "latencyMs": 2839,
+      "setIds": []
+    },
+    {
+      "id": "tr-040",
+      "title": "Das passt mir. Ich melde mich. Es ist gut so. We",
+      "tags": [
+        "petter",
+        "asr",
+        "userzahl",
+        "kein-katalog"
+      ],
+      "recognition": {
+        "pass": true,
+        "misses": []
+      },
+      "mapping": {
+        "pass": true,
+        "misses": []
+      },
+      "endToEnd": {
+        "pass": true,
+        "misses": []
+      },
+      "latencyMs": 1959,
+      "setIds": []
+    },
+    {
+      "id": "tr-055",
+      "title": "Ja, also da hast du noch gar keine Sicht. Du has",
+      "tags": [
+        "petter",
+        "asr",
+        "userzahl",
+        "kein-katalog"
+      ],
+      "recognition": {
+        "pass": true,
+        "misses": []
+      },
+      "mapping": {
+        "pass": true,
+        "misses": []
+      },
+      "endToEnd": {
+        "pass": true,
+        "misses": []
+      },
+      "latencyMs": 2517,
+      "setIds": []
+    },
+    {
+      "id": "tr-065",
+      "title": "Genau. Dann könnten noch einen Rückzieher machen",
+      "tags": [
+        "petter",
+        "asr",
+        "userzahl",
+        "kein-katalog"
+      ],
+      "recognition": {
+        "pass": true,
+        "misses": []
+      },
+      "mapping": {
+        "pass": true,
+        "misses": []
+      },
+      "endToEnd": {
+        "pass": true,
+        "misses": []
+      },
+      "latencyMs": 2276,
+      "setIds": []
+    },
+    {
+      "id": "tr-071",
+      "title": "Ja. Mhm. Tenant einrichten, natürlich noch als e",
+      "tags": [
+        "loosli",
+        "asr",
+        "userzahl",
+        "kein-katalog",
+        "selbst"
+      ],
+      "recognition": {
+        "pass": false,
+        "misses": [
+          "«selber» fehlt bei dem, was nicht von uns kommt."
+        ]
+      },
+      "mapping": {
+        "pass": true,
+        "misses": []
+      },
+      "endToEnd": {
+        "pass": true,
+        "misses": []
+      },
+      "latencyMs": 9955,
+      "setIds": []
+    },
+    {
+      "id": "tr-072",
+      "title": "IT-Abteilungen. Das ist einerseits unsere zentra",
+      "tags": [
+        "loosli",
+        "asr",
+        "userzahl",
+        "kein-katalog"
+      ],
+      "recognition": {
+        "pass": true,
+        "misses": []
+      },
+      "mapping": {
+        "pass": true,
+        "misses": []
+      },
+      "endToEnd": {
+        "pass": true,
+        "misses": []
+      },
+      "latencyMs": 19511,
+      "setIds": []
+    },
+    {
+      "id": "tr-073",
+      "title": "Und Lizenz haben wir 54 und nein, recht relativ ",
+      "tags": [
+        "loosli",
+        "asr",
+        "userzahl",
+        "kein-katalog",
+        "npo"
+      ],
+      "recognition": {
+        "pass": false,
+        "misses": [
+          "Userzahl 750 statt leer."
+        ]
+      },
+      "mapping": {
+        "pass": true,
+        "misses": []
+      },
+      "endToEnd": {
+        "pass": false,
+        "misses": [
+          "Userzahl 750 statt leer."
+        ]
+      },
+      "latencyMs": 10536,
+      "setIds": []
+    },
+    {
+      "id": "tr-081",
+      "title": "Kann von der Wagner könnte aber auch drüber drüb",
+      "tags": [
+        "loosli",
+        "asr",
+        "userzahl",
+        "kein-katalog",
+        "backup"
+      ],
+      "recognition": {
+        "pass": true,
+        "misses": []
+      },
+      "mapping": {
+        "pass": true,
+        "misses": []
+      },
+      "endToEnd": {
+        "pass": true,
+        "misses": []
+      },
+      "latencyMs": 13480,
+      "setIds": []
+    },
+    {
+      "id": "tr-084",
+      "title": "So, weiter Gedanke. Gute Sache, ähm, sehr schwie",
+      "tags": [
+        "loosli",
+        "asr",
+        "userzahl",
+        "kein-katalog",
+        "stoerung"
+      ],
+      "recognition": {
+        "pass": true,
+        "misses": []
+      },
+      "mapping": {
+        "pass": true,
+        "misses": []
+      },
+      "endToEnd": {
+        "pass": true,
+        "misses": []
+      },
+      "latencyMs": 19614,
+      "setIds": []
+    },
+    {
+      "id": "tr-086",
+      "title": "Genau, also da geht's nicht rein, auch drauf dru",
+      "tags": [
+        "loosli",
+        "asr",
+        "userzahl",
+        "adsync"
+      ],
+      "recognition": {
+        "pass": false,
+        "misses": [
+          "Wunsch «Sync» nicht erkannt.",
+          "Incident-Wunsch «Störung» nicht erkannt."
+        ]
+      },
+      "mapping": {
+        "pass": true,
+        "misses": []
+      },
+      "endToEnd": {
+        "pass": false,
+        "misses": [
+          "monitoring-hybrid-identity-pro-tenant nicht gesetzt."
+        ]
+      },
+      "latencyMs": 9224,
+      "setIds": []
+    },
+    {
+      "id": "tr-090",
+      "title": "Nein, das geht echt drum, dass wir wissen, also ",
+      "tags": [
+        "loosli",
+        "asr",
+        "userzahl",
+        "kein-katalog"
+      ],
+      "recognition": {
+        "pass": false,
+        "misses": [
+          "Userzahl 450 statt 455."
+        ]
+      },
+      "mapping": {
+        "pass": true,
+        "misses": []
+      },
+      "endToEnd": {
+        "pass": false,
+        "misses": [
+          "Userzahl 450 statt 455.",
+          "luware-enterprise-routing zusätzlich gesetzt."
+        ]
+      },
+      "latencyMs": 18722,
+      "setIds": [
+        "luware-enterprise-routing"
+      ]
+    },
+    {
+      "id": "tr-100",
+      "title": "Mhm. Tenant einrichten, natürlich noch als erste",
+      "tags": [
+        "loosli",
+        "asr",
+        "userzahl",
+        "kein-katalog",
+        "selbst"
+      ],
+      "recognition": {
+        "pass": false,
+        "misses": [
+          "«selber» fehlt bei dem, was nicht von uns kommt."
+        ]
+      },
+      "mapping": {
+        "pass": true,
+        "misses": []
+      },
+      "endToEnd": {
+        "pass": false,
+        "misses": [
+          "intune-management zusätzlich gesetzt."
+        ]
+      },
+      "latencyMs": 14326,
+      "setIds": [
+        "intune-management"
+      ]
+    },
+    {
+      "id": "tr-105",
+      "title": "Genau, also dann läuft echt der Vertrag ab und p",
+      "tags": [
+        "loosli",
+        "asr",
+        "userzahl",
+        "kein-katalog",
+        "backup"
+      ],
+      "recognition": {
+        "pass": true,
+        "misses": []
+      },
+      "mapping": {
+        "pass": true,
+        "misses": []
+      },
+      "endToEnd": {
+        "pass": true,
+        "misses": []
+      },
+      "latencyMs": 14975,
+      "setIds": []
+    },
+    {
+      "id": "tr-108",
+      "title": "Mhm. Mhm. Nein, was noch eine andere Erfahrung i",
+      "tags": [
+        "loosli",
+        "asr",
+        "userzahl",
+        "adsync"
+      ],
+      "recognition": {
+        "pass": false,
+        "misses": [
+          "Incident-Wunsch «Störung» nicht erkannt."
+        ]
+      },
+      "mapping": {
+        "pass": true,
+        "misses": []
+      },
+      "endToEnd": {
+        "pass": true,
+        "misses": []
+      },
+      "latencyMs": 10998,
+      "setIds": [
+        "monitoring-hybrid-identity-pro-tenant"
+      ]
+    },
+    {
+      "id": "tr-116",
+      "title": "Ähm, am aktuell nicht. Kann sich ja immer ändern",
+      "tags": [
+        "loosli",
+        "asr",
+        "userzahl",
+        "kein-katalog",
+        "npo"
+      ],
+      "recognition": {
+        "pass": false,
+        "misses": [
+          "Userzahl 450 statt 455."
+        ]
+      },
+      "mapping": {
+        "pass": true,
+        "misses": []
+      },
+      "endToEnd": {
+        "pass": false,
+        "misses": [
+          "Userzahl 450 statt 455."
+        ]
+      },
+      "latencyMs": 13704,
+      "setIds": []
+    },
+    {
+      "id": "tr-121",
+      "title": "And nike it's colleague, who about the name metr",
+      "tags": [
+        "loosli",
+        "asr",
+        "userzahl",
+        "kein-katalog",
+        "selbst"
+      ],
+      "recognition": {
+        "pass": false,
+        "misses": [
+          "«selber» fehlt bei dem, was nicht von uns kommt."
+        ]
+      },
+      "mapping": {
+        "pass": true,
+        "misses": []
+      },
+      "endToEnd": {
+        "pass": true,
+        "misses": []
+      },
+      "latencyMs": 20362,
+      "setIds": []
+    },
+    {
+      "id": "tr-130",
+      "title": "Yeah. So, weiter Gedanke. Gute Sache, ähm, sehr ",
+      "tags": [
+        "loosli",
+        "asr",
+        "userzahl",
+        "kein-katalog",
+        "stoerung"
+      ],
+      "recognition": {
+        "pass": true,
+        "misses": []
+      },
+      "mapping": {
+        "pass": true,
+        "misses": []
+      },
+      "endToEnd": {
+        "pass": true,
+        "misses": []
+      },
+      "latencyMs": 8140,
+      "setIds": []
+    },
+    {
+      "id": "tr-132",
+      "title": "Mhm. Genau, also da geht's nicht rein, auch drau",
+      "tags": [
+        "loosli",
+        "asr",
+        "userzahl",
+        "adsync"
+      ],
+      "recognition": {
+        "pass": false,
+        "misses": [
+          "Wunsch «Sync» nicht erkannt."
+        ]
+      },
+      "mapping": {
+        "pass": true,
+        "misses": []
+      },
+      "endToEnd": {
+        "pass": false,
+        "misses": [
+          "monitoring-hybrid-identity-pro-tenant nicht gesetzt."
+        ]
+      },
+      "latencyMs": 21017,
+      "setIds": []
+    },
+    {
+      "id": "tr-136",
+      "title": "Lush, genau. Now, was it hier ono drop how is mo",
+      "tags": [
+        "loosli",
+        "asr",
+        "userzahl",
+        "kein-katalog"
+      ],
+      "recognition": {
+        "pass": false,
+        "misses": [
+          "Userzahl 450 statt 455."
+        ]
+      },
+      "mapping": {
+        "pass": true,
+        "misses": []
+      },
+      "endToEnd": {
+        "pass": false,
+        "misses": [
+          "Userzahl 450 statt 455."
+        ]
+      },
+      "latencyMs": 8807,
+      "setIds": []
+    }
+  ]
+}

@@ -1,8 +1,17 @@
 import { defineConfig } from "vite";
 import react from "@vitejs/plugin-react";
+import tailwindcss from "@tailwindcss/vite";
 import { copilotManagedRuntime } from "@microsoft/cmr-apps-vite-plugin";
+import { agentApiPlugin } from "./server/agent-plugin.ts";
 
-// https://vite.dev/config/
 export default defineConfig({
-  plugins: [react(), copilotManagedRuntime()],
+  plugins: [react(), tailwindcss(), copilotManagedRuntime(), agentApiPlugin()],
+  resolve: {
+    alias: {
+      "@": new URL("./", import.meta.url).pathname,
+    },
+  },
+  server: {
+    port: 3000,
+  },
 });

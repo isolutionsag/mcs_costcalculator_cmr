@@ -1,0 +1,90 @@
+FEHLT
+Intune Management
+Telefonie
+User Help Desk
+Advanced Business Hours
+Security Level
+Microsoft 365 F3 (mit Teams) ~ (NCE) Microsoft 365 F3
+Microsoft 365 Business Premium (mit Teams) ~ (NCE) Microsoft 365 Business Premium
+Microsoft 365 E3 (mit Teams) ~ (NCE) Microsoft 365 E3
+Microsoft 365 E5 (mit Teams) ~ (NCE) Microsoft 365 E5
+Microsoft Copilot for Microsoft 365 ~ (NCE) Microsoft Copilot for Microsoft 365 A3 and A5 (Education Faculty Pricing) (add-on) [RETIRED]
+Microsoft 365 Copilot Business ~ (NCE) Microsoft 365 Business Basic and Microsoft 365 Copilot Business
+Microsoft Defender Suite - Addon ~ (NCE) Microsoft Defender Suite
+Microsoft Defender Suite for Microsoft 365 Business Premium - Addon ~ (NCE) Microsoft 365 Business Premium
+Additional Sharepoint / Teams Storage / GB
+Microsoft Defender für Server-Plan 1
+Microsoft Defender für Server-Plan 2
+Cloud Backup Light für Microsoft 365 (3 Jahre Aufbewahrungszeit) ~ Cloud Backup Light für Microsoft 365
+Luware - Managed Service
+SEPPmail 7/24 Pikett
+EDR & XDR (Extended Detection & Response) Clients ~ XDR (Extended Detection & Response) Clients
+EDR & XDR (Extended Detection & Response) Server ~ XDR (Extended Detection & Response) Server
+Advanced Business Hours
+ahead Internet Lizenz (pro Monat)
+Letsignit Lizenzen - Basic
+Letsignit Lizenzen - Full
+AvePoint Fly SaaS Global Object Migration - Prepaid
+AvePoint FLY (Server) User based - Prepaid (Monthly Price - Yearly Upfront Payment)
+SEPPmail Lizenz pro User
+SCEPman Lizenzen pro User
+Luware - Contact Center Voice
+ASC - Compliance UC Recording
+ASC - Compliance Voice Recording
+ASC - Add-On Chat Recording
+ASC - Storage & Archiving - Storage 500 GB – GRS (Area2)
+ASC - Storage & Archiving - Storage 500 GB – LRS (Area1)
+ASC - Export (Storage 500 GB)
+AOaaS Basis Service ohne WaaS (pro Tenant)
+AOaaS Basis Service mit WaaS (pro Tenant)
+Backup für SQL auf virtuelle Maschine (pro Instanz)
+Benutzerdefinierte Monitoring Regeln (mit Basispaket) (pro Regel) ~ Benutzerdefinierte Monitoring Regel
+Landingzone (pro Tenant)
+Weitere Workloads (pro Tenant)
+Virtuellen Server (pro Tenant)
+Azure Virtual Desktop for Application Virtualization (150+ Concurrent User - Single-Host oder Host-Pool) ~ Azure Virtual Desktop for Application Virtualization
+Benutzerdefinierte Monitoring Regeln (ohne Basispaket) (pro Regel) ~ Benutzerdefinierte Monitoring Regel
+Azure Landingzone Consumption Costs
+VM Consumption Costs
+Workload Consumption Costs
+nach Aufwand
+Stundenpool bis 100
+Stundenpool bis 1000
+Inkl. INC
+Azure Infrastruktur Workshops
+Azure Aufbau Basisinfrastruktur
+Azure Aufbau Core Services
+Azure Aufbau Workloads
+Azure Workshop KnowHow Transfer
+Azure Betriebsübergabe
+WAF Workshop (Fixpreis)
+WAF IAC Deployment (Fixpreis)
+WAF Integration und Publishing
+WAF Exclusions
+WAF Bereitstellung Workbook
+WAF Schulung Kunde/Entwickler
+Firewall Workshop (Fixpreis)
+Firewall IAC Deployment (Fixpreis)
+AVD IAC Deployment (Fixpreis)
+NAT-Gateway IAC Deployment (Fixpreis)
+Cyber Defense Services (1–20 Mitarbeitende)
+Cyber Defense Services (21–50 Mitarbeitende)
+Cyber Defense Services (51–99 Mitarbeitende)
+Cyber Defense Services (100–199 Mitarbeitende)
+Cyber Defense Services (200–299 Mitarbeitende)
+Cyber Defense Services (300–399 Mitarbeitende)
+Cyber Defense Services (400–499 Mitarbeitende)
+Cyber Defense Services (500–799 Mitarbeitende)
+Cyber Defense Services (ab 800 Mitarbeitende)
+Custom Security
+Labeling & DLP
+Security Awareness & Training (##h StuKo)
+Security Assessments & Audit (##h StuKo)
+Endpoint Security ( ex. EDR) (Fixpreis)
+Identity Security (Fixpreis) ~ Cyber Defense - Identity Security (ITDR)
+Infrastructure & Cloud Security (Fixpreis)
+SOC onboarding (Fixpreis)
+
+MEHRDEUTIG
+Workplace as a Service -> Workplace as a Service (inkl. Support Level M) || Workplace as a Service (inkl. Support Level XS)
+Workplace as a Service (bis 20 User) -> Workplace as a Service (inkl. Support Level M) || Workplace as a Service (inkl. Support Level XS)

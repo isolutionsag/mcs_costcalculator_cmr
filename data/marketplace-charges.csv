@@ -1,0 +1,6 @@
+ServiceId,DisplayName,VendorDisplayName,PriceableItemId,PriceableItem,ChargeType,Currency,ProductNumber,MaterialNumber,PurchasePrice,SuggestedRetailPrice,CustomPrice
+svc-e3,Microsoft 365 E3 (mit Teams),Microsoft,pi-e3,Microsoft 365 E3 (mit Teams),Recurring,CHF,PN-E3,MAT-E3,30,35.32,34
+svc-luware,Luware - Managed Service,Luware,pi-luware-a,Luware Managed Service A,Recurring,CHF,PN-LUW-A,MAT-LUW-A,350,400,380
+svc-luware,Luware - Managed Service,Luware,pi-luware-b,Luware Managed Service B,Recurring,CHF,PN-LUW-B,MAT-LUW-B,360,420,400
+svc-sepp-1,SEPPmail - Managed Service,SEPPmail,pi-sepp-1,SEPPmail Managed,Recurring,CHF,PN-SEPP-1,MAT-SEPP-1,450,500,480
+svc-sepp-2,SEPPmail Managed Service,SEPPmail,pi-sepp-2,SEPPmail Managed 2,Recurring,CHF,PN-SEPP-2,MAT-SEPP-2,460,510,490

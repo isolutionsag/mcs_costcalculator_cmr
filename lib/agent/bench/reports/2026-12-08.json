@@ -1,0 +1,333 @@
+{
+  "ranAt": "2026-12-08T08:18:39.848Z",
+  "deployment": "mcs-agent",
+  "rounds": 1,
+  "promptHash": "86ed1ae7e61f",
+  "caseCount": 13,
+  "endToEndPassed": 9,
+  "cases": [
+    {
+      "id": "kurz-alias",
+      "title": "M365 betreiben",
+      "tags": [
+        "kurz"
+      ],
+      "recognition": {
+        "pass": true,
+        "misses": []
+      },
+      "mapping": {
+        "pass": true,
+        "misses": []
+      },
+      "endToEnd": {
+        "pass": true,
+        "misses": []
+      },
+      "latencyMs": 3013,
+      "setIds": [
+        "m365-management"
+      ]
+    },
+    {
+      "id": "userzahl-it-team",
+      "title": "IT-Team zählt nicht",
+      "tags": [
+        "userzahl"
+      ],
+      "recognition": {
+        "pass": false,
+        "misses": [
+          "Lizenzmodus profit statt leer."
+        ]
+      },
+      "mapping": {
+        "pass": true,
+        "misses": []
+      },
+      "endToEnd": {
+        "pass": false,
+        "misses": [
+          "Lizenzmodus profit statt leer."
+        ]
+      },
+      "latencyMs": 2539,
+      "setIds": [
+        "intune-management"
+      ]
+    },
+    {
+      "id": "userzahl-praktikanten",
+      "title": "Praktikanten ausgenommen",
+      "tags": [
+        "userzahl"
+      ],
+      "recognition": {
+        "pass": false,
+        "misses": [
+          "Userzahl 150 statt 130."
+        ]
+      },
+      "mapping": {
+        "pass": true,
+        "misses": []
+      },
+      "endToEnd": {
+        "pass": false,
+        "misses": [
+          "Userzahl 150 statt 130.",
+          "endpoint-management: Menge 150 statt 130."
+        ]
+      },
+      "latencyMs": 2461,
+      "setIds": [
+        "endpoint-management"
+      ]
+    },
+    {
+      "id": "tenant-nicht-userzahl",
+      "title": "Tenant ist nicht die Userzahl",
+      "tags": [
+        "userzahl"
+      ],
+      "recognition": {
+        "pass": false,
+        "misses": [
+          "Wunsch «AD Sync» nicht erkannt."
+        ]
+      },
+      "mapping": {
+        "pass": true,
+        "misses": []
+      },
+      "endToEnd": {
+        "pass": false,
+        "misses": [
+          "monitoring-hybrid-identity-pro-tenant nicht gesetzt."
+        ]
+      },
+      "latencyMs": 2431,
+      "setIds": []
+    },
+    {
+      "id": "intune-selbst",
+      "title": "Intune selbst betrieben",
+      "tags": [
+        "ausschluss"
+      ],
+      "recognition": {
+        "pass": true,
+        "misses": []
+      },
+      "mapping": {
+        "pass": true,
+        "misses": []
+      },
+      "endToEnd": {
+        "pass": true,
+        "misses": []
+      },
+      "latencyMs": 2879,
+      "setIds": [
+        "m365-management"
+      ]
+    },
+    {
+      "id": "incident-einzeln",
+      "title": "Incident nur beim Endpoint",
+      "tags": [
+        "incident"
+      ],
+      "recognition": {
+        "pass": true,
+        "misses": []
+      },
+      "mapping": {
+        "pass": true,
+        "misses": []
+      },
+      "endToEnd": {
+        "pass": true,
+        "misses": []
+      },
+      "latencyMs": 7409,
+      "setIds": [
+        "endpoint-management",
+        "m365-management"
+      ]
+    },
+    {
+      "id": "incident-ausser-telefonie",
+      "title": "Incident ausser Telefonie",
+      "tags": [
+        "incident"
+      ],
+      "recognition": {
+        "pass": true,
+        "misses": []
+      },
+      "mapping": {
+        "pass": true,
+        "misses": []
+      },
+      "endToEnd": {
+        "pass": true,
+        "misses": []
+      },
+      "latencyMs": 21667,
+      "setIds": [
+        "endpoint-management",
+        "telefonie"
+      ]
+    },
+    {
+      "id": "backup-offen",
+      "title": "Backup unentschieden",
+      "tags": [
+        "mehrdeutig"
+      ],
+      "recognition": {
+        "pass": true,
+        "misses": []
+      },
+      "mapping": {
+        "pass": false,
+        "misses": [
+          "cloud-backup-fuer-microsoft-365-unlimitierte-aufbewahrungszeit gesetzt, obwohl es wegbleiben soll.",
+          "cloud-backup-fuer-microsoft-365-unlimitierte-aufbewahrungszeit zusätzlich gesetzt.",
+          "Offener Punkt «backup» fehlt."
+        ]
+      },
+      "endToEnd": {
+        "pass": false,
+        "misses": [
+          "cloud-backup-fuer-microsoft-365-unlimitierte-aufbewahrungszeit gesetzt, obwohl es wegbleiben soll.",
+          "cloud-backup-fuer-microsoft-365-unlimitierte-aufbewahrungszeit zusätzlich gesetzt.",
+          "Offener Punkt «backup» fehlt."
+        ]
+      },
+      "latencyMs": 6883,
+      "setIds": [
+        "cloud-backup-fuer-microsoft-365-unlimitierte-aufbewahrungszeit"
+      ]
+    },
+    {
+      "id": "sap-unbekannt",
+      "title": "SAP nicht im Katalog",
+      "tags": [
+        "unbekannt"
+      ],
+      "recognition": {
+        "pass": true,
+        "misses": []
+      },
+      "mapping": {
+        "pass": true,
+        "misses": []
+      },
+      "endToEnd": {
+        "pass": true,
+        "misses": []
+      },
+      "latencyMs": 20298,
+      "setIds": [
+        "user-help-desk"
+      ]
+    },
+    {
+      "id": "security-npo",
+      "title": "Security Advanced und ISAE",
+      "tags": [
+        "auspraegung",
+        "npo"
+      ],
+      "recognition": {
+        "pass": true,
+        "misses": []
+      },
+      "mapping": {
+        "pass": true,
+        "misses": []
+      },
+      "endToEnd": {
+        "pass": true,
+        "misses": []
+      },
+      "latencyMs": 8745,
+      "setIds": [
+        "security-level",
+        "isae3402"
+      ]
+    },
+    {
+      "id": "platzhalter",
+      "title": "Platzhalter im Transkript",
+      "tags": [
+        "asr",
+        "kunde"
+      ],
+      "recognition": {
+        "pass": true,
+        "misses": []
+      },
+      "mapping": {
+        "pass": true,
+        "misses": []
+      },
+      "endToEnd": {
+        "pass": true,
+        "misses": []
+      },
+      "latencyMs": 18389,
+      "setIds": [
+        "endpoint-management"
+      ]
+    },
+    {
+      "id": "nur-oeffnungszeiten",
+      "title": "Nur Öffnungszeiten dazu",
+      "tags": [
+        "stand"
+      ],
+      "recognition": {
+        "pass": true,
+        "misses": []
+      },
+      "mapping": {
+        "pass": true,
+        "misses": []
+      },
+      "endToEnd": {
+        "pass": true,
+        "misses": []
+      },
+      "latencyMs": 11148,
+      "setIds": [
+        "advanced-business-hours"
+      ]
+    },
+    {
+      "id": "backup-light-partner",
+      "title": "Backup Light beim Partner",
+      "tags": [
+        "ausschluss"
+      ],
+      "recognition": {
+        "pass": true,
+        "misses": []
+      },
+      "mapping": {
+        "pass": true,
+        "misses": []
+      },
+      "endToEnd": {
+        "pass": true,
+        "misses": []
+      },
+      "latencyMs": 13065,
+      "setIds": [
+        "m365-management"
+      ]
+    }
+  ]
+}

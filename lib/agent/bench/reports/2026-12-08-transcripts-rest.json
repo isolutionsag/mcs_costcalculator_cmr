@@ -1,0 +1,3207 @@
+{
+  "ranAt": "2026-12-08T09:13:38.277Z",
+  "deployment": "mcs-agent",
+  "rounds": 1,
+  "promptHash": "86ed1ae7e61f",
+  "suite": "transcripts-rest",
+  "caseCount": 130,
+  "finished": 130,
+  "endToEndPassed": 112,
+  "cases": [
+    {
+      "id": "tr-002",
+      "title": "Das gibt es nicht bei der Energie, weil dort kan",
+      "tags": [
+        "petter",
+        "asr",
+        "userzahl",
+        "kein-katalog"
+      ],
+      "recognition": {
+        "pass": true,
+        "misses": []
+      },
+      "mapping": {
+        "pass": true,
+        "misses": []
+      },
+      "endToEnd": {
+        "pass": true,
+        "misses": []
+      },
+      "latencyMs": 3053,
+      "setIds": []
+    },
+    {
+      "id": "tr-003",
+      "title": "Die Sache IT, Cloud, Hardware, Software sind wir",
+      "tags": [
+        "petter",
+        "asr",
+        "userzahl",
+        "kein-katalog"
+      ],
+      "recognition": {
+        "pass": true,
+        "misses": []
+      },
+      "mapping": {
+        "pass": true,
+        "misses": []
+      },
+      "endToEnd": {
+        "pass": true,
+        "misses": []
+      },
+      "latencyMs": 2580,
+      "setIds": []
+    },
+    {
+      "id": "tr-004",
+      "title": "Quality Deutsch. Ich habe eigentlich fast noch n",
+      "tags": [
+        "petter",
+        "asr",
+        "userzahl",
+        "kein-katalog"
+      ],
+      "recognition": {
+        "pass": true,
+        "misses": []
+      },
+      "mapping": {
+        "pass": true,
+        "misses": []
+      },
+      "endToEnd": {
+        "pass": false,
+        "misses": [
+          "aoaas-pos-ct-az-11-waf-schulung-kunde-entwickler zusätzlich gesetzt."
+        ]
+      },
+      "latencyMs": 2580,
+      "setIds": [
+        "aoaas-pos-ct-az-11-waf-schulung-kunde-entwickler"
+      ]
+    },
+    {
+      "id": "tr-005",
+      "title": "Ich würde jetzt doch sagen, entweder ihr spart u",
+      "tags": [
+        "petter",
+        "asr",
+        "userzahl",
+        "kein-katalog"
+      ],
+      "recognition": {
+        "pass": true,
+        "misses": []
+      },
+      "mapping": {
+        "pass": true,
+        "misses": []
+      },
+      "endToEnd": {
+        "pass": true,
+        "misses": []
+      },
+      "latencyMs": 2318,
+      "setIds": []
+    },
+    {
+      "id": "tr-006",
+      "title": "OK. Und Gesundheitsdaten einfach. Ja, ja, die kö",
+      "tags": [
+        "petter",
+        "asr",
+        "userzahl",
+        "kein-katalog"
+      ],
+      "recognition": {
+        "pass": false,
+        "misses": [
+          "Userzahl 220 statt leer."
+        ]
+      },
+      "mapping": {
+        "pass": true,
+        "misses": []
+      },
+      "endToEnd": {
+        "pass": false,
+        "misses": [
+          "Userzahl 220 statt leer."
+        ]
+      },
+      "latencyMs": 2187,
+      "setIds": []
+    },
+    {
+      "id": "tr-007",
+      "title": "Wie viel Arbeitsstelle auf dem Computer kann ich",
+      "tags": [
+        "petter",
+        "asr",
+        "userzahl",
+        "kein-katalog"
+      ],
+      "recognition": {
+        "pass": false,
+        "misses": [
+          "Userzahl 120 statt leer."
+        ]
+      },
+      "mapping": {
+        "pass": true,
+        "misses": []
+      },
+      "endToEnd": {
+        "pass": false,
+        "misses": [
+          "Userzahl 120 statt leer."
+        ]
+      },
+      "latencyMs": 13544,
+      "setIds": []
+    },
+    {
+      "id": "tr-008",
+      "title": "Und aber meistens auch gezählten Arbeitsplatz sc",
+      "tags": [
+        "petter",
+        "asr",
+        "userzahl",
+        "kein-katalog"
+      ],
+      "recognition": {
+        "pass": false,
+        "misses": [
+          "Userzahl 120 statt leer."
+        ]
+      },
+      "mapping": {
+        "pass": true,
+        "misses": []
+      },
+      "endToEnd": {
+        "pass": false,
+        "misses": [
+          "Userzahl 120 statt leer."
+        ]
+      },
+      "latencyMs": 11139,
+      "setIds": []
+    },
+    {
+      "id": "tr-009",
+      "title": "Oder was mir Mist, was mir Mr. H. Also, wann ist",
+      "tags": [
+        "petter",
+        "asr",
+        "userzahl",
+        "kein-katalog"
+      ],
+      "recognition": {
+        "pass": true,
+        "misses": []
+      },
+      "mapping": {
+        "pass": true,
+        "misses": []
+      },
+      "endToEnd": {
+        "pass": true,
+        "misses": []
+      },
+      "latencyMs": 20543,
+      "setIds": []
+    },
+    {
+      "id": "tr-010",
+      "title": "Wo? Wo wo Kopierbar ist für die anderen oder als",
+      "tags": [
+        "petter",
+        "asr",
+        "userzahl",
+        "kein-katalog"
+      ],
+      "recognition": {
+        "pass": true,
+        "misses": []
+      },
+      "mapping": {
+        "pass": true,
+        "misses": []
+      },
+      "endToEnd": {
+        "pass": true,
+        "misses": []
+      },
+      "latencyMs": 8257,
+      "setIds": []
+    },
+    {
+      "id": "tr-011",
+      "title": "Wo sind sie veraltet? Das ist dann auch schön. O",
+      "tags": [
+        "petter",
+        "asr",
+        "userzahl",
+        "kein-katalog"
+      ],
+      "recognition": {
+        "pass": true,
+        "misses": []
+      },
+      "mapping": {
+        "pass": true,
+        "misses": []
+      },
+      "endToEnd": {
+        "pass": true,
+        "misses": []
+      },
+      "latencyMs": 20576,
+      "setIds": []
+    },
+    {
+      "id": "tr-012",
+      "title": "Ich, ich saubere, hohe Erwartungen will. Unsere ",
+      "tags": [
+        "petter",
+        "asr",
+        "userzahl",
+        "kein-katalog"
+      ],
+      "recognition": {
+        "pass": true,
+        "misses": []
+      },
+      "mapping": {
+        "pass": true,
+        "misses": []
+      },
+      "endToEnd": {
+        "pass": true,
+        "misses": []
+      },
+      "latencyMs": 7992,
+      "setIds": []
+    },
+    {
+      "id": "tr-013",
+      "title": "Ja, ja, ja. Ich hab jetzt mit 2 Unternehmen in K",
+      "tags": [
+        "petter",
+        "asr",
+        "userzahl",
+        "kein-katalog"
+      ],
+      "recognition": {
+        "pass": true,
+        "misses": []
+      },
+      "mapping": {
+        "pass": true,
+        "misses": []
+      },
+      "endToEnd": {
+        "pass": true,
+        "misses": []
+      },
+      "latencyMs": 19183,
+      "setIds": []
+    },
+    {
+      "id": "tr-014",
+      "title": "Ja, ja. Do. und zeige ein paar Beispiele. Dann k",
+      "tags": [
+        "petter",
+        "asr",
+        "userzahl",
+        "kein-katalog"
+      ],
+      "recognition": {
+        "pass": true,
+        "misses": []
+      },
+      "mapping": {
+        "pass": true,
+        "misses": []
+      },
+      "endToEnd": {
+        "pass": true,
+        "misses": []
+      },
+      "latencyMs": 13722,
+      "setIds": []
+    },
+    {
+      "id": "tr-015",
+      "title": "Und Sie wären dann der einzige Anbieter neben de",
+      "tags": [
+        "petter",
+        "asr",
+        "userzahl",
+        "kein-katalog"
+      ],
+      "recognition": {
+        "pass": true,
+        "misses": []
+      },
+      "mapping": {
+        "pass": true,
+        "misses": []
+      },
+      "endToEnd": {
+        "pass": true,
+        "misses": []
+      },
+      "latencyMs": 10359,
+      "setIds": []
+    },
+    {
+      "id": "tr-016",
+      "title": "Das ist das alles. Ja, das da treffen wir uns vo",
+      "tags": [
+        "petter",
+        "asr",
+        "userzahl",
+        "kein-katalog"
+      ],
+      "recognition": {
+        "pass": true,
+        "misses": []
+      },
+      "mapping": {
+        "pass": true,
+        "misses": []
+      },
+      "endToEnd": {
+        "pass": true,
+        "misses": []
+      },
+      "latencyMs": 19052,
+      "setIds": []
+    },
+    {
+      "id": "tr-017",
+      "title": "Oder und dann hat es doch noch einen Server und.",
+      "tags": [
+        "petter",
+        "asr",
+        "userzahl",
+        "kein-katalog"
+      ],
+      "recognition": {
+        "pass": true,
+        "misses": []
+      },
+      "mapping": {
+        "pass": true,
+        "misses": []
+      },
+      "endToEnd": {
+        "pass": true,
+        "misses": []
+      },
+      "latencyMs": 9518,
+      "setIds": []
+    },
+    {
+      "id": "tr-018",
+      "title": "Kann damit auf ne Bücher rede über günstigere mi",
+      "tags": [
+        "petter",
+        "asr",
+        "userzahl",
+        "kein-katalog"
+      ],
+      "recognition": {
+        "pass": true,
+        "misses": []
+      },
+      "mapping": {
+        "pass": true,
+        "misses": []
+      },
+      "endToEnd": {
+        "pass": true,
+        "misses": []
+      },
+      "latencyMs": 19996,
+      "setIds": []
+    },
+    {
+      "id": "tr-019",
+      "title": "Ja. What does the sheet? Es muss dann. Müssen wi",
+      "tags": [
+        "petter",
+        "asr",
+        "userzahl",
+        "kein-katalog"
+      ],
+      "recognition": {
+        "pass": true,
+        "misses": []
+      },
+      "mapping": {
+        "pass": true,
+        "misses": []
+      },
+      "endToEnd": {
+        "pass": true,
+        "misses": []
+      },
+      "latencyMs": 12754,
+      "setIds": []
+    },
+    {
+      "id": "tr-021",
+      "title": "Genau. Dann könnten noch einen Rückzieher machen",
+      "tags": [
+        "petter",
+        "asr",
+        "userzahl",
+        "kein-katalog"
+      ],
+      "recognition": {
+        "pass": true,
+        "misses": []
+      },
+      "mapping": {
+        "pass": true,
+        "misses": []
+      },
+      "endToEnd": {
+        "pass": true,
+        "misses": []
+      },
+      "latencyMs": 12190,
+      "setIds": []
+    },
+    {
+      "id": "tr-022",
+      "title": "Nein, bis dato nicht. War noch 2. Also, es ist, ",
+      "tags": [
+        "petter",
+        "asr",
+        "userzahl",
+        "kein-katalog"
+      ],
+      "recognition": {
+        "pass": true,
+        "misses": []
+      },
+      "mapping": {
+        "pass": true,
+        "misses": []
+      },
+      "endToEnd": {
+        "pass": true,
+        "misses": []
+      },
+      "latencyMs": 13198,
+      "setIds": []
+    },
+    {
+      "id": "tr-023",
+      "title": "aber freut mich, dass mir eine von Zweien sind. ",
+      "tags": [
+        "petter",
+        "asr",
+        "userzahl",
+        "kein-katalog"
+      ],
+      "recognition": {
+        "pass": true,
+        "misses": []
+      },
+      "mapping": {
+        "pass": true,
+        "misses": []
+      },
+      "endToEnd": {
+        "pass": true,
+        "misses": []
+      },
+      "latencyMs": 21914,
+      "setIds": []
+    },
+    {
+      "id": "tr-024",
+      "title": "Dass das interessante Pulkan werde. OK. Sehr gut",
+      "tags": [
+        "petter",
+        "asr",
+        "userzahl",
+        "kein-katalog"
+      ],
+      "recognition": {
+        "pass": true,
+        "misses": []
+      },
+      "mapping": {
+        "pass": true,
+        "misses": []
+      },
+      "endToEnd": {
+        "pass": true,
+        "misses": []
+      },
+      "latencyMs": 6622,
+      "setIds": []
+    },
+    {
+      "id": "tr-025",
+      "title": "Konkret aufräumen. Und dann haben wir mal eine N",
+      "tags": [
+        "petter",
+        "asr",
+        "userzahl",
+        "kein-katalog"
+      ],
+      "recognition": {
+        "pass": true,
+        "misses": []
+      },
+      "mapping": {
+        "pass": true,
+        "misses": []
+      },
+      "endToEnd": {
+        "pass": true,
+        "misses": []
+      },
+      "latencyMs": 20878,
+      "setIds": []
+    },
+    {
+      "id": "tr-026",
+      "title": "Das passt mir. Ich melde mich. Es ist gut so. We",
+      "tags": [
+        "petter",
+        "asr",
+        "userzahl",
+        "kein-katalog"
+      ],
+      "recognition": {
+        "pass": true,
+        "misses": []
+      },
+      "mapping": {
+        "pass": true,
+        "misses": []
+      },
+      "endToEnd": {
+        "pass": true,
+        "misses": []
+      },
+      "latencyMs": 8071,
+      "setIds": []
+    },
+    {
+      "id": "tr-027",
+      "title": "Das gibt es nicht bei der Energie, weil dort kan",
+      "tags": [
+        "petter",
+        "asr",
+        "userzahl",
+        "kein-katalog"
+      ],
+      "recognition": {
+        "pass": true,
+        "misses": []
+      },
+      "mapping": {
+        "pass": true,
+        "misses": []
+      },
+      "endToEnd": {
+        "pass": true,
+        "misses": []
+      },
+      "latencyMs": 18581,
+      "setIds": []
+    },
+    {
+      "id": "tr-028",
+      "title": "Wenn wir 100% bei Hisport spielen, ja. Pro User,",
+      "tags": [
+        "petter",
+        "asr",
+        "userzahl",
+        "kein-katalog"
+      ],
+      "recognition": {
+        "pass": true,
+        "misses": []
+      },
+      "mapping": {
+        "pass": true,
+        "misses": []
+      },
+      "endToEnd": {
+        "pass": true,
+        "misses": []
+      },
+      "latencyMs": 13157,
+      "setIds": []
+    },
+    {
+      "id": "tr-029",
+      "title": "Yep. Es gibt noch 23 andere, wo Sie sicher auch ",
+      "tags": [
+        "petter",
+        "asr",
+        "userzahl",
+        "kein-katalog"
+      ],
+      "recognition": {
+        "pass": true,
+        "misses": []
+      },
+      "mapping": {
+        "pass": true,
+        "misses": []
+      },
+      "endToEnd": {
+        "pass": true,
+        "misses": []
+      },
+      "latencyMs": 11518,
+      "setIds": []
+    },
+    {
+      "id": "tr-030",
+      "title": "grosse Sorge ist, wie geht man mit KI um? Die me",
+      "tags": [
+        "petter",
+        "asr",
+        "userzahl",
+        "kein-katalog"
+      ],
+      "recognition": {
+        "pass": true,
+        "misses": []
+      },
+      "mapping": {
+        "pass": true,
+        "misses": []
+      },
+      "endToEnd": {
+        "pass": true,
+        "misses": []
+      },
+      "latencyMs": 20373,
+      "setIds": []
+    },
+    {
+      "id": "tr-031",
+      "title": "Genau, was man als Erstes müsste, aber sicher ei",
+      "tags": [
+        "petter",
+        "asr",
+        "userzahl",
+        "kein-katalog"
+      ],
+      "recognition": {
+        "pass": true,
+        "misses": []
+      },
+      "mapping": {
+        "pass": true,
+        "misses": []
+      },
+      "endToEnd": {
+        "pass": true,
+        "misses": []
+      },
+      "latencyMs": 9943,
+      "setIds": []
+    },
+    {
+      "id": "tr-032",
+      "title": "Wo sind sie veraltet? Das ist dann auch schön. O",
+      "tags": [
+        "petter",
+        "asr",
+        "userzahl",
+        "kein-katalog"
+      ],
+      "recognition": {
+        "pass": true,
+        "misses": []
+      },
+      "mapping": {
+        "pass": true,
+        "misses": []
+      },
+      "endToEnd": {
+        "pass": true,
+        "misses": []
+      },
+      "latencyMs": 13284,
+      "setIds": []
+    },
+    {
+      "id": "tr-033",
+      "title": "Ich hab jetzt mit 2 Unternehmen in Kontakt, wo w",
+      "tags": [
+        "petter",
+        "asr",
+        "userzahl",
+        "kein-katalog"
+      ],
+      "recognition": {
+        "pass": true,
+        "misses": []
+      },
+      "mapping": {
+        "pass": true,
+        "misses": []
+      },
+      "endToEnd": {
+        "pass": true,
+        "misses": []
+      },
+      "latencyMs": 19008,
+      "setIds": []
+    },
+    {
+      "id": "tr-034",
+      "title": "Even even. Ja, wenn wir vielleicht auf vorgehen,",
+      "tags": [
+        "petter",
+        "asr",
+        "userzahl",
+        "kein-katalog"
+      ],
+      "recognition": {
+        "pass": true,
+        "misses": []
+      },
+      "mapping": {
+        "pass": true,
+        "misses": []
+      },
+      "endToEnd": {
+        "pass": true,
+        "misses": []
+      },
+      "latencyMs": 14896,
+      "setIds": []
+    },
+    {
+      "id": "tr-035",
+      "title": "Yo, genau, genau. Oder und dann hat es doch noch",
+      "tags": [
+        "petter",
+        "asr",
+        "userzahl",
+        "kein-katalog"
+      ],
+      "recognition": {
+        "pass": true,
+        "misses": []
+      },
+      "mapping": {
+        "pass": true,
+        "misses": []
+      },
+      "endToEnd": {
+        "pass": true,
+        "misses": []
+      },
+      "latencyMs": 9289,
+      "setIds": []
+    },
+    {
+      "id": "tr-036",
+      "title": "Genau. Und, und, und nur schon, wenn wir das, we",
+      "tags": [
+        "petter",
+        "asr",
+        "userzahl",
+        "kein-katalog"
+      ],
+      "recognition": {
+        "pass": true,
+        "misses": []
+      },
+      "mapping": {
+        "pass": true,
+        "misses": []
+      },
+      "endToEnd": {
+        "pass": true,
+        "misses": []
+      },
+      "latencyMs": 19451,
+      "setIds": []
+    },
+    {
+      "id": "tr-037",
+      "title": "Ja. What does the sheet? Es muss dann. Müssen wi",
+      "tags": [
+        "petter",
+        "asr",
+        "userzahl",
+        "kein-katalog"
+      ],
+      "recognition": {
+        "pass": true,
+        "misses": []
+      },
+      "mapping": {
+        "pass": true,
+        "misses": []
+      },
+      "endToEnd": {
+        "pass": false,
+        "misses": [
+          "aoaas-pos-ct-az-11-waf-schulung-kunde-entwickler zusätzlich gesetzt."
+        ]
+      },
+      "latencyMs": 12733,
+      "setIds": [
+        "aoaas-pos-ct-az-11-waf-schulung-kunde-entwickler"
+      ]
+    },
+    {
+      "id": "tr-038",
+      "title": "Dann könnten noch einen Rückzieher machen mit de",
+      "tags": [
+        "petter",
+        "asr",
+        "userzahl",
+        "kein-katalog"
+      ],
+      "recognition": {
+        "pass": true,
+        "misses": []
+      },
+      "mapping": {
+        "pass": true,
+        "misses": []
+      },
+      "endToEnd": {
+        "pass": true,
+        "misses": []
+      },
+      "latencyMs": 14283,
+      "setIds": []
+    },
+    {
+      "id": "tr-039",
+      "title": "Aber, aber, aber, du sagst, aber du sagst, also ",
+      "tags": [
+        "petter",
+        "asr",
+        "userzahl",
+        "kein-katalog"
+      ],
+      "recognition": {
+        "pass": true,
+        "misses": []
+      },
+      "mapping": {
+        "pass": true,
+        "misses": []
+      },
+      "endToEnd": {
+        "pass": true,
+        "misses": []
+      },
+      "latencyMs": 10527,
+      "setIds": []
+    },
+    {
+      "id": "tr-041",
+      "title": "deutlich tiefer. Und für die zwei Massnahmen zus",
+      "tags": [
+        "petter",
+        "asr",
+        "userzahl",
+        "kein-katalog"
+      ],
+      "recognition": {
+        "pass": false,
+        "misses": [
+          "Userzahl 4 statt leer."
+        ]
+      },
+      "mapping": {
+        "pass": true,
+        "misses": []
+      },
+      "endToEnd": {
+        "pass": false,
+        "misses": [
+          "Userzahl 4 statt leer."
+        ]
+      },
+      "latencyMs": 20355,
+      "setIds": []
+    },
+    {
+      "id": "tr-042",
+      "title": "Dann gab es dann plötzlich oder und Ökologie ist",
+      "tags": [
+        "petter",
+        "asr",
+        "userzahl",
+        "kein-katalog"
+      ],
+      "recognition": {
+        "pass": true,
+        "misses": []
+      },
+      "mapping": {
+        "pass": true,
+        "misses": []
+      },
+      "endToEnd": {
+        "pass": true,
+        "misses": []
+      },
+      "latencyMs": 9034,
+      "setIds": []
+    },
+    {
+      "id": "tr-043",
+      "title": "Wenn wir 100% bei Hisport spielen, ja. Pro User,",
+      "tags": [
+        "petter",
+        "asr",
+        "userzahl",
+        "kein-katalog"
+      ],
+      "recognition": {
+        "pass": true,
+        "misses": []
+      },
+      "mapping": {
+        "pass": true,
+        "misses": []
+      },
+      "endToEnd": {
+        "pass": true,
+        "misses": []
+      },
+      "latencyMs": 19720,
+      "setIds": []
+    },
+    {
+      "id": "tr-044",
+      "title": "Yep. Es gibt noch 23 andere, wo Sie sicher auch ",
+      "tags": [
+        "petter",
+        "asr",
+        "userzahl",
+        "kein-katalog"
+      ],
+      "recognition": {
+        "pass": true,
+        "misses": []
+      },
+      "mapping": {
+        "pass": true,
+        "misses": []
+      },
+      "endToEnd": {
+        "pass": true,
+        "misses": []
+      },
+      "latencyMs": 10357,
+      "setIds": []
+    },
+    {
+      "id": "tr-045",
+      "title": "Mhm. grosse Sorge ist, wie geht man mit KI um? D",
+      "tags": [
+        "petter",
+        "asr",
+        "userzahl",
+        "kein-katalog"
+      ],
+      "recognition": {
+        "pass": true,
+        "misses": []
+      },
+      "mapping": {
+        "pass": true,
+        "misses": []
+      },
+      "endToEnd": {
+        "pass": true,
+        "misses": []
+      },
+      "latencyMs": 18698,
+      "setIds": []
+    },
+    {
+      "id": "tr-046",
+      "title": "But. Oder haben Patienten da, da haben wir mit F",
+      "tags": [
+        "petter",
+        "asr",
+        "userzahl",
+        "kein-katalog"
+      ],
+      "recognition": {
+        "pass": false,
+        "misses": [
+          "Userzahl 220 statt leer."
+        ]
+      },
+      "mapping": {
+        "pass": true,
+        "misses": []
+      },
+      "endToEnd": {
+        "pass": false,
+        "misses": [
+          "Userzahl 220 statt leer."
+        ]
+      },
+      "latencyMs": 12199,
+      "setIds": []
+    },
+    {
+      "id": "tr-047",
+      "title": "Also, wenn die einen allgemeinen User gemacht fü",
+      "tags": [
+        "petter",
+        "asr",
+        "userzahl",
+        "kein-katalog"
+      ],
+      "recognition": {
+        "pass": false,
+        "misses": [
+          "Userzahl 120 statt leer."
+        ]
+      },
+      "mapping": {
+        "pass": true,
+        "misses": []
+      },
+      "endToEnd": {
+        "pass": false,
+        "misses": [
+          "Userzahl 120 statt leer."
+        ]
+      },
+      "latencyMs": 12579,
+      "setIds": []
+    },
+    {
+      "id": "tr-048",
+      "title": "Ja. Aber da hat Hilfspflege dabei und Putze Kipp",
+      "tags": [
+        "petter",
+        "asr",
+        "userzahl",
+        "kein-katalog"
+      ],
+      "recognition": {
+        "pass": false,
+        "misses": [
+          "Userzahl 20 statt leer."
+        ]
+      },
+      "mapping": {
+        "pass": true,
+        "misses": []
+      },
+      "endToEnd": {
+        "pass": false,
+        "misses": [
+          "Userzahl 20 statt leer."
+        ]
+      },
+      "latencyMs": 19957,
+      "setIds": []
+    },
+    {
+      "id": "tr-049",
+      "title": "Und aber meistens auch gezählten Arbeitsplatz sc",
+      "tags": [
+        "petter",
+        "asr",
+        "userzahl",
+        "kein-katalog"
+      ],
+      "recognition": {
+        "pass": false,
+        "misses": [
+          "Userzahl 120 statt leer."
+        ]
+      },
+      "mapping": {
+        "pass": true,
+        "misses": []
+      },
+      "endToEnd": {
+        "pass": false,
+        "misses": [
+          "Userzahl 120 statt leer."
+        ]
+      },
+      "latencyMs": 9173,
+      "setIds": []
+    },
+    {
+      "id": "tr-050",
+      "title": "Und geht's, geht's, gibt's Eis, 2 oder Handvoll ",
+      "tags": [
+        "petter",
+        "asr",
+        "userzahl",
+        "kein-katalog"
+      ],
+      "recognition": {
+        "pass": true,
+        "misses": []
+      },
+      "mapping": {
+        "pass": true,
+        "misses": []
+      },
+      "endToEnd": {
+        "pass": true,
+        "misses": []
+      },
+      "latencyMs": 18216,
+      "setIds": []
+    },
+    {
+      "id": "tr-051",
+      "title": "Oder was mir Mist, was mir Mr. H. Also, wann ist",
+      "tags": [
+        "petter",
+        "asr",
+        "userzahl",
+        "kein-katalog"
+      ],
+      "recognition": {
+        "pass": true,
+        "misses": []
+      },
+      "mapping": {
+        "pass": true,
+        "misses": []
+      },
+      "endToEnd": {
+        "pass": true,
+        "misses": []
+      },
+      "latencyMs": 13216,
+      "setIds": []
+    },
+    {
+      "id": "tr-052",
+      "title": "Wo wo Kopierbar ist für die anderen oder also kl",
+      "tags": [
+        "petter",
+        "asr",
+        "userzahl",
+        "kein-katalog"
+      ],
+      "recognition": {
+        "pass": true,
+        "misses": []
+      },
+      "mapping": {
+        "pass": true,
+        "misses": []
+      },
+      "endToEnd": {
+        "pass": true,
+        "misses": []
+      },
+      "latencyMs": 14835,
+      "setIds": []
+    },
+    {
+      "id": "tr-053",
+      "title": "Mhm. Und wenn es denn teurer ist als irgendwelch",
+      "tags": [
+        "petter",
+        "asr",
+        "userzahl",
+        "kein-katalog"
+      ],
+      "recognition": {
+        "pass": true,
+        "misses": []
+      },
+      "mapping": {
+        "pass": true,
+        "misses": []
+      },
+      "endToEnd": {
+        "pass": true,
+        "misses": []
+      },
+      "latencyMs": 10773,
+      "setIds": []
+    },
+    {
+      "id": "tr-054",
+      "title": "Yep. Also, mir hat jetzt, ich kann es jetzt einf",
+      "tags": [
+        "petter",
+        "asr",
+        "userzahl",
+        "kein-katalog"
+      ],
+      "recognition": {
+        "pass": true,
+        "misses": []
+      },
+      "mapping": {
+        "pass": true,
+        "misses": []
+      },
+      "endToEnd": {
+        "pass": true,
+        "misses": []
+      },
+      "latencyMs": 19311,
+      "setIds": []
+    },
+    {
+      "id": "tr-056",
+      "title": "Do. Wo im Prinzip würde umsteige nicht einfach e",
+      "tags": [
+        "petter",
+        "asr",
+        "userzahl",
+        "kein-katalog"
+      ],
+      "recognition": {
+        "pass": true,
+        "misses": []
+      },
+      "mapping": {
+        "pass": true,
+        "misses": []
+      },
+      "endToEnd": {
+        "pass": true,
+        "misses": []
+      },
+      "latencyMs": 14172,
+      "setIds": []
+    },
+    {
+      "id": "tr-057",
+      "title": "In. But. Mhm. Zum von der Umsetzerei und dann si",
+      "tags": [
+        "petter",
+        "asr",
+        "userzahl",
+        "kein-katalog"
+      ],
+      "recognition": {
+        "pass": true,
+        "misses": []
+      },
+      "mapping": {
+        "pass": true,
+        "misses": []
+      },
+      "endToEnd": {
+        "pass": true,
+        "misses": []
+      },
+      "latencyMs": 11870,
+      "setIds": []
+    },
+    {
+      "id": "tr-058",
+      "title": "Ja, Ja, also ich finde, ich finde es interessant",
+      "tags": [
+        "petter",
+        "asr",
+        "userzahl",
+        "kein-katalog"
+      ],
+      "recognition": {
+        "pass": true,
+        "misses": []
+      },
+      "mapping": {
+        "pass": true,
+        "misses": []
+      },
+      "endToEnd": {
+        "pass": true,
+        "misses": []
+      },
+      "latencyMs": 12859,
+      "setIds": []
+    },
+    {
+      "id": "tr-059",
+      "title": "Das ist das alles. Ja, das da treffen wir uns vo",
+      "tags": [
+        "petter",
+        "asr",
+        "userzahl",
+        "kein-katalog"
+      ],
+      "recognition": {
+        "pass": true,
+        "misses": []
+      },
+      "mapping": {
+        "pass": true,
+        "misses": []
+      },
+      "endToEnd": {
+        "pass": true,
+        "misses": []
+      },
+      "latencyMs": 19389,
+      "setIds": []
+    },
+    {
+      "id": "tr-060",
+      "title": "Yo, genau, genau. Oder und dann hat es doch noch",
+      "tags": [
+        "petter",
+        "asr",
+        "userzahl",
+        "kein-katalog"
+      ],
+      "recognition": {
+        "pass": true,
+        "misses": []
+      },
+      "mapping": {
+        "pass": true,
+        "misses": []
+      },
+      "endToEnd": {
+        "pass": true,
+        "misses": []
+      },
+      "latencyMs": 8885,
+      "setIds": []
+    },
+    {
+      "id": "tr-061",
+      "title": "Genau. Und, und, und nur schon, wenn wir das, we",
+      "tags": [
+        "petter",
+        "asr",
+        "userzahl",
+        "kein-katalog"
+      ],
+      "recognition": {
+        "pass": true,
+        "misses": []
+      },
+      "mapping": {
+        "pass": true,
+        "misses": []
+      },
+      "endToEnd": {
+        "pass": true,
+        "misses": []
+      },
+      "latencyMs": 21862,
+      "setIds": []
+    },
+    {
+      "id": "tr-062",
+      "title": "Yeah. Genau, genau, Fauser, was ich mir noch übe",
+      "tags": [
+        "petter",
+        "asr",
+        "userzahl",
+        "kein-katalog"
+      ],
+      "recognition": {
+        "pass": true,
+        "misses": []
+      },
+      "mapping": {
+        "pass": true,
+        "misses": []
+      },
+      "endToEnd": {
+        "pass": true,
+        "misses": []
+      },
+      "latencyMs": 7739,
+      "setIds": []
+    },
+    {
+      "id": "tr-063",
+      "title": "Ja. Also man braucht, man braucht die Entschuldi",
+      "tags": [
+        "petter",
+        "asr",
+        "userzahl",
+        "kein-katalog"
+      ],
+      "recognition": {
+        "pass": true,
+        "misses": []
+      },
+      "mapping": {
+        "pass": true,
+        "misses": []
+      },
+      "endToEnd": {
+        "pass": true,
+        "misses": []
+      },
+      "latencyMs": 20300,
+      "setIds": []
+    },
+    {
+      "id": "tr-064",
+      "title": "So. No. Genau. Dann, äh, dann hat man, hat man d",
+      "tags": [
+        "petter",
+        "asr",
+        "userzahl",
+        "kein-katalog"
+      ],
+      "recognition": {
+        "pass": true,
+        "misses": []
+      },
+      "mapping": {
+        "pass": true,
+        "misses": []
+      },
+      "endToEnd": {
+        "pass": true,
+        "misses": []
+      },
+      "latencyMs": 8906,
+      "setIds": []
+    },
+    {
+      "id": "tr-066",
+      "title": "Nein, bis dato nicht. War noch 2. Also, es ist, ",
+      "tags": [
+        "petter",
+        "asr",
+        "userzahl",
+        "kein-katalog"
+      ],
+      "recognition": {
+        "pass": true,
+        "misses": []
+      },
+      "mapping": {
+        "pass": true,
+        "misses": []
+      },
+      "endToEnd": {
+        "pass": true,
+        "misses": []
+      },
+      "latencyMs": 19274,
+      "setIds": []
+    },
+    {
+      "id": "tr-067",
+      "title": "Yep. Yeah. Genau. Ja, aber freut mich, dass mir ",
+      "tags": [
+        "petter",
+        "asr",
+        "userzahl",
+        "kein-katalog"
+      ],
+      "recognition": {
+        "pass": true,
+        "misses": []
+      },
+      "mapping": {
+        "pass": true,
+        "misses": []
+      },
+      "endToEnd": {
+        "pass": true,
+        "misses": []
+      },
+      "latencyMs": 9482,
+      "setIds": []
+    },
+    {
+      "id": "tr-068",
+      "title": "Ja, immer im eigene Interesse natürlich, sag ich",
+      "tags": [
+        "petter",
+        "asr",
+        "userzahl",
+        "kein-katalog"
+      ],
+      "recognition": {
+        "pass": true,
+        "misses": []
+      },
+      "mapping": {
+        "pass": true,
+        "misses": []
+      },
+      "endToEnd": {
+        "pass": true,
+        "misses": []
+      },
+      "latencyMs": 20672,
+      "setIds": []
+    },
+    {
+      "id": "tr-069",
+      "title": "Sehr gut, wie wie dürfen wir für Liebe, willst d",
+      "tags": [
+        "petter",
+        "asr",
+        "userzahl",
+        "kein-katalog"
+      ],
+      "recognition": {
+        "pass": true,
+        "misses": []
+      },
+      "mapping": {
+        "pass": true,
+        "misses": []
+      },
+      "endToEnd": {
+        "pass": true,
+        "misses": []
+      },
+      "latencyMs": 8071,
+      "setIds": []
+    },
+    {
+      "id": "tr-070",
+      "title": "Ja. Hello. Ja genau, du willst. Du bist ja dann ",
+      "tags": [
+        "petter",
+        "asr",
+        "userzahl",
+        "kein-katalog"
+      ],
+      "recognition": {
+        "pass": true,
+        "misses": []
+      },
+      "mapping": {
+        "pass": true,
+        "misses": []
+      },
+      "endToEnd": {
+        "pass": true,
+        "misses": []
+      },
+      "latencyMs": 14880,
+      "setIds": []
+    },
+    {
+      "id": "tr-074",
+      "title": "Genau, ähm, ja, soll ich dir noch etwas erzählen",
+      "tags": [
+        "loosli",
+        "asr",
+        "userzahl",
+        "kein-katalog"
+      ],
+      "recognition": {
+        "pass": true,
+        "misses": []
+      },
+      "mapping": {
+        "pass": true,
+        "misses": []
+      },
+      "endToEnd": {
+        "pass": true,
+        "misses": []
+      },
+      "latencyMs": 20272,
+      "setIds": []
+    },
+    {
+      "id": "tr-075",
+      "title": "Eigentlich vernünftig, genau da hier. Dass mir e",
+      "tags": [
+        "loosli",
+        "asr",
+        "userzahl",
+        "kein-katalog"
+      ],
+      "recognition": {
+        "pass": true,
+        "misses": []
+      },
+      "mapping": {
+        "pass": true,
+        "misses": []
+      },
+      "endToEnd": {
+        "pass": true,
+        "misses": []
+      },
+      "latencyMs": 8282,
+      "setIds": []
+    },
+    {
+      "id": "tr-076",
+      "title": "Korrekt, ja. Genau, und eben das IT-Team, wo du ",
+      "tags": [
+        "loosli",
+        "asr",
+        "userzahl",
+        "kein-katalog"
+      ],
+      "recognition": {
+        "pass": true,
+        "misses": []
+      },
+      "mapping": {
+        "pass": true,
+        "misses": []
+      },
+      "endToEnd": {
+        "pass": false,
+        "misses": [
+          "Userzahl 7 statt leer."
+        ]
+      },
+      "latencyMs": 21728,
+      "setIds": []
+    },
+    {
+      "id": "tr-077",
+      "title": "Mhm. Genau. Jo, ja, sehr gut und vielleicht zur ",
+      "tags": [
+        "loosli",
+        "asr",
+        "userzahl",
+        "kein-katalog"
+      ],
+      "recognition": {
+        "pass": true,
+        "misses": []
+      },
+      "mapping": {
+        "pass": true,
+        "misses": []
+      },
+      "endToEnd": {
+        "pass": true,
+        "misses": []
+      },
+      "latencyMs": 6455,
+      "setIds": []
+    },
+    {
+      "id": "tr-078",
+      "title": "So. Weiß, weiß gar nicht, OK. OK. denk mir, dass",
+      "tags": [
+        "loosli",
+        "asr",
+        "userzahl",
+        "kein-katalog"
+      ],
+      "recognition": {
+        "pass": true,
+        "misses": []
+      },
+      "mapping": {
+        "pass": true,
+        "misses": []
+      },
+      "endToEnd": {
+        "pass": true,
+        "misses": []
+      },
+      "latencyMs": 19943,
+      "setIds": []
+    },
+    {
+      "id": "tr-079",
+      "title": "Oh yeah. Dann hat er den Kontakt vielleicht scho",
+      "tags": [
+        "loosli",
+        "asr",
+        "userzahl",
+        "kein-katalog"
+      ],
+      "recognition": {
+        "pass": true,
+        "misses": []
+      },
+      "mapping": {
+        "pass": true,
+        "misses": []
+      },
+      "endToEnd": {
+        "pass": true,
+        "misses": []
+      },
+      "latencyMs": 9222,
+      "setIds": []
+    },
+    {
+      "id": "tr-080",
+      "title": "Nein, der Name ist persönlich nicht, dass du vom",
+      "tags": [
+        "loosli",
+        "asr",
+        "userzahl",
+        "kein-katalog"
+      ],
+      "recognition": {
+        "pass": true,
+        "misses": []
+      },
+      "mapping": {
+        "pass": true,
+        "misses": []
+      },
+      "endToEnd": {
+        "pass": true,
+        "misses": []
+      },
+      "latencyMs": 21352,
+      "setIds": []
+    },
+    {
+      "id": "tr-082",
+      "title": "Anpassed also, dass man nicht nur mal das Backup",
+      "tags": [
+        "loosli",
+        "asr",
+        "userzahl",
+        "kein-katalog"
+      ],
+      "recognition": {
+        "pass": true,
+        "misses": []
+      },
+      "mapping": {
+        "pass": true,
+        "misses": []
+      },
+      "endToEnd": {
+        "pass": true,
+        "misses": []
+      },
+      "latencyMs": 6735,
+      "setIds": []
+    },
+    {
+      "id": "tr-083",
+      "title": "Genau, er hat da. Weiß gar nicht, wie das hat. J",
+      "tags": [
+        "loosli",
+        "asr",
+        "userzahl",
+        "kein-katalog"
+      ],
+      "recognition": {
+        "pass": true,
+        "misses": []
+      },
+      "mapping": {
+        "pass": true,
+        "misses": []
+      },
+      "endToEnd": {
+        "pass": true,
+        "misses": []
+      },
+      "latencyMs": 19220,
+      "setIds": []
+    },
+    {
+      "id": "tr-085",
+      "title": "Polish. Wo nicht so nicht so kritisch ist. Das i",
+      "tags": [
+        "loosli",
+        "asr",
+        "userzahl",
+        "kein-katalog"
+      ],
+      "recognition": {
+        "pass": true,
+        "misses": []
+      },
+      "mapping": {
+        "pass": true,
+        "misses": []
+      },
+      "endToEnd": {
+        "pass": false,
+        "misses": [
+          "waas-mgmt-svc-nach-aufwand zusätzlich gesetzt."
+        ]
+      },
+      "latencyMs": 12756,
+      "setIds": [
+        "waas-mgmt-svc-nach-aufwand"
+      ]
+    },
+    {
+      "id": "tr-087",
+      "title": "No, no, no, no. Ah, das mit dem Test, dann doch ",
+      "tags": [
+        "loosli",
+        "asr",
+        "userzahl",
+        "kein-katalog"
+      ],
+      "recognition": {
+        "pass": true,
+        "misses": []
+      },
+      "mapping": {
+        "pass": true,
+        "misses": []
+      },
+      "endToEnd": {
+        "pass": true,
+        "misses": []
+      },
+      "latencyMs": 12522,
+      "setIds": []
+    },
+    {
+      "id": "tr-088",
+      "title": "Aber ja, es macht am meisten Sinn, wenn ich da h",
+      "tags": [
+        "loosli",
+        "asr",
+        "userzahl",
+        "kein-katalog"
+      ],
+      "recognition": {
+        "pass": true,
+        "misses": []
+      },
+      "mapping": {
+        "pass": true,
+        "misses": []
+      },
+      "endToEnd": {
+        "pass": true,
+        "misses": []
+      },
+      "latencyMs": 18577,
+      "setIds": []
+    },
+    {
+      "id": "tr-089",
+      "title": "Lush, genau. Now, was it hier ono drop how is mo",
+      "tags": [
+        "loosli",
+        "asr",
+        "userzahl",
+        "kein-katalog"
+      ],
+      "recognition": {
+        "pass": true,
+        "misses": []
+      },
+      "mapping": {
+        "pass": true,
+        "misses": []
+      },
+      "endToEnd": {
+        "pass": true,
+        "misses": []
+      },
+      "latencyMs": 13743,
+      "setIds": []
+    },
+    {
+      "id": "tr-091",
+      "title": "Das mit dem Lizenz ìberprìfung Lizenzverbrauch, ",
+      "tags": [
+        "loosli",
+        "asr",
+        "userzahl",
+        "kein-katalog"
+      ],
+      "recognition": {
+        "pass": true,
+        "misses": []
+      },
+      "mapping": {
+        "pass": true,
+        "misses": []
+      },
+      "endToEnd": {
+        "pass": true,
+        "misses": []
+      },
+      "latencyMs": 10376,
+      "setIds": []
+    },
+    {
+      "id": "tr-092",
+      "title": "Oh, das ist doch Lucia Vorträge. Mhm. Say good, ",
+      "tags": [
+        "loosli",
+        "asr",
+        "userzahl",
+        "kein-katalog"
+      ],
+      "recognition": {
+        "pass": true,
+        "misses": []
+      },
+      "mapping": {
+        "pass": true,
+        "misses": []
+      },
+      "endToEnd": {
+        "pass": true,
+        "misses": []
+      },
+      "latencyMs": 19340,
+      "setIds": []
+    },
+    {
+      "id": "tr-093",
+      "title": "Ja. Mhm. Ich betrieb Geier. Mhm, und was? Was mu",
+      "tags": [
+        "loosli",
+        "asr",
+        "userzahl",
+        "kein-katalog"
+      ],
+      "recognition": {
+        "pass": true,
+        "misses": []
+      },
+      "mapping": {
+        "pass": true,
+        "misses": []
+      },
+      "endToEnd": {
+        "pass": true,
+        "misses": []
+      },
+      "latencyMs": 15290,
+      "setIds": []
+    },
+    {
+      "id": "tr-094",
+      "title": "Wenn wir dann ja, wenn wir uns nächste Woche mal",
+      "tags": [
+        "loosli",
+        "asr",
+        "userzahl",
+        "kein-katalog"
+      ],
+      "recognition": {
+        "pass": true,
+        "misses": []
+      },
+      "mapping": {
+        "pass": true,
+        "misses": []
+      },
+      "endToEnd": {
+        "pass": true,
+        "misses": []
+      },
+      "latencyMs": 11298,
+      "setIds": []
+    },
+    {
+      "id": "tr-095",
+      "title": "Aber sie schreiben mir das mal und dann kann ich",
+      "tags": [
+        "loosli",
+        "asr",
+        "userzahl",
+        "kein-katalog"
+      ],
+      "recognition": {
+        "pass": true,
+        "misses": []
+      },
+      "mapping": {
+        "pass": true,
+        "misses": []
+      },
+      "endToEnd": {
+        "pass": true,
+        "misses": []
+      },
+      "latencyMs": 11618,
+      "setIds": []
+    },
+    {
+      "id": "tr-096",
+      "title": "Mhm. Danke, so eine gute Stunde, 6090 Minuten wä",
+      "tags": [
+        "loosli",
+        "asr",
+        "userzahl",
+        "kein-katalog"
+      ],
+      "recognition": {
+        "pass": true,
+        "misses": []
+      },
+      "mapping": {
+        "pass": true,
+        "misses": []
+      },
+      "endToEnd": {
+        "pass": true,
+        "misses": []
+      },
+      "latencyMs": 22885,
+      "setIds": []
+    },
+    {
+      "id": "tr-097",
+      "title": "Genau, geschwind bin später, was ich mache. Dank",
+      "tags": [
+        "loosli",
+        "asr",
+        "userzahl",
+        "kein-katalog"
+      ],
+      "recognition": {
+        "pass": true,
+        "misses": []
+      },
+      "mapping": {
+        "pass": true,
+        "misses": []
+      },
+      "endToEnd": {
+        "pass": true,
+        "misses": []
+      },
+      "latencyMs": 5880,
+      "setIds": []
+    },
+    {
+      "id": "tr-098",
+      "title": "Mama, Mama, Mama, also weißt du, wie würde dann ",
+      "tags": [
+        "loosli",
+        "asr",
+        "userzahl",
+        "kein-katalog"
+      ],
+      "recognition": {
+        "pass": true,
+        "misses": []
+      },
+      "mapping": {
+        "pass": true,
+        "misses": []
+      },
+      "endToEnd": {
+        "pass": true,
+        "misses": []
+      },
+      "latencyMs": 14723,
+      "setIds": []
+    },
+    {
+      "id": "tr-099",
+      "title": "Bist du, sind wir, haben wir, was haben die für ",
+      "tags": [
+        "loosli",
+        "asr",
+        "userzahl",
+        "kein-katalog"
+      ],
+      "recognition": {
+        "pass": true,
+        "misses": []
+      },
+      "mapping": {
+        "pass": true,
+        "misses": []
+      },
+      "endToEnd": {
+        "pass": true,
+        "misses": []
+      },
+      "latencyMs": 19313,
+      "setIds": []
+    },
+    {
+      "id": "tr-101",
+      "title": "Mhm. Ähm, mir zahlen auch noch Upgrade auf F5, b",
+      "tags": [
+        "loosli",
+        "asr",
+        "userzahl",
+        "kein-katalog"
+      ],
+      "recognition": {
+        "pass": false,
+        "misses": [
+          "Userzahl 750 statt leer."
+        ]
+      },
+      "mapping": {
+        "pass": true,
+        "misses": []
+      },
+      "endToEnd": {
+        "pass": false,
+        "misses": [
+          "Userzahl 750 statt leer."
+        ]
+      },
+      "latencyMs": 9487,
+      "setIds": []
+    },
+    {
+      "id": "tr-102",
+      "title": "Ja, über die, die die IT Teams, wie groß sind de",
+      "tags": [
+        "loosli",
+        "asr",
+        "userzahl",
+        "kein-katalog"
+      ],
+      "recognition": {
+        "pass": true,
+        "misses": []
+      },
+      "mapping": {
+        "pass": true,
+        "misses": []
+      },
+      "endToEnd": {
+        "pass": true,
+        "misses": []
+      },
+      "latencyMs": 21976,
+      "setIds": []
+    },
+    {
+      "id": "tr-103",
+      "title": "Jo, ja, sehr gut und vielleicht zur also, wenn i",
+      "tags": [
+        "loosli",
+        "asr",
+        "userzahl",
+        "kein-katalog"
+      ],
+      "recognition": {
+        "pass": true,
+        "misses": []
+      },
+      "mapping": {
+        "pass": true,
+        "misses": []
+      },
+      "endToEnd": {
+        "pass": true,
+        "misses": []
+      },
+      "latencyMs": 7066,
+      "setIds": []
+    },
+    {
+      "id": "tr-104",
+      "title": "Genau, ja, ja. Nein, also eher zum Beispiel, den",
+      "tags": [
+        "loosli",
+        "asr",
+        "userzahl",
+        "kein-katalog"
+      ],
+      "recognition": {
+        "pass": true,
+        "misses": []
+      },
+      "mapping": {
+        "pass": true,
+        "misses": []
+      },
+      "endToEnd": {
+        "pass": true,
+        "misses": []
+      },
+      "latencyMs": 19961,
+      "setIds": []
+    },
+    {
+      "id": "tr-106",
+      "title": "Yeah. So, weiter Gedanke. Gute Sache, ähm, sehr ",
+      "tags": [
+        "loosli",
+        "asr",
+        "userzahl",
+        "kein-katalog",
+        "stoerung"
+      ],
+      "recognition": {
+        "pass": true,
+        "misses": []
+      },
+      "mapping": {
+        "pass": true,
+        "misses": []
+      },
+      "endToEnd": {
+        "pass": true,
+        "misses": []
+      },
+      "latencyMs": 8297,
+      "setIds": []
+    },
+    {
+      "id": "tr-107",
+      "title": "Polish. Wo nicht so nicht so kritisch ist. Das i",
+      "tags": [
+        "loosli",
+        "asr",
+        "userzahl",
+        "kein-katalog"
+      ],
+      "recognition": {
+        "pass": true,
+        "misses": []
+      },
+      "mapping": {
+        "pass": true,
+        "misses": []
+      },
+      "endToEnd": {
+        "pass": true,
+        "misses": []
+      },
+      "latencyMs": 21193,
+      "setIds": []
+    },
+    {
+      "id": "tr-109",
+      "title": "Na, äh, Storage-Nutzung ist noch so eine Punkt, ",
+      "tags": [
+        "loosli",
+        "asr",
+        "userzahl",
+        "kein-katalog"
+      ],
+      "recognition": {
+        "pass": true,
+        "misses": []
+      },
+      "mapping": {
+        "pass": true,
+        "misses": []
+      },
+      "endToEnd": {
+        "pass": true,
+        "misses": []
+      },
+      "latencyMs": 8506,
+      "setIds": []
+    },
+    {
+      "id": "tr-110",
+      "title": "Ja, also besteuer richtig, da würde da gern das ",
+      "tags": [
+        "loosli",
+        "asr",
+        "userzahl",
+        "kein-katalog"
+      ],
+      "recognition": {
+        "pass": false,
+        "misses": [
+          "Userzahl 450 statt 455."
+        ]
+      },
+      "mapping": {
+        "pass": true,
+        "misses": []
+      },
+      "endToEnd": {
+        "pass": false,
+        "misses": [
+          "Userzahl 450 statt 455."
+        ]
+      },
+      "latencyMs": 19507,
+      "setIds": []
+    },
+    {
+      "id": "tr-111",
+      "title": "Mhm, mhm. Ähm, na, was auch noch kritisch ist. I",
+      "tags": [
+        "loosli",
+        "asr",
+        "userzahl",
+        "kein-katalog"
+      ],
+      "recognition": {
+        "pass": true,
+        "misses": []
+      },
+      "mapping": {
+        "pass": true,
+        "misses": []
+      },
+      "endToEnd": {
+        "pass": true,
+        "misses": []
+      },
+      "latencyMs": 9686,
+      "setIds": []
+    },
+    {
+      "id": "tr-112",
+      "title": "Ja. Mhm. Ich betrieb Geier. Mhm, und was? Was mu",
+      "tags": [
+        "loosli",
+        "asr",
+        "userzahl",
+        "kein-katalog"
+      ],
+      "recognition": {
+        "pass": true,
+        "misses": []
+      },
+      "mapping": {
+        "pass": true,
+        "misses": []
+      },
+      "endToEnd": {
+        "pass": true,
+        "misses": []
+      },
+      "latencyMs": 19981,
+      "setIds": []
+    },
+    {
+      "id": "tr-113",
+      "title": "Ist gut, ja, können wir machen. Dann hätte siche",
+      "tags": [
+        "loosli",
+        "asr",
+        "userzahl",
+        "kein-katalog"
+      ],
+      "recognition": {
+        "pass": true,
+        "misses": []
+      },
+      "mapping": {
+        "pass": true,
+        "misses": []
+      },
+      "endToEnd": {
+        "pass": true,
+        "misses": []
+      },
+      "latencyMs": 8166,
+      "setIds": []
+    },
+    {
+      "id": "tr-114",
+      "title": "Mama, Mama, Mama, also weißt du, wie würde dann ",
+      "tags": [
+        "loosli",
+        "asr",
+        "userzahl",
+        "kein-katalog"
+      ],
+      "recognition": {
+        "pass": true,
+        "misses": []
+      },
+      "mapping": {
+        "pass": true,
+        "misses": []
+      },
+      "endToEnd": {
+        "pass": true,
+        "misses": []
+      },
+      "latencyMs": 18810,
+      "setIds": []
+    },
+    {
+      "id": "tr-115",
+      "title": "Tenant einrichten, natürlich noch als erstes. Da",
+      "tags": [
+        "loosli",
+        "asr",
+        "userzahl",
+        "kein-katalog",
+        "selbst"
+      ],
+      "recognition": {
+        "pass": false,
+        "misses": [
+          "«selber» fehlt bei dem, was nicht von uns kommt."
+        ]
+      },
+      "mapping": {
+        "pass": true,
+        "misses": []
+      },
+      "endToEnd": {
+        "pass": true,
+        "misses": []
+      },
+      "latencyMs": 10097,
+      "setIds": []
+    },
+    {
+      "id": "tr-117",
+      "title": "Ähm, mir zahlen auch noch Upgrade auf F5, bezieh",
+      "tags": [
+        "loosli",
+        "asr",
+        "userzahl",
+        "kein-katalog"
+      ],
+      "recognition": {
+        "pass": false,
+        "misses": [
+          "Userzahl 750 statt leer."
+        ]
+      },
+      "mapping": {
+        "pass": true,
+        "misses": []
+      },
+      "endToEnd": {
+        "pass": false,
+        "misses": [
+          "Userzahl 750 statt leer."
+        ]
+      },
+      "latencyMs": 19634,
+      "setIds": []
+    },
+    {
+      "id": "tr-118",
+      "title": "Ja, genau. Aktuell mache ich das eigentlich alle",
+      "tags": [
+        "loosli",
+        "asr",
+        "userzahl",
+        "kein-katalog"
+      ],
+      "recognition": {
+        "pass": true,
+        "misses": []
+      },
+      "mapping": {
+        "pass": true,
+        "misses": []
+      },
+      "endToEnd": {
+        "pass": true,
+        "misses": []
+      },
+      "latencyMs": 12752,
+      "setIds": []
+    },
+    {
+      "id": "tr-119",
+      "title": "Jetzt, wenn der Button 3 Millimeter sich verschi",
+      "tags": [
+        "loosli",
+        "asr",
+        "userzahl",
+        "kein-katalog"
+      ],
+      "recognition": {
+        "pass": true,
+        "misses": []
+      },
+      "mapping": {
+        "pass": true,
+        "misses": []
+      },
+      "endToEnd": {
+        "pass": true,
+        "misses": []
+      },
+      "latencyMs": 14865,
+      "setIds": []
+    },
+    {
+      "id": "tr-120",
+      "title": "Korrekt, ja. Genau, und eben das IT-Team, wo du ",
+      "tags": [
+        "loosli",
+        "asr",
+        "userzahl",
+        "kein-katalog"
+      ],
+      "recognition": {
+        "pass": false,
+        "misses": [
+          "Userzahl 7 statt leer."
+        ]
+      },
+      "mapping": {
+        "pass": true,
+        "misses": []
+      },
+      "endToEnd": {
+        "pass": false,
+        "misses": [
+          "Userzahl 7 statt leer."
+        ]
+      },
+      "latencyMs": 10934,
+      "setIds": []
+    },
+    {
+      "id": "tr-122",
+      "title": "Ja, genau. Ja. Das heißt, sie kann nicht so dire",
+      "tags": [
+        "loosli",
+        "asr",
+        "userzahl",
+        "kein-katalog"
+      ],
+      "recognition": {
+        "pass": true,
+        "misses": []
+      },
+      "mapping": {
+        "pass": true,
+        "misses": []
+      },
+      "endToEnd": {
+        "pass": true,
+        "misses": []
+      },
+      "latencyMs": 21393,
+      "setIds": []
+    },
+    {
+      "id": "tr-123",
+      "title": "Eine andere IT-Leiter, damals oder leider Update",
+      "tags": [
+        "loosli",
+        "asr",
+        "userzahl",
+        "kein-katalog"
+      ],
+      "recognition": {
+        "pass": true,
+        "misses": []
+      },
+      "mapping": {
+        "pass": true,
+        "misses": []
+      },
+      "endToEnd": {
+        "pass": true,
+        "misses": []
+      },
+      "latencyMs": 7739,
+      "setIds": []
+    },
+    {
+      "id": "tr-124",
+      "title": "Genau, ja, ja. Nein, also eher zum Beispiel, den",
+      "tags": [
+        "loosli",
+        "asr",
+        "userzahl",
+        "kein-katalog"
+      ],
+      "recognition": {
+        "pass": true,
+        "misses": []
+      },
+      "mapping": {
+        "pass": true,
+        "misses": []
+      },
+      "endToEnd": {
+        "pass": true,
+        "misses": []
+      },
+      "latencyMs": 18590,
+      "setIds": []
+    },
+    {
+      "id": "tr-125",
+      "title": "Ja. Ah, super, super. Wo eben, dann, dann muss i",
+      "tags": [
+        "loosli",
+        "asr",
+        "userzahl",
+        "kein-katalog"
+      ],
+      "recognition": {
+        "pass": true,
+        "misses": []
+      },
+      "mapping": {
+        "pass": true,
+        "misses": []
+      },
+      "endToEnd": {
+        "pass": true,
+        "misses": []
+      },
+      "latencyMs": 10096,
+      "setIds": []
+    },
+    {
+      "id": "tr-126",
+      "title": "Kann von der Wagner könnte aber auch drüber drüb",
+      "tags": [
+        "loosli",
+        "asr",
+        "userzahl",
+        "kein-katalog",
+        "backup"
+      ],
+      "recognition": {
+        "pass": true,
+        "misses": []
+      },
+      "mapping": {
+        "pass": true,
+        "misses": []
+      },
+      "endToEnd": {
+        "pass": true,
+        "misses": []
+      },
+      "latencyMs": 19458,
+      "setIds": []
+    },
+    {
+      "id": "tr-127",
+      "title": "Ja. Anpassed also, dass man nicht nur mal das Ba",
+      "tags": [
+        "loosli",
+        "asr",
+        "userzahl",
+        "kein-katalog"
+      ],
+      "recognition": {
+        "pass": true,
+        "misses": []
+      },
+      "mapping": {
+        "pass": true,
+        "misses": []
+      },
+      "endToEnd": {
+        "pass": true,
+        "misses": []
+      },
+      "latencyMs": 9756,
+      "setIds": []
+    },
+    {
+      "id": "tr-128",
+      "title": "Link. Jo, Jo, wie viel hast du nachgefragt oder ",
+      "tags": [
+        "loosli",
+        "asr",
+        "userzahl",
+        "kein-katalog"
+      ],
+      "recognition": {
+        "pass": true,
+        "misses": []
+      },
+      "mapping": {
+        "pass": true,
+        "misses": []
+      },
+      "endToEnd": {
+        "pass": true,
+        "misses": []
+      },
+      "latencyMs": 14174,
+      "setIds": []
+    },
+    {
+      "id": "tr-129",
+      "title": "Überwachung. Genau, er hat da. Weiß gar nicht, w",
+      "tags": [
+        "loosli",
+        "asr",
+        "userzahl",
+        "kein-katalog"
+      ],
+      "recognition": {
+        "pass": true,
+        "misses": []
+      },
+      "mapping": {
+        "pass": true,
+        "misses": []
+      },
+      "endToEnd": {
+        "pass": true,
+        "misses": []
+      },
+      "latencyMs": 20233,
+      "setIds": []
+    },
+    {
+      "id": "tr-131",
+      "title": "No. Mhm. Polish. Wo nicht so nicht so kritisch i",
+      "tags": [
+        "loosli",
+        "asr",
+        "userzahl",
+        "kein-katalog"
+      ],
+      "recognition": {
+        "pass": true,
+        "misses": []
+      },
+      "mapping": {
+        "pass": true,
+        "misses": []
+      },
+      "endToEnd": {
+        "pass": true,
+        "misses": []
+      },
+      "latencyMs": 12979,
+      "setIds": []
+    },
+    {
+      "id": "tr-133",
+      "title": "Mhm. Nein, ist auch das, was wir schon besproche",
+      "tags": [
+        "loosli",
+        "asr",
+        "userzahl",
+        "kein-katalog"
+      ],
+      "recognition": {
+        "pass": true,
+        "misses": []
+      },
+      "mapping": {
+        "pass": true,
+        "misses": []
+      },
+      "endToEnd": {
+        "pass": true,
+        "misses": []
+      },
+      "latencyMs": 12316,
+      "setIds": []
+    },
+    {
+      "id": "tr-134",
+      "title": "Mhm. Ist auch Möglichkeit, dass Sie das Dokument",
+      "tags": [
+        "loosli",
+        "asr",
+        "userzahl",
+        "kein-katalog"
+      ],
+      "recognition": {
+        "pass": true,
+        "misses": []
+      },
+      "mapping": {
+        "pass": true,
+        "misses": []
+      },
+      "endToEnd": {
+        "pass": true,
+        "misses": []
+      },
+      "latencyMs": 11844,
+      "setIds": []
+    },
+    {
+      "id": "tr-135",
+      "title": "Aber ja, es macht am meisten Sinn, wenn ich da h",
+      "tags": [
+        "loosli",
+        "asr",
+        "userzahl",
+        "kein-katalog"
+      ],
+      "recognition": {
+        "pass": true,
+        "misses": []
+      },
+      "mapping": {
+        "pass": true,
+        "misses": []
+      },
+      "endToEnd": {
+        "pass": true,
+        "misses": []
+      },
+      "latencyMs": 22034,
+      "setIds": []
+    },
+    {
+      "id": "tr-137",
+      "title": "Nein, das geht echt drum, dass wir wissen, also ",
+      "tags": [
+        "loosli",
+        "asr",
+        "userzahl",
+        "kein-katalog"
+      ],
+      "recognition": {
+        "pass": false,
+        "misses": [
+          "Userzahl 450 statt 455."
+        ]
+      },
+      "mapping": {
+        "pass": true,
+        "misses": []
+      },
+      "endToEnd": {
+        "pass": false,
+        "misses": [
+          "Userzahl 450 statt 455."
+        ]
+      },
+      "latencyMs": 7705,
+      "setIds": []
+    },
+    {
+      "id": "tr-138",
+      "title": "Das mit dem Lizenz ìberprìfung Lizenzverbrauch, ",
+      "tags": [
+        "loosli",
+        "asr",
+        "userzahl",
+        "kein-katalog"
+      ],
+      "recognition": {
+        "pass": true,
+        "misses": []
+      },
+      "mapping": {
+        "pass": true,
+        "misses": []
+      },
+      "endToEnd": {
+        "pass": true,
+        "misses": []
+      },
+      "latencyMs": 19766,
+      "setIds": []
+    },
+    {
+      "id": "tr-139",
+      "title": "Oh, das ist doch Lucia Vorträge. Mhm. Say good, ",
+      "tags": [
+        "loosli",
+        "asr",
+        "userzahl",
+        "kein-katalog"
+      ],
+      "recognition": {
+        "pass": true,
+        "misses": []
+      },
+      "mapping": {
+        "pass": true,
+        "misses": []
+      },
+      "endToEnd": {
+        "pass": true,
+        "misses": []
+      },
+      "latencyMs": 9587,
+      "setIds": []
+    },
+    {
+      "id": "tr-140",
+      "title": "Ich betrieb Geier. Mhm, und was? Was muss oder w",
+      "tags": [
+        "loosli",
+        "asr",
+        "userzahl",
+        "kein-katalog"
+      ],
+      "recognition": {
+        "pass": true,
+        "misses": []
+      },
+      "mapping": {
+        "pass": true,
+        "misses": []
+      },
+      "endToEnd": {
+        "pass": false,
+        "misses": [
+          "waas-mgmt-svc-nach-aufwand zusätzlich gesetzt."
+        ]
+      },
+      "latencyMs": 19549,
+      "setIds": [
+        "waas-mgmt-svc-nach-aufwand"
+      ]
+    },
+    {
+      "id": "tr-141",
+      "title": "Mhm. Wenn wir dann ja, wenn wir uns nächste Woch",
+      "tags": [
+        "loosli",
+        "asr",
+        "userzahl",
+        "kein-katalog"
+      ],
+      "recognition": {
+        "pass": true,
+        "misses": []
+      },
+      "mapping": {
+        "pass": true,
+        "misses": []
+      },
+      "endToEnd": {
+        "pass": true,
+        "misses": []
+      },
+      "latencyMs": 12008,
+      "setIds": []
+    },
+    {
+      "id": "tr-142",
+      "title": "Dann hätte sicher der Bernhard, der ist echt. Ma",
+      "tags": [
+        "loosli",
+        "asr",
+        "userzahl",
+        "kein-katalog"
+      ],
+      "recognition": {
+        "pass": true,
+        "misses": []
+      },
+      "mapping": {
+        "pass": true,
+        "misses": []
+      },
+      "endToEnd": {
+        "pass": true,
+        "misses": []
+      },
+      "latencyMs": 10911,
+      "setIds": []
+    },
+    {
+      "id": "tr-143",
+      "title": "Aber sie schreiben mir das mal und dann kann ich",
+      "tags": [
+        "loosli",
+        "asr",
+        "userzahl",
+        "kein-katalog"
+      ],
+      "recognition": {
+        "pass": true,
+        "misses": []
+      },
+      "mapping": {
+        "pass": true,
+        "misses": []
+      },
+      "endToEnd": {
+        "pass": true,
+        "misses": []
+      },
+      "latencyMs": 21319,
+      "setIds": []
+    },
+    {
+      "id": "tr-144",
+      "title": "Mhm. Danke, so eine gute Stunde, 6090 Minuten wä",
+      "tags": [
+        "loosli",
+        "asr",
+        "userzahl",
+        "kein-katalog"
+      ],
+      "recognition": {
+        "pass": true,
+        "misses": []
+      },
+      "mapping": {
+        "pass": true,
+        "misses": []
+      },
+      "endToEnd": {
+        "pass": true,
+        "misses": []
+      },
+      "latencyMs": 7772,
+      "setIds": []
+    },
+    {
+      "id": "tr-145",
+      "title": "Mhm. Gut. Genau, geschwind bin später, was ich m",
+      "tags": [
+        "loosli",
+        "asr",
+        "userzahl",
+        "kein-katalog"
+      ],
+      "recognition": {
+        "pass": true,
+        "misses": []
+      },
+      "mapping": {
+        "pass": true,
+        "misses": []
+      },
+      "endToEnd": {
+        "pass": true,
+        "misses": []
+      },
+      "latencyMs": 20189,
+      "setIds": []
+    },
+    {
+      "id": "tr-146",
+      "title": "Genau, weiß auch nicht, wie sehr ihr seid, auch ",
+      "tags": [
+        "loosli",
+        "asr",
+        "userzahl",
+        "kein-katalog"
+      ],
+      "recognition": {
+        "pass": true,
+        "misses": []
+      },
+      "mapping": {
+        "pass": true,
+        "misses": []
+      },
+      "endToEnd": {
+        "pass": true,
+        "misses": []
+      },
+      "latencyMs": 13116,
+      "setIds": []
+    },
+    {
+      "id": "tr-147",
+      "title": "Mhm. Hä? Für die Spezialisten am Tisch und das k",
+      "tags": [
+        "loosli",
+        "asr",
+        "userzahl",
+        "kein-katalog"
+      ],
+      "recognition": {
+        "pass": true,
+        "misses": []
+      },
+      "mapping": {
+        "pass": true,
+        "misses": []
+      },
+      "endToEnd": {
+        "pass": true,
+        "misses": []
+      },
+      "latencyMs": 9625,
+      "setIds": []
+    },
+    {
+      "id": "tr-148",
+      "title": "Genau, sehr gut. Na super, dann nachher wäre ebe",
+      "tags": [
+        "loosli",
+        "asr",
+        "userzahl",
+        "kein-katalog"
+      ],
+      "recognition": {
+        "pass": true,
+        "misses": []
+      },
+      "mapping": {
+        "pass": true,
+        "misses": []
+      },
+      "endToEnd": {
+        "pass": true,
+        "misses": []
+      },
+      "latencyMs": 18992,
+      "setIds": []
+    },
+    {
+      "id": "tr-149",
+      "title": "Night, I'm, it's just not needs a fixe termin, g",
+      "tags": [
+        "loosli",
+        "asr",
+        "userzahl",
+        "kein-katalog"
+      ],
+      "recognition": {
+        "pass": true,
+        "misses": []
+      },
+      "mapping": {
+        "pass": true,
+        "misses": []
+      },
+      "endToEnd": {
+        "pass": true,
+        "misses": []
+      },
+      "latencyMs": 12325,
+      "setIds": []
+    },
+    {
+      "id": "tr-150",
+      "title": "Sehr gut, sehr gut. Ist von dir noch bis wichtig",
+      "tags": [
+        "loosli",
+        "asr",
+        "userzahl",
+        "kein-katalog"
+      ],
+      "recognition": {
+        "pass": true,
+        "misses": []
+      },
+      "mapping": {
+        "pass": true,
+        "misses": []
+      },
+      "endToEnd": {
+        "pass": true,
+        "misses": []
+      },
+      "latencyMs": 12094,
+      "setIds": []
+    }
+  ]
+}

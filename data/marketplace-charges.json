@@ -1,0 +1,95 @@
+[
+  {
+    "ServiceId": "svc-e3",
+    "DisplayName": "Microsoft 365 E3 (mit Teams)",
+    "VendorDisplayName": "Microsoft",
+    "Charges": [
+      {
+        "PriceableItemId": "pi-e3",
+        "PriceableItem": "Microsoft 365 E3 (mit Teams)",
+        "PriceableItemType": "License",
+        "ChargeType": "Recurring",
+        "Currency": "CHF",
+        "MaterialNumber": "MAT-E3",
+        "ProductNumber": "PN-E3",
+        "PurchasePrice": 30,
+        "SuggestedRetailPrice": 35.32,
+        "CustomPrice": 34,
+        "PreviousCustomPrice": 33
+      }
+    ]
+  },
+  {
+    "ServiceId": "svc-luware",
+    "DisplayName": "Luware - Managed Service",
+    "VendorDisplayName": "Luware",
+    "Charges": [
+      {
+        "PriceableItemId": "pi-luware-a",
+        "PriceableItem": "Luware Managed Service A",
+        "PriceableItemType": "Service",
+        "ChargeType": "Recurring",
+        "Currency": "CHF",
+        "MaterialNumber": "MAT-LUW-A",
+        "ProductNumber": "PN-LUW-A",
+        "PurchasePrice": 350,
+        "SuggestedRetailPrice": 400,
+        "CustomPrice": 380,
+        "PreviousCustomPrice": 380
+      },
+      {
+        "PriceableItemId": "pi-luware-b",
+        "PriceableItem": "Luware Managed Service B",
+        "PriceableItemType": "Service",
+        "ChargeType": "Recurring",
+        "Currency": "CHF",
+        "MaterialNumber": "MAT-LUW-B",
+        "ProductNumber": "PN-LUW-B",
+        "PurchasePrice": 360,
+        "SuggestedRetailPrice": 420,
+        "CustomPrice": 400,
+        "PreviousCustomPrice": 400
+      }
+    ]
+  },
+  {
+    "ServiceId": "svc-sepp-1",
+    "DisplayName": "SEPPmail - Managed Service",
+    "VendorDisplayName": "SEPPmail",
+    "Charges": [
+      {
+        "PriceableItemId": "pi-sepp-1",
+        "PriceableItem": "SEPPmail Managed",
+        "PriceableItemType": "Service",
+        "ChargeType": "Recurring",
+        "Currency": "CHF",
+        "MaterialNumber": "MAT-SEPP-1",
+        "ProductNumber": "PN-SEPP-1",
+        "PurchasePrice": 450,
+        "SuggestedRetailPrice": 500,
+        "CustomPrice": 480,
+        "PreviousCustomPrice": 480
+      }
+    ]
+  },
+  {
+    "ServiceId": "svc-sepp-2",
+    "DisplayName": "SEPPmail Managed Service",
+    "VendorDisplayName": "SEPPmail",
+    "Charges": [
+      {
+        "PriceableItemId": "pi-sepp-2",
+        "PriceableItem": "SEPPmail Managed 2",
+        "PriceableItemType": "Service",
+        "ChargeType": "Recurring",
+        "Currency": "CHF",
+        "MaterialNumber": "MAT-SEPP-2",
+        "ProductNumber": "PN-SEPP-2",
+        "PurchasePrice": 460,
+        "SuggestedRetailPrice": 510,
+        "CustomPrice": 490,
+        "PreviousCustomPrice": 490
+      }
+    ]
+  }
+]

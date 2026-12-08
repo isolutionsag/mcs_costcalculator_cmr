@@ -1,0 +1,956 @@
+{
+ "quelle": {
+  "datei": "MCS Cost Calculator.xlsx",
+  "blatt": "OC-License (ausgeblendet)",
+  "hinweis": "Preise dürfen laut Blatt ausschliesslich von der Marketplace-Crew angepasst werden. Preise in CHF, Einheit gemäss Name (meist pro User und Monat), nicht überall angegeben.",
+  "extrahiert": "2026-12-03"
+ },
+ "services": [
+  {
+   "id": "workplace-as-a-service",
+   "name": "Workplace as a Service",
+   "preis": 43,
+   "bemerkung": null,
+   "zeile": 8
+  },
+  {
+   "id": "workplace-as-a-service-bis-20-user",
+   "name": "Workplace as a Service (bis 20 User)",
+   "preis": 53,
+   "bemerkung": null,
+   "zeile": 9
+  },
+  {
+   "id": "support-level-s-inkl-1-stunde-pro-user-pro-jahr",
+   "name": "Support Level S (inkl. 1 Stunde pro User pro Jahr)",
+   "preis": 0,
+   "bemerkung": null,
+   "zeile": 10,
+   "preisOffen": true,
+   "entfaellt": "Support Level S/M/L/XL entfällt (in Incident Management enthalten)"
+  },
+  {
+   "id": "support-level-m-inkl-3-stunden-pro-user-pro-jahr",
+   "name": "Support Level M (inkl. 3 Stunden pro User pro Jahr)",
+   "preis": 30,
+   "bemerkung": null,
+   "zeile": 11,
+   "entfaellt": "Support Level S/M/L/XL entfällt (in Incident Management enthalten)"
+  },
+  {
+   "id": "support-level-l-inkl-5-stunden-pro-user-pro-jahr",
+   "name": "Support Level L (inkl. 5 Stunden pro User pro Jahr)",
+   "preis": 60,
+   "bemerkung": null,
+   "zeile": 12,
+   "entfaellt": "Support Level S/M/L/XL entfällt (in Incident Management enthalten)"
+  },
+  {
+   "id": "support-level-xl-inkl-10-stunden-pro-user-pro-jahr",
+   "name": "Support Level XL (inkl. 10 Stunden pro User pro Jahr)",
+   "preis": 125,
+   "bemerkung": null,
+   "zeile": 13,
+   "entfaellt": "Support Level S/M/L/XL entfällt (in Incident Management enthalten)"
+  },
+  {
+   "id": "workplace-as-a-service-online-user-inkl-0-5-stunden-pro-user-pro-jahr",
+   "name": "Workplace as a Service Online User (inkl. 0.5 Stunden pro User pro Jahr)",
+   "preis": 20,
+   "bemerkung": "Inkl. Support Level XS (0.5h pro User pro Jahr) - Als Addon für WaaS",
+   "zeile": 14
+  },
+  {
+   "id": "cloud-backup-fuer-microsoft-365-unlimitierte-aufbewahrungszeit",
+   "name": "Cloud Backup für Microsoft 365 (unlimitierte Aufbewahrungszeit)",
+   "preis": 10,
+   "bemerkung": null,
+   "zeile": 15
+  },
+  {
+   "id": "cloud-backup-light-fuer-microsoft-365-3-jahre-aufbewahrungszeit",
+   "name": "Cloud Backup Light für Microsoft 365 (3 Jahre Aufbewahrungszeit)",
+   "preis": 7,
+   "bemerkung": null,
+   "zeile": 16
+  },
+  {
+   "id": "luware-managed-service",
+   "name": "Luware - Managed Service",
+   "preis": 400,
+   "bemerkung": null,
+   "zeile": 17
+  },
+  {
+   "id": "scepman-managed-service",
+   "name": "SCEPman - Managed Service",
+   "preis": 400,
+   "bemerkung": null,
+   "zeile": 18
+  },
+  {
+   "id": "seppmail-7-24-pikett",
+   "name": "SEPPmail 7/24 Pikett",
+   "preis": 1000,
+   "bemerkung": null,
+   "zeile": 19
+  },
+  {
+   "id": "seppmail-managed-service",
+   "name": "SEPPmail - Managed Service",
+   "preis": 500,
+   "bemerkung": null,
+   "zeile": 20
+  },
+  {
+   "id": "edr-endpoint-detection-und-response-clients",
+   "name": "EDR (Endpoint Detection & Response) Clients",
+   "preis": 18,
+   "bemerkung": "ACHTUNG: benötigte Security Lizenzen müssen hinterlegt werden",
+   "zeile": 21
+  },
+  {
+   "id": "edr-endpoint-detection-und-response-server",
+   "name": "EDR (Endpoint Detection & Response) Server",
+   "preis": 18,
+   "bemerkung": "ACHTUNG: benötigte Security Lizenzen müssen hinterlegt werden",
+   "zeile": 22
+  },
+  {
+   "id": "edr-und-xdr-extended-detection-und-response-clients",
+   "name": "EDR & XDR (Extended Detection & Response) Clients",
+   "preis": 28,
+   "bemerkung": "ACHTUNG: benötigte Security Lizenzen müssen hinterlegt werden",
+   "zeile": 23
+  },
+  {
+   "id": "edr-und-xdr-extended-detection-und-response-server",
+   "name": "EDR & XDR (Extended Detection & Response) Server",
+   "preis": 28,
+   "bemerkung": "ACHTUNG: benötigte Security Lizenzen müssen hinterlegt werden",
+   "zeile": 24
+  },
+  {
+   "id": "archivierung-fuer-microsoft-365-managed-service",
+   "name": "Archivierung für Microsoft 365 - Managed Service",
+   "preis": 500,
+   "bemerkung": null,
+   "zeile": 25
+  },
+  {
+   "id": "erweiterte-oeffnungszeiten-07-00-08-00-17-00-18-00",
+   "name": "Erweiterte Öffnungszeiten (07:00-08:00 / 17:00-18:00)",
+   "preis": 900,
+   "bemerkung": "Erweiterte Öffnungszeiten für die entgegennahme von Anfragen",
+   "zeile": 26
+  },
+  {
+   "id": "itsm-integration-ticketbonding",
+   "name": "ITSM-Integration (Ticketbonding)",
+   "preis": 400,
+   "bemerkung": null,
+   "zeile": 27
+  }
+ ],
+ "microsoftLizenzen": [
+  {
+   "id": "microsoft-365-f3-mit-teams",
+   "name": "Microsoft 365 F3 (mit Teams)",
+   "kommerziell": {
+    "jaehrlichVorauszahlung": 8.1,
+    "jaehrlichVerpflichtung": 8.51,
+    "monatlichVerpflichtung": 9.72
+   },
+   "npo": {
+    "jaehrlichVorauszahlung": 2.02,
+    "jaehrlichVerpflichtung": 2.12,
+    "monatlichVerpflichtung": 2.42
+   },
+   "bemerkung": "Wird vor allem in Kombination mit Workplace as a Service Online User verwendet",
+   "zeilen": [
+    32,
+    33,
+    34,
+    86,
+    87,
+    88
+   ]
+  },
+  {
+   "id": "microsoft-365-business-premium-mit-teams",
+   "name": "Microsoft 365 Business Premium (mit Teams)",
+   "kommerziell": {
+    "jaehrlichVorauszahlung": 17.82,
+    "jaehrlichVerpflichtung": 18.71,
+    "monatlichVerpflichtung": 21.38
+   },
+   "npo": {
+    "jaehrlichVorauszahlung": 4.45,
+    "jaehrlichVerpflichtung": 4.67,
+    "monatlichVerpflichtung": 5.34
+   },
+   "bemerkung": null,
+   "zeilen": [
+    35,
+    36,
+    37,
+    89,
+    90,
+    91
+   ]
+  },
+  {
+   "id": "microsoft-365-e3-mit-teams",
+   "name": "Microsoft 365 E3 (mit Teams)",
+   "kommerziell": {
+    "jaehrlichVorauszahlung": 35.32,
+    "jaehrlichVerpflichtung": 37.09,
+    "monatlichVerpflichtung": 42.38
+   },
+   "npo": {
+    "jaehrlichVorauszahlung": 8.83,
+    "jaehrlichVerpflichtung": 9.27,
+    "monatlichVerpflichtung": 10.6
+   },
+   "bemerkung": null,
+   "zeilen": [
+    38,
+    39,
+    40,
+    92,
+    93,
+    94
+   ]
+  },
+  {
+   "id": "microsoft-365-e5-mit-teams",
+   "name": "Microsoft 365 E5 (mit Teams)",
+   "kommerziell": {
+    "jaehrlichVorauszahlung": 54.33,
+    "jaehrlichVerpflichtung": 57.05,
+    "monatlichVerpflichtung": 65.2
+   },
+   "npo": {
+    "jaehrlichVorauszahlung": 21.73,
+    "jaehrlichVerpflichtung": 22.82,
+    "monatlichVerpflichtung": 26.08
+   },
+   "bemerkung": null,
+   "zeilen": [
+    41,
+    42,
+    43,
+    95,
+    96,
+    97
+   ]
+  },
+  {
+   "id": "exchange-online-plan-1",
+   "name": "Exchange Online Plan 1",
+   "kommerziell": {
+    "jaehrlichVorauszahlung": 3.2,
+    "jaehrlichVerpflichtung": 3.36,
+    "monatlichVerpflichtung": 3.84
+   },
+   "npo": null,
+   "bemerkung": "Nur als commercial, nicht als NPO verfügbar.",
+   "zeilen": [
+    44,
+    45,
+    46
+   ],
+   "nurKommerziell": true
+  },
+  {
+   "id": "exchange-online-plan-2",
+   "name": "Exchange Online Plan 2",
+   "kommerziell": {
+    "jaehrlichVorauszahlung": 6.5,
+    "jaehrlichVerpflichtung": 6.82,
+    "monatlichVerpflichtung": 7.8
+   },
+   "npo": null,
+   "bemerkung": "Nur als commercial, nicht als NPO verfügbar.",
+   "zeilen": [
+    47,
+    48,
+    49
+   ],
+   "nurKommerziell": true
+  },
+  {
+   "id": "teams-phone-standard-license",
+   "name": "Teams Phone Standard License",
+   "kommerziell": {
+    "jaehrlichVorauszahlung": 8.1,
+    "jaehrlichVerpflichtung": 8.51,
+    "monatlichVerpflichtung": 9.72
+   },
+   "npo": {
+    "jaehrlichVorauszahlung": 2.9,
+    "jaehrlichVerpflichtung": 3.36,
+    "monatlichVerpflichtung": 3.84
+   },
+   "bemerkung": "Wird für externe Telefonie benötigt (alle M365 Lizenzen ausser E5 betroffen)",
+   "zeilen": [
+    50,
+    51,
+    52,
+    98,
+    99,
+    100
+   ]
+  },
+  {
+   "id": "microsoft-365-audio-conferencing",
+   "name": "Microsoft 365 Audio Conferencing",
+   "kommerziell": {
+    "jaehrlichVorauszahlung": 2,
+    "jaehrlichVerpflichtung": 2.1,
+    "monatlichVerpflichtung": 2.4
+   },
+   "npo": {
+    "jaehrlichVorauszahlung": 0.81,
+    "jaehrlichVerpflichtung": 0.85,
+    "monatlichVerpflichtung": 0.97
+   },
+   "bemerkung": null,
+   "zeilen": [
+    53,
+    54,
+    55,
+    101,
+    102,
+    103
+   ]
+  },
+  {
+   "id": "microsoft-copilot-for-microsoft-365",
+   "name": "Microsoft Copilot for Microsoft 365",
+   "kommerziell": {
+    "jaehrlichVorauszahlung": 25.92,
+    "jaehrlichVerpflichtung": 27.22,
+    "monatlichVerpflichtung": 31.1
+   },
+   "npo": null,
+   "bemerkung": "Marketplace-Standard ist Business Premium with Copilot. Weitere Varianten sind in der Kalkulation wählbar.",
+   "zeilen": [
+    56,
+    57,
+    58,
+    104,
+    105,
+    106
+   ],
+   "hinweise": [
+    "monatlichVerpflichtung: nicht verfügbar",
+    "monatlichVerpflichtung: nicht verfügbar",
+    "kommerziell monatlichVerpflichtung: nicht verfügbar",
+    "npo monatlichVerpflichtung: nicht verfügbar"
+   ]
+  },
+  {
+   "id": "microsoft-365-copilot-business",
+   "name": "Microsoft 365 Copilot Business",
+   "kommerziell": {
+    "jaehrlichVorauszahlung": 17,
+    "jaehrlichVerpflichtung": 17.85,
+    "monatlichVerpflichtung": 20.4
+   },
+   "npo": null,
+   "bemerkung": null,
+   "zeilen": [
+    59,
+    60,
+    61
+   ]
+  },
+  {
+   "id": "microsoft-defender-for-endpoint-p2",
+   "name": "Microsoft Defender for Endpoint P2",
+   "kommerziell": {
+    "jaehrlichVorauszahlung": 4.2,
+    "jaehrlichVerpflichtung": 4.41,
+    "monatlichVerpflichtung": 5.04
+   },
+   "npo": {
+    "jaehrlichVorauszahlung": 1.68,
+    "jaehrlichVerpflichtung": 1.76,
+    "monatlichVerpflichtung": 2.02
+   },
+   "bemerkung": null,
+   "zeilen": [
+    62,
+    63,
+    64,
+    107,
+    108,
+    109
+   ]
+  },
+  {
+   "id": "microsoft-defender-for-office-365-plan-1",
+   "name": "Microsoft Defender for Office 365 (Plan 1)",
+   "kommerziell": {
+    "jaehrlichVorauszahlung": 1.62,
+    "jaehrlichVerpflichtung": 1.7,
+    "monatlichVerpflichtung": 1.94
+   },
+   "npo": {
+    "jaehrlichVorauszahlung": 0.65,
+    "jaehrlichVerpflichtung": 0.68,
+    "monatlichVerpflichtung": 0.78
+   },
+   "bemerkung": "Ist relevant für alle SharedMailboxes damit Security analog zu BP",
+   "zeilen": [
+    65,
+    66,
+    67,
+    110,
+    111,
+    112
+   ]
+  },
+  {
+   "id": "microsoft-defender-for-office-365-plan-2",
+   "name": "Microsoft Defender for Office 365 (Plan 2)",
+   "kommerziell": {
+    "jaehrlichVorauszahlung": 4,
+    "jaehrlichVerpflichtung": 4.2,
+    "monatlichVerpflichtung": 4.8
+   },
+   "npo": {
+    "jaehrlichVorauszahlung": 1.62,
+    "jaehrlichVerpflichtung": 1.7,
+    "monatlichVerpflichtung": 1.94
+   },
+   "bemerkung": "Ist relevant für alle SharedMailboxes damit Security analog zu E5",
+   "zeilen": [
+    68,
+    69,
+    70,
+    113,
+    114,
+    115
+   ]
+  },
+  {
+   "id": "microsoft-defender-suite-addon",
+   "name": "Microsoft Defender Suite - Addon",
+   "kommerziell": {
+    "jaehrlichVorauszahlung": 9.7,
+    "jaehrlichVerpflichtung": 10.19,
+    "monatlichVerpflichtung": 11.64
+   },
+   "npo": {
+    "jaehrlichVorauszahlung": 3.9,
+    "jaehrlichVerpflichtung": 4.1,
+    "monatlichVerpflichtung": 4.68
+   },
+   "bemerkung": "Setzt M365 E3 voraus (Ehemals Microsoft 365 E5 Security - Addon)",
+   "zeilen": [
+    71,
+    72,
+    73,
+    116,
+    117,
+    118
+   ]
+  },
+  {
+   "id": "microsoft-defender-suite-for-microsoft-365-business-premium-addon",
+   "name": "Microsoft Defender Suite for Microsoft 365 Business Premium - Addon",
+   "kommerziell": {
+    "jaehrlichVorauszahlung": 8.1,
+    "jaehrlichVerpflichtung": 8.51,
+    "monatlichVerpflichtung": 9.72
+   },
+   "npo": {
+    "jaehrlichVorauszahlung": 3.2,
+    "jaehrlichVerpflichtung": 3.36,
+    "monatlichVerpflichtung": 3.84
+   },
+   "bemerkung": "Setzt M365 BP voraus (Ehemals Microsoft 365 E5 Security - Addon)",
+   "zeilen": [
+    74,
+    75,
+    76,
+    119,
+    120,
+    121
+   ]
+  },
+  {
+   "id": "additional-sharepoint-teams-storage-gb",
+   "name": "Additional Sharepoint / Teams Storage / GB",
+   "kommerziell": {
+    "jaehrlichVorauszahlung": 0.16,
+    "jaehrlichVerpflichtung": 0.17,
+    "monatlichVerpflichtung": 0.19
+   },
+   "npo": {
+    "jaehrlichVorauszahlung": 0.06,
+    "jaehrlichVerpflichtung": 0.06,
+    "monatlichVerpflichtung": 0.07
+   },
+   "bemerkung": null,
+   "zeilen": [
+    77,
+    78,
+    79,
+    122,
+    123,
+    124
+   ]
+  },
+  {
+   "id": "microsoft-defender-for-business-servers",
+   "name": "Microsoft Defender for Business servers",
+   "kommerziell": {
+    "jaehrlichVorauszahlung": 2.4,
+    "jaehrlichVerpflichtung": 2.52,
+    "monatlichVerpflichtung": 2.88
+   },
+   "npo": {
+    "jaehrlichVorauszahlung": 0.97,
+    "jaehrlichVerpflichtung": 1.02,
+    "monatlichVerpflichtung": 1.16
+   },
+   "bemerkung": null,
+   "zeilen": [
+    80,
+    81,
+    82,
+    125,
+    126,
+    127
+   ]
+  },
+  {
+   "id": "microsoft-defender-fuer-server-plan-1",
+   "name": "Microsoft Defender für Server-Plan 1",
+   "kommerziell": {
+    "azureMonatlich": 3.74
+   },
+   "npo": null,
+   "bemerkung": "Preis wird durch Azure Consumption-based abgerechnet",
+   "zeilen": [
+    83
+   ]
+  },
+  {
+   "id": "microsoft-defender-fuer-server-plan-2",
+   "name": "Microsoft Defender für Server-Plan 2",
+   "kommerziell": {
+    "azureMonatlich": 11.23
+   },
+   "npo": null,
+   "bemerkung": "Preis wird durch Azure Consumption-based abgerechnet",
+   "zeilen": [
+    84
+   ]
+  }
+ ],
+ "addons": [
+  {
+   "id": "ahead-internet-lizenz-pro-monat",
+   "name": "ahead Internet Lizenz (pro Monat)",
+   "preis": 8,
+   "bemerkung": "Mindestabnahmemenge ist 50 User pro Monat oder fixer Preis von 400.-/Monat",
+   "zeile": 132
+  },
+  {
+   "id": "letsignit-lizenzen-basic",
+   "name": "Letsignit Lizenzen - Basic",
+   "preis": 1.16,
+   "bemerkung": null,
+   "zeile": 133
+  },
+  {
+   "id": "letsignit-lizenzen-full",
+   "name": "Letsignit Lizenzen - Full",
+   "preis": 1.45,
+   "bemerkung": null,
+   "zeile": 134
+  },
+  {
+   "id": "avepoint-fly-server-global-object-migration-prepaid",
+   "name": "AvePoint Fly Server Global Object Migration - Prepaid",
+   "preis": 0.58,
+   "bemerkung": "Preis Pro Monat heruntergebrochen, muss aber jährlich im Voraus bezahlt werden (6.96CHF/Jahr/Objekt). Die Objekt-Definition findet ihr im Link",
+   "zeile": 135
+  },
+  {
+   "id": "avepoint-fly-saas-global-object-migration-prepaid",
+   "name": "AvePoint Fly SaaS Global Object Migration - Prepaid",
+   "preis": 0.6,
+   "bemerkung": "Preis Pro Monat heruntergebrochen, muss aber jährlich im Voraus bezahlt werden (7.20CHF/Jahr/Objekt). Die Objekt-Definition findet ihr im Link",
+   "zeile": 136
+  },
+  {
+   "id": "avepoint-fly-server-user-based-prepaid-monthly-price-yearly-upfront-payment",
+   "name": "AvePoint FLY (Server) User based - Prepaid (Monthly Price - Yearly Upfront Payment)",
+   "preis": 1.87,
+   "bemerkung": "Marketplace: Tenant to Tenant 1.87 pro User. Fly SaaS 0.60 und Fly Server 0.58 pro Objekt sind in der Kalkulation wählbar.",
+   "zeile": 137
+  },
+  {
+   "id": "avepoint-opus-analysis-pro-tb-pro-monat-monthly-comittment",
+   "name": "AvePoint Opus Analysis (pro TB pro Monat) - monthly comittment",
+   "preis": 10.65,
+   "bemerkung": "Wird nur während der Analyse-Phase oder für allfällige erneuten Analysen benötigt. Preisgestaltung pro TB an Scans (unlimitierte Anzahl Scans - Bsp. 3.5TB wird auf 4TB lizenziert).",
+   "zeile": 138
+  },
+  {
+   "id": "avepoint-opus-action-and-store-pro-tb-pro-monat-monthly-comittment",
+   "name": "AvePoint Opus Action and Store (pro TB pro Monat) - monthly comittment",
+   "preis": 63.89,
+   "bemerkung": "Basierend auf dem größten TB Volumen der 2 Aktionen (Löschen oder Archivieren) - - Bsp. 3.5TB wird auf 4TB lizenziert)",
+   "zeile": 139
+  },
+  {
+   "id": "cloud-backup-data-export",
+   "name": "Cloud Backup - Data Export",
+   "preis": 1.2,
+   "bemerkung": "Eine Einheit entspricht 1GB. (GB/1.20CHF) - Es handelt sich um einen Export der bisherigen Cloud Backups von Avepoint. Dies muss gemäss Prozess veranlasst werden bitte an Marketplace-Crew wenden",
+   "zeile": 140
+  },
+  {
+   "id": "seppmail-lizenz-pro-user",
+   "name": "SEPPmail Lizenz pro User",
+   "preis": 0,
+   "bemerkung": "siehe separates Lizenz-Sheet (OC-SEPPmail.cloud)",
+   "zeile": 141,
+   "preisOffen": true
+  },
+  {
+   "id": "scepman-lizenzen-pro-user",
+   "name": "SCEPman Lizenzen pro User",
+   "preis": 0,
+   "bemerkung": "Offerings können durch das isolutions Marketplace-Quotation-Tool durchgeführt werden (siehe Sales-Guide). Bei Fragen/Unsicherheiten an license@isolutions.ch wenden. (NPOs haben 20% Rabatt)",
+   "zeile": 142,
+   "preisOffen": true
+  },
+  {
+   "id": "luware-advanced-routing",
+   "name": "Luware - Advanced Routing",
+   "preis": 98,
+   "bemerkung": "Marketplace-Staffel, Standard 1–9. Weitere Stufen sind in der Kalkulation wählbar.",
+   "zeile": 143
+  },
+  {
+   "id": "luware-enterprise-routing",
+   "name": "Luware - Enterprise Routing",
+   "preis": 195,
+   "bemerkung": "Marketplace-Staffel, Standard 1–9. Weitere Stufen sind in der Kalkulation wählbar.",
+   "zeile": 144
+  },
+  {
+   "id": "luware-contact-center-voice",
+   "name": "Luware - Contact Center Voice",
+   "preis": 110,
+   "bemerkung": "Marketplace-Staffel, Standard 1–9. Weitere Stufen sind in der Kalkulation wählbar.",
+   "zeile": 145
+  },
+  {
+   "id": "luware-contact-center-omnichannel",
+   "name": "Luware - Contact Center Omnichannel",
+   "preis": 136,
+   "bemerkung": "Marketplace-Staffel, Standard 1–9. Weitere Stufen sind in der Kalkulation wählbar.",
+   "zeile": 146
+  },
+  {
+   "id": "luware-contact-center-omnichannel-addon-only-with-contact-center-voice",
+   "name": "Luware - Contact Center Omnichannel Addon (Only with Contact Center Voice)",
+   "preis": 26,
+   "bemerkung": "Marketplace-Staffel, Standard 1–9. Weitere Stufen sind in der Kalkulation wählbar.",
+   "zeile": 147
+  },
+  {
+   "id": "luware-attendant-console",
+   "name": "Luware - Attendant Console",
+   "preis": 119,
+   "bemerkung": "Marketplace-Staffel, Standard 1–9. Weitere Stufen sind in der Kalkulation wählbar.",
+   "zeile": 148
+  },
+  {
+   "id": "luware-interact",
+   "name": "Luware - Interact",
+   "preis": 45,
+   "bemerkung": "Marketplace-Staffel, Standard 1–9. Weitere Stufen sind in der Kalkulation wählbar.",
+   "zeile": 149
+  },
+  {
+   "id": "asc-compliance-uc-recording",
+   "name": "ASC - Microsoft Teams UC Recording",
+   "preis": 30.31,
+   "bemerkung": "Aufzeichnung von Meetings, Sprache, Video und Bildschirmfreigabe, Parallele Aufzeichnung, Individuelle Aufzeichnungs- und Archivierungsregeln Aufzeichnung auf Abruf, Individuelle Benutzerrechte und Zugriffsverwaltung Suche und Wiedergabe, Wiedergabeberechtigung, Reports, Gesprächssicherung, Geo-redundante Speicherung",
+   "zeile": 150
+  },
+  {
+   "id": "asc-compliance-voice-recording",
+   "name": "ASC - Compliance Base",
+   "preis": 6.26,
+   "bemerkung": "Aufzeichnung von Meetings, Sprache ,und Bildschirmfreigabe,Parallele Aufzeichnung,Individuelle Aufzeichnungs- und ,Archivierungsregeln,Aufzeichnung auf Abruf,Individuelle Benutzerrechte und Zugriffsverwaltung ,Suche und Wiedergabe,Wiederholungsberechtigung,Reports ,Gesprächssicherung,Geo-redundante Speicherung",
+   "zeile": 151
+  },
+  {
+   "id": "asc-add-on-chat-recording",
+   "name": "ASC - Microsoft Teams Chat Compliance Archiving",
+   "preis": 4.08,
+   "bemerkung": "Add-on zur Aufzeichnung von Chats",
+   "zeile": 152
+  },
+  {
+   "id": "asc-storage-und-archiving-storage-500-gb-grs-area2",
+   "name": "ASC - Storage & Archiving - Storage 500 GB – GRS (Area2)",
+   "preis": 79.21,
+   "bemerkung": "Zusätzliche Speicherpakete pro Kunde 500 GB für Audio oder Mehrkanal (Microsoft Azure Blockobjektspeicher, lokaler und georedundanter Speicher)Verfügbar als Hot- oder Archive-Tier-Speicher",
+   "zeile": 153
+  },
+  {
+   "id": "asc-storage-und-archiving-storage-500-gb-lrs-area1",
+   "name": "ASC - Storage & Archiving - Storage 500 GB – LRS (Area1)",
+   "preis": 35.9,
+   "bemerkung": "Zusätzliche Speicherpakete pro Kunde 500 GB für Audio oder Mehrkanal (Microsoft Azure Blockobjektspeicher, lokaler und georedundanter Speicher)Verfügbar als Hot- oder Archive-Tier-Speicher",
+   "zeile": 154
+  },
+  {
+   "id": "asc-export-storage-500-gb",
+   "name": "ASC - Data Export Azure 500 GB",
+   "preis": 31.58,
+   "bemerkung": "500-GB-Pakete für den Datenexport, die Übertragung in entfernte Regionen oder in andere Abonnements",
+   "zeile": 155
+  }
+ ],
+ "azureServices": [
+  {
+   "id": "aoaas-basis-service-ohne-waas-pro-tenant",
+   "name": "AOaaS Basis Service ohne WaaS (pro Tenant)",
+   "preis": 800,
+   "bemerkung": "Preis für AOaaS Kunden OHNE WaaS",
+   "zeile": 159
+  },
+  {
+   "id": "aoaas-basis-service-mit-waas-pro-tenant",
+   "name": "AOaaS Basis Service mit WaaS (pro Tenant)",
+   "preis": 800,
+   "bemerkung": "Marketplace: Azure Operations Basis Service, gleicher Preis wie ohne WaaS",
+   "zeile": 160
+  },
+  {
+   "id": "backup-fuer-azure-sql-managed-instance-pro-instanz",
+   "name": "Backup für Azure SQL Managed Instance (pro Instanz)",
+   "preis": 105,
+   "bemerkung": null,
+   "zeile": 161
+  },
+  {
+   "id": "backup-fuer-datenbanken-pro-instanz",
+   "name": "Backup für Datenbanken (pro Instanz)",
+   "preis": 35,
+   "bemerkung": null,
+   "zeile": 162
+  },
+  {
+   "id": "backup-fuer-fileshares-pro-instanz",
+   "name": "Backup für Fileshares (pro Instanz)",
+   "preis": 35,
+   "bemerkung": null,
+   "zeile": 163
+  },
+  {
+   "id": "backup-fuer-blob-container-pro-instanz",
+   "name": "Backup für Blob-Container (pro Instanz)",
+   "preis": 35,
+   "bemerkung": null,
+   "zeile": 164
+  },
+  {
+   "id": "backup-fuer-virtuelle-maschinen-pro-instanz",
+   "name": "Backup für virtuelle Maschinen (pro Instanz)",
+   "preis": 35,
+   "bemerkung": null,
+   "zeile": 165
+  },
+  {
+   "id": "backup-fuer-sql-auf-virtuelle-maschine-pro-instanz",
+   "name": "Backup für SQL auf virtuelle Maschine (pro Instanz)",
+   "preis": 35,
+   "bemerkung": null,
+   "zeile": 166
+  },
+  {
+   "id": "update-management-fuer-virtuelle-maschinen-pro-instanz",
+   "name": "Update Management für virtuelle Maschinen (pro Instanz)",
+   "preis": 45,
+   "bemerkung": null,
+   "zeile": 167
+  },
+  {
+   "id": "aoaas-monitoring-fuer-app-services-pro-instanz",
+   "name": "AOaaS - Monitoring für App Services (pro Instanz)",
+   "preis": 35,
+   "bemerkung": null,
+   "zeile": 168
+  },
+  {
+   "id": "aoaas-monitoring-fuer-datenbanken-pro-instanz",
+   "name": "AOaaS - Monitoring für Datenbanken (pro Instanz)",
+   "preis": 35,
+   "bemerkung": null,
+   "zeile": 169
+  },
+  {
+   "id": "aoaas-monitoring-fuer-virtuelle-maschinen-pro-instanz",
+   "name": "AOaaS - Monitoring für virtuelle Maschinen (pro Instanz)",
+   "preis": 45,
+   "bemerkung": null,
+   "zeile": 170
+  },
+  {
+   "id": "monitoring-fuer-network-security-groups-pro-tenant",
+   "name": "Monitoring für Network Security Groups (pro Tenant)",
+   "preis": 90,
+   "bemerkung": null,
+   "zeile": 171
+  },
+  {
+   "id": "monitoring-fuer-virtuelle-netzwerke-pro-tenant",
+   "name": "Monitoring für virtuelle Netzwerke (pro Tenant)",
+   "preis": 90,
+   "bemerkung": null,
+   "zeile": 172
+  },
+  {
+   "id": "monitoring-hybrid-connectivity-pro-tenant",
+   "name": "Monitoring Hybrid Connectivity (pro Tenant)",
+   "preis": 80,
+   "bemerkung": null,
+   "zeile": 173
+  },
+  {
+   "id": "monitoring-hybrid-identity-pro-tenant",
+   "name": "Monitoring Hybrid Identity (pro Tenant)",
+   "preis": 115,
+   "bemerkung": null,
+   "zeile": 174
+  },
+  {
+   "id": "monitoring-fuer-sql-managed-instances",
+   "name": "Monitoring für SQL Managed Instances",
+   "preis": 150,
+   "bemerkung": null,
+   "zeile": 175
+  },
+  {
+   "id": "benutzerdefinierte-monitoring-regeln-mit-basispaket-pro-regel",
+   "name": "Benutzerdefinierte Monitoring Regeln (mit Basispaket) (pro Regel)",
+   "preis": 5,
+   "bemerkung": null,
+   "zeile": 176
+  },
+  {
+   "id": "azure-firewall-managed-service",
+   "name": "Azure Firewall Managed Service",
+   "preis": 400,
+   "bemerkung": null,
+   "zeile": 177
+  },
+  {
+   "id": "azure-web-application-firewall",
+   "name": "Azure Web Application Firewall",
+   "preis": 500,
+   "bemerkung": null,
+   "zeile": 178
+  },
+  {
+   "id": "update-management-fuer-hybrid-identity",
+   "name": "Update Management für hybrid Identity",
+   "preis": 90,
+   "bemerkung": null,
+   "zeile": 179
+  },
+  {
+   "id": "landingzone-pro-tenant",
+   "name": "Landingzone (pro Tenant)",
+   "preis": null,
+   "bemerkung": null,
+   "zeile": 180,
+   "preisOffen": true
+  },
+  {
+   "id": "weitere-workloads-pro-tenant",
+   "name": "Weitere Workloads (pro Tenant)",
+   "preis": null,
+   "bemerkung": null,
+   "zeile": 181,
+   "preisOffen": true
+  },
+  {
+   "id": "virtuellen-server-pro-tenant",
+   "name": "Virtuellen Server (pro Tenant)",
+   "preis": null,
+   "bemerkung": null,
+   "zeile": 182,
+   "preisOffen": true
+  },
+  {
+   "id": "azure-virtual-desktop-for-application-virtualization-bis-99-concurrent-user-pro-single-host",
+   "name": "Azure Virtual Desktop for Application Virtualization (bis 99 Concurrent User - pro Single-Host)",
+   "preis": 180,
+   "bemerkung": null,
+   "zeile": 183
+  },
+  {
+   "id": "azure-virtual-desktop-for-application-virtualization-bis-149-concurrent-user-pro-single-host",
+   "name": "Azure Virtual Desktop for Application Virtualization (bis 149 Concurrent User - pro Single-Host)",
+   "preis": 280,
+   "bemerkung": null,
+   "zeile": 184
+  },
+  {
+   "id": "azure-virtual-desktop-for-application-virtualization-150-concurrent-user-single-host-oder-host-pool",
+   "name": "Azure Virtual Desktop for Application Virtualization (150+ Concurrent User - Single-Host oder Host-Pool)",
+   "preis": null,
+   "bemerkung": null,
+   "zeile": 185,
+   "preisOffen": true
+  },
+  {
+   "id": "desktop-virtualization-windows-365-basis-service",
+   "name": "Desktop Virtualization (Windows 365) - Basis Service",
+   "preis": 400,
+   "bemerkung": null,
+   "zeile": 186
+  },
+  {
+   "id": "benutzerdefinierte-monitoring-regeln-ohne-basispaket-pro-regel",
+   "name": "Benutzerdefinierte Monitoring Regeln (ohne Basispaket) (pro Regel)",
+   "preis": 25,
+   "bemerkung": null,
+   "zeile": 191
+  }
+ ],
+ "azureConsumption": [
+  {
+   "id": "azure-landingzone-consumption-costs",
+   "name": "Azure Landingzone Consumption Costs",
+   "preis": 2893.05,
+   "bemerkung": "Betrag (CHF/Monat) gemäss Azure-Consumption-Sheet"
+  },
+  {
+   "id": "vm-consumption-costs",
+   "name": "VM Consumption Costs",
+   "preis": 1114.23,
+   "bemerkung": "Betrag (CHF/Monat) gemäss Azure-Consumption-Sheet"
+  },
+  {
+   "id": "workload-consumption-costs",
+   "name": "Workload Consumption Costs",
+   "preis": 0,
+   "bemerkung": "Betrag (CHF/Monat) gemäss Azure-Consumption-Sheet"
+  }
+ ]
+}

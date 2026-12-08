@@ -1,0 +1,88 @@
+{
+  "ranAt": "2026-12-08T09:54:07.746Z",
+  "deployment": "mcs-agent",
+  "rounds": 1,
+  "promptHash": "3c4d0e8a7f86",
+  "suite": "transcripts-retry",
+  "caseCount": 3,
+  "finished": 3,
+  "endToEndPassed": 3,
+  "cases": [
+    {
+      "id": "tr-086",
+      "title": "Genau, also da geht's nicht rein, auch drauf dru",
+      "tags": [
+        "loosli",
+        "asr",
+        "userzahl",
+        "adsync"
+      ],
+      "recognition": {
+        "pass": true,
+        "misses": []
+      },
+      "mapping": {
+        "pass": true,
+        "misses": []
+      },
+      "endToEnd": {
+        "pass": true,
+        "misses": []
+      },
+      "latencyMs": 3295,
+      "setIds": [
+        "monitoring-hybrid-identity-pro-tenant"
+      ]
+    },
+    {
+      "id": "tr-132",
+      "title": "Mhm. Genau, also da geht's nicht rein, auch drau",
+      "tags": [
+        "loosli",
+        "asr",
+        "userzahl",
+        "adsync"
+      ],
+      "recognition": {
+        "pass": true,
+        "misses": []
+      },
+      "mapping": {
+        "pass": true,
+        "misses": []
+      },
+      "endToEnd": {
+        "pass": true,
+        "misses": []
+      },
+      "latencyMs": 3223,
+      "setIds": [
+        "monitoring-hybrid-identity-pro-tenant"
+      ]
+    },
+    {
+      "id": "tr-047",
+      "title": "Also, wenn die einen allgemeinen User gemacht fü",
+      "tags": [
+        "petter",
+        "asr",
+        "userzahl",
+        "kein-katalog"
+      ],
+      "recognition": {
+        "pass": true,
+        "misses": []
+      },
+      "mapping": {
+        "pass": true,
+        "misses": []
+      },
+      "endToEnd": {
+        "pass": true,
+        "misses": []
+      },
+      "latencyMs": 2444,
+      "setIds": []
+    }
+  ]
+}

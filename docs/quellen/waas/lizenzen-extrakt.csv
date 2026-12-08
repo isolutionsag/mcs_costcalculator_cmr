@@ -1,0 +1,169 @@
+Bereich,ID,Name,Typ,Buchung,Preis CHF,Preis offen,Bemerkung,Zeile
+Microsoft Lizenzen,microsoft-365-f3-mit-teams,Microsoft 365 F3 (mit Teams),Kommerziell,jaehrlichVorauszahlung,8.1,,Wird vor allem in Kombination mit Workplace as a Service Online User verwendet,32
+Microsoft Lizenzen,microsoft-365-f3-mit-teams,Microsoft 365 F3 (mit Teams),Kommerziell,jaehrlichVerpflichtung,8.51,,Wird vor allem in Kombination mit Workplace as a Service Online User verwendet,32
+Microsoft Lizenzen,microsoft-365-f3-mit-teams,Microsoft 365 F3 (mit Teams),Kommerziell,monatlichVerpflichtung,9.72,,Wird vor allem in Kombination mit Workplace as a Service Online User verwendet,32
+Microsoft Lizenzen,microsoft-365-f3-mit-teams,Microsoft 365 F3 (mit Teams),NPO,jaehrlichVorauszahlung,2.02,,Wird vor allem in Kombination mit Workplace as a Service Online User verwendet,32
+Microsoft Lizenzen,microsoft-365-f3-mit-teams,Microsoft 365 F3 (mit Teams),NPO,jaehrlichVerpflichtung,2.12,,Wird vor allem in Kombination mit Workplace as a Service Online User verwendet,32
+Microsoft Lizenzen,microsoft-365-f3-mit-teams,Microsoft 365 F3 (mit Teams),NPO,monatlichVerpflichtung,2.42,,Wird vor allem in Kombination mit Workplace as a Service Online User verwendet,32
+Microsoft Lizenzen,microsoft-365-business-premium-mit-teams,Microsoft 365 Business Premium (mit Teams),Kommerziell,jaehrlichVorauszahlung,17.82,,,35
+Microsoft Lizenzen,microsoft-365-business-premium-mit-teams,Microsoft 365 Business Premium (mit Teams),Kommerziell,jaehrlichVerpflichtung,18.71,,,35
+Microsoft Lizenzen,microsoft-365-business-premium-mit-teams,Microsoft 365 Business Premium (mit Teams),Kommerziell,monatlichVerpflichtung,21.38,,,35
+Microsoft Lizenzen,microsoft-365-business-premium-mit-teams,Microsoft 365 Business Premium (mit Teams),NPO,jaehrlichVorauszahlung,4.45,,,35
+Microsoft Lizenzen,microsoft-365-business-premium-mit-teams,Microsoft 365 Business Premium (mit Teams),NPO,jaehrlichVerpflichtung,4.67,,,35
+Microsoft Lizenzen,microsoft-365-business-premium-mit-teams,Microsoft 365 Business Premium (mit Teams),NPO,monatlichVerpflichtung,5.34,,,35
+Microsoft Lizenzen,microsoft-365-e3-mit-teams,Microsoft 365 E3 (mit Teams),Kommerziell,jaehrlichVorauszahlung,35.32,,,38
+Microsoft Lizenzen,microsoft-365-e3-mit-teams,Microsoft 365 E3 (mit Teams),Kommerziell,jaehrlichVerpflichtung,37.09,,,38
+Microsoft Lizenzen,microsoft-365-e3-mit-teams,Microsoft 365 E3 (mit Teams),Kommerziell,monatlichVerpflichtung,42.38,,,38
+Microsoft Lizenzen,microsoft-365-e3-mit-teams,Microsoft 365 E3 (mit Teams),NPO,jaehrlichVorauszahlung,8.83,,,38
+Microsoft Lizenzen,microsoft-365-e3-mit-teams,Microsoft 365 E3 (mit Teams),NPO,jaehrlichVerpflichtung,9.27,,,38
+Microsoft Lizenzen,microsoft-365-e3-mit-teams,Microsoft 365 E3 (mit Teams),NPO,monatlichVerpflichtung,10.6,,,38
+Microsoft Lizenzen,microsoft-365-e5-mit-teams,Microsoft 365 E5 (mit Teams),Kommerziell,jaehrlichVorauszahlung,54.33,,,41
+Microsoft Lizenzen,microsoft-365-e5-mit-teams,Microsoft 365 E5 (mit Teams),Kommerziell,jaehrlichVerpflichtung,57.05,,,41
+Microsoft Lizenzen,microsoft-365-e5-mit-teams,Microsoft 365 E5 (mit Teams),Kommerziell,monatlichVerpflichtung,65.2,,,41
+Microsoft Lizenzen,microsoft-365-e5-mit-teams,Microsoft 365 E5 (mit Teams),NPO,jaehrlichVorauszahlung,21.73,,,41
+Microsoft Lizenzen,microsoft-365-e5-mit-teams,Microsoft 365 E5 (mit Teams),NPO,jaehrlichVerpflichtung,22.82,,,41
+Microsoft Lizenzen,microsoft-365-e5-mit-teams,Microsoft 365 E5 (mit Teams),NPO,monatlichVerpflichtung,26.08,,,41
+Microsoft Lizenzen,exchange-online-plan-1,Exchange Online Plan 1,Kommerziell,jaehrlichVorauszahlung,3.2,,"Nur als commercial, nicht als NPO verfügbar.",44
+Microsoft Lizenzen,exchange-online-plan-1,Exchange Online Plan 1,Kommerziell,jaehrlichVerpflichtung,3.36,,"Nur als commercial, nicht als NPO verfügbar.",44
+Microsoft Lizenzen,exchange-online-plan-1,Exchange Online Plan 1,Kommerziell,monatlichVerpflichtung,3.84,,"Nur als commercial, nicht als NPO verfügbar.",44
+Microsoft Lizenzen,exchange-online-plan-2,Exchange Online Plan 2,Kommerziell,jaehrlichVorauszahlung,6.5,,"Nur als commercial, nicht als NPO verfügbar.",47
+Microsoft Lizenzen,exchange-online-plan-2,Exchange Online Plan 2,Kommerziell,jaehrlichVerpflichtung,6.83,,"Nur als commercial, nicht als NPO verfügbar.",47
+Microsoft Lizenzen,exchange-online-plan-2,Exchange Online Plan 2,Kommerziell,monatlichVerpflichtung,7.8,,"Nur als commercial, nicht als NPO verfügbar.",47
+Microsoft Lizenzen,teams-phone-standard-license,Teams Phone Standard License,Kommerziell,jaehrlichVorauszahlung,8.1,,Wird für externe Telefonie benötigt (alle M365 Lizenzen ausser E5 betroffen),50
+Microsoft Lizenzen,teams-phone-standard-license,Teams Phone Standard License,Kommerziell,jaehrlichVerpflichtung,8.51,,Wird für externe Telefonie benötigt (alle M365 Lizenzen ausser E5 betroffen),50
+Microsoft Lizenzen,teams-phone-standard-license,Teams Phone Standard License,Kommerziell,monatlichVerpflichtung,9.72,,Wird für externe Telefonie benötigt (alle M365 Lizenzen ausser E5 betroffen),50
+Microsoft Lizenzen,teams-phone-standard-license,Teams Phone Standard License,NPO,jaehrlichVorauszahlung,2.9,,Wird für externe Telefonie benötigt (alle M365 Lizenzen ausser E5 betroffen),50
+Microsoft Lizenzen,teams-phone-standard-license,Teams Phone Standard License,NPO,jaehrlichVerpflichtung,3.36,,Wird für externe Telefonie benötigt (alle M365 Lizenzen ausser E5 betroffen),50
+Microsoft Lizenzen,teams-phone-standard-license,Teams Phone Standard License,NPO,monatlichVerpflichtung,3.84,,Wird für externe Telefonie benötigt (alle M365 Lizenzen ausser E5 betroffen),50
+Microsoft Lizenzen,microsoft-365-audio-conferencing,Microsoft 365 Audio Conferencing,Kommerziell,jaehrlichVorauszahlung,2,,,53
+Microsoft Lizenzen,microsoft-365-audio-conferencing,Microsoft 365 Audio Conferencing,Kommerziell,jaehrlichVerpflichtung,2.1,,,53
+Microsoft Lizenzen,microsoft-365-audio-conferencing,Microsoft 365 Audio Conferencing,Kommerziell,monatlichVerpflichtung,2.4,,,53
+Microsoft Lizenzen,microsoft-365-audio-conferencing,Microsoft 365 Audio Conferencing,NPO,jaehrlichVorauszahlung,0.81,,,53
+Microsoft Lizenzen,microsoft-365-audio-conferencing,Microsoft 365 Audio Conferencing,NPO,jaehrlichVerpflichtung,0.85,,,53
+Microsoft Lizenzen,microsoft-365-audio-conferencing,Microsoft 365 Audio Conferencing,NPO,monatlichVerpflichtung,0.97,,,53
+Microsoft Lizenzen,microsoft-copilot-for-microsoft-365,Microsoft Copilot for Microsoft 365,Kommerziell,jaehrlichVorauszahlung,24.28,,Nicht verfügbar,56
+Microsoft Lizenzen,microsoft-copilot-for-microsoft-365,Microsoft Copilot for Microsoft 365,Kommerziell,jaehrlichVerpflichtung,25.52,,Nicht verfügbar,56
+Microsoft Lizenzen,microsoft-copilot-for-microsoft-365,Microsoft Copilot for Microsoft 365,Kommerziell,monatlichVerpflichtung,,ja,Nicht verfügbar,56
+Microsoft Lizenzen,microsoft-copilot-for-microsoft-365,Microsoft Copilot for Microsoft 365,NPO,jaehrlichVorauszahlung,20.7,,Nicht verfügbar,56
+Microsoft Lizenzen,microsoft-copilot-for-microsoft-365,Microsoft Copilot for Microsoft 365,NPO,jaehrlichVerpflichtung,21.74,,Nicht verfügbar,56
+Microsoft Lizenzen,microsoft-copilot-for-microsoft-365,Microsoft Copilot for Microsoft 365,NPO,monatlichVerpflichtung,,ja,Nicht verfügbar,56
+Microsoft Lizenzen,microsoft-365-copilot-business,Microsoft 365 Copilot Business,Kommerziell,jaehrlichVorauszahlung,17,,,59
+Microsoft Lizenzen,microsoft-365-copilot-business,Microsoft 365 Copilot Business,Kommerziell,jaehrlichVerpflichtung,17.85,,,59
+Microsoft Lizenzen,microsoft-365-copilot-business,Microsoft 365 Copilot Business,Kommerziell,monatlichVerpflichtung,20.4,,,59
+Microsoft Lizenzen,microsoft-defender-for-endpoint-p2,Microsoft Defender for Endpoint P2,Kommerziell,jaehrlichVorauszahlung,4.2,,,62
+Microsoft Lizenzen,microsoft-defender-for-endpoint-p2,Microsoft Defender for Endpoint P2,Kommerziell,jaehrlichVerpflichtung,4.41,,,62
+Microsoft Lizenzen,microsoft-defender-for-endpoint-p2,Microsoft Defender for Endpoint P2,Kommerziell,monatlichVerpflichtung,5.04,,,62
+Microsoft Lizenzen,microsoft-defender-for-endpoint-p2,Microsoft Defender for Endpoint P2,NPO,jaehrlichVorauszahlung,1.68,,,62
+Microsoft Lizenzen,microsoft-defender-for-endpoint-p2,Microsoft Defender for Endpoint P2,NPO,jaehrlichVerpflichtung,1.76,,,62
+Microsoft Lizenzen,microsoft-defender-for-endpoint-p2,Microsoft Defender for Endpoint P2,NPO,monatlichVerpflichtung,2.02,,,62
+Microsoft Lizenzen,microsoft-defender-for-office-365-plan-1,Microsoft Defender for Office 365 (Plan 1),Kommerziell,jaehrlichVorauszahlung,1.62,,Ist relevant für alle SharedMailboxes damit Security analog zu BP,65
+Microsoft Lizenzen,microsoft-defender-for-office-365-plan-1,Microsoft Defender for Office 365 (Plan 1),Kommerziell,jaehrlichVerpflichtung,1.7,,Ist relevant für alle SharedMailboxes damit Security analog zu BP,65
+Microsoft Lizenzen,microsoft-defender-for-office-365-plan-1,Microsoft Defender for Office 365 (Plan 1),Kommerziell,monatlichVerpflichtung,1.94,,Ist relevant für alle SharedMailboxes damit Security analog zu BP,65
+Microsoft Lizenzen,microsoft-defender-for-office-365-plan-1,Microsoft Defender for Office 365 (Plan 1),NPO,jaehrlichVorauszahlung,0.65,,Ist relevant für alle SharedMailboxes damit Security analog zu BP,65
+Microsoft Lizenzen,microsoft-defender-for-office-365-plan-1,Microsoft Defender for Office 365 (Plan 1),NPO,jaehrlichVerpflichtung,0.68,,Ist relevant für alle SharedMailboxes damit Security analog zu BP,65
+Microsoft Lizenzen,microsoft-defender-for-office-365-plan-1,Microsoft Defender for Office 365 (Plan 1),NPO,monatlichVerpflichtung,0.78,,Ist relevant für alle SharedMailboxes damit Security analog zu BP,65
+Microsoft Lizenzen,microsoft-defender-for-office-365-plan-2,Microsoft Defender for Office 365 (Plan 2),Kommerziell,jaehrlichVorauszahlung,4,,Ist relevant für alle SharedMailboxes damit Security analog zu E5,68
+Microsoft Lizenzen,microsoft-defender-for-office-365-plan-2,Microsoft Defender for Office 365 (Plan 2),Kommerziell,jaehrlichVerpflichtung,4.2,,Ist relevant für alle SharedMailboxes damit Security analog zu E5,68
+Microsoft Lizenzen,microsoft-defender-for-office-365-plan-2,Microsoft Defender for Office 365 (Plan 2),Kommerziell,monatlichVerpflichtung,4.8,,Ist relevant für alle SharedMailboxes damit Security analog zu E5,68
+Microsoft Lizenzen,microsoft-defender-for-office-365-plan-2,Microsoft Defender for Office 365 (Plan 2),NPO,jaehrlichVorauszahlung,1.62,,Ist relevant für alle SharedMailboxes damit Security analog zu E5,68
+Microsoft Lizenzen,microsoft-defender-for-office-365-plan-2,Microsoft Defender for Office 365 (Plan 2),NPO,jaehrlichVerpflichtung,1.7,,Ist relevant für alle SharedMailboxes damit Security analog zu E5,68
+Microsoft Lizenzen,microsoft-defender-for-office-365-plan-2,Microsoft Defender for Office 365 (Plan 2),NPO,monatlichVerpflichtung,1.94,,Ist relevant für alle SharedMailboxes damit Security analog zu E5,68
+Microsoft Lizenzen,microsoft-defender-suite-addon,Microsoft Defender Suite - Addon,Kommerziell,jaehrlichVorauszahlung,9.7,,Setzt M365 E3 voraus (Ehemals Microsoft 365 E5 Security - Addon),71
+Microsoft Lizenzen,microsoft-defender-suite-addon,Microsoft Defender Suite - Addon,Kommerziell,jaehrlichVerpflichtung,10.19,,Setzt M365 E3 voraus (Ehemals Microsoft 365 E5 Security - Addon),71
+Microsoft Lizenzen,microsoft-defender-suite-addon,Microsoft Defender Suite - Addon,Kommerziell,monatlichVerpflichtung,11.64,,Setzt M365 E3 voraus (Ehemals Microsoft 365 E5 Security - Addon),71
+Microsoft Lizenzen,microsoft-defender-suite-addon,Microsoft Defender Suite - Addon,NPO,jaehrlichVorauszahlung,3.9,,Setzt M365 E3 voraus (Ehemals Microsoft 365 E5 Security - Addon),71
+Microsoft Lizenzen,microsoft-defender-suite-addon,Microsoft Defender Suite - Addon,NPO,jaehrlichVerpflichtung,4.1,,Setzt M365 E3 voraus (Ehemals Microsoft 365 E5 Security - Addon),71
+Microsoft Lizenzen,microsoft-defender-suite-addon,Microsoft Defender Suite - Addon,NPO,monatlichVerpflichtung,4.68,,Setzt M365 E3 voraus (Ehemals Microsoft 365 E5 Security - Addon),71
+Microsoft Lizenzen,microsoft-defender-suite-for-microsoft-365-business-premium-addon,Microsoft Defender Suite for Microsoft 365 Business Premium - Addon,Kommerziell,jaehrlichVorauszahlung,8.1,,Setzt M365 BP voraus (Ehemals Microsoft 365 E5 Security - Addon),74
+Microsoft Lizenzen,microsoft-defender-suite-for-microsoft-365-business-premium-addon,Microsoft Defender Suite for Microsoft 365 Business Premium - Addon,Kommerziell,jaehrlichVerpflichtung,8.51,,Setzt M365 BP voraus (Ehemals Microsoft 365 E5 Security - Addon),74
+Microsoft Lizenzen,microsoft-defender-suite-for-microsoft-365-business-premium-addon,Microsoft Defender Suite for Microsoft 365 Business Premium - Addon,Kommerziell,monatlichVerpflichtung,9.72,,Setzt M365 BP voraus (Ehemals Microsoft 365 E5 Security - Addon),74
+Microsoft Lizenzen,microsoft-defender-suite-for-microsoft-365-business-premium-addon,Microsoft Defender Suite for Microsoft 365 Business Premium - Addon,NPO,jaehrlichVorauszahlung,3.2,,Setzt M365 BP voraus (Ehemals Microsoft 365 E5 Security - Addon),74
+Microsoft Lizenzen,microsoft-defender-suite-for-microsoft-365-business-premium-addon,Microsoft Defender Suite for Microsoft 365 Business Premium - Addon,NPO,jaehrlichVerpflichtung,3.36,,Setzt M365 BP voraus (Ehemals Microsoft 365 E5 Security - Addon),74
+Microsoft Lizenzen,microsoft-defender-suite-for-microsoft-365-business-premium-addon,Microsoft Defender Suite for Microsoft 365 Business Premium - Addon,NPO,monatlichVerpflichtung,3.84,,Setzt M365 BP voraus (Ehemals Microsoft 365 E5 Security - Addon),74
+Microsoft Lizenzen,additional-sharepoint-teams-storage-gb,Additional Sharepoint / Teams Storage / GB,Kommerziell,jaehrlichVorauszahlung,0.16,,,77
+Microsoft Lizenzen,additional-sharepoint-teams-storage-gb,Additional Sharepoint / Teams Storage / GB,Kommerziell,jaehrlichVerpflichtung,0.17,,,77
+Microsoft Lizenzen,additional-sharepoint-teams-storage-gb,Additional Sharepoint / Teams Storage / GB,Kommerziell,monatlichVerpflichtung,0.19,,,77
+Microsoft Lizenzen,additional-sharepoint-teams-storage-gb,Additional Sharepoint / Teams Storage / GB,NPO,jaehrlichVorauszahlung,0.06,,,77
+Microsoft Lizenzen,additional-sharepoint-teams-storage-gb,Additional Sharepoint / Teams Storage / GB,NPO,jaehrlichVerpflichtung,0.06,,,77
+Microsoft Lizenzen,additional-sharepoint-teams-storage-gb,Additional Sharepoint / Teams Storage / GB,NPO,monatlichVerpflichtung,0.07,,,77
+Microsoft Lizenzen,microsoft-defender-for-business-servers,Microsoft Defender for Business servers,Kommerziell,jaehrlichVorauszahlung,2.4,,,80
+Microsoft Lizenzen,microsoft-defender-for-business-servers,Microsoft Defender for Business servers,Kommerziell,jaehrlichVerpflichtung,2.52,,,80
+Microsoft Lizenzen,microsoft-defender-for-business-servers,Microsoft Defender for Business servers,Kommerziell,monatlichVerpflichtung,2.88,,,80
+Microsoft Lizenzen,microsoft-defender-for-business-servers,Microsoft Defender for Business servers,NPO,jaehrlichVorauszahlung,0.97,,,80
+Microsoft Lizenzen,microsoft-defender-for-business-servers,Microsoft Defender for Business servers,NPO,jaehrlichVerpflichtung,1.02,,,80
+Microsoft Lizenzen,microsoft-defender-for-business-servers,Microsoft Defender for Business servers,NPO,monatlichVerpflichtung,1.16,,,80
+Microsoft Lizenzen,microsoft-defender-fuer-server-plan-1,Microsoft Defender für Server-Plan 1,Kommerziell,azureMonatlich,3.74,,Preis wird durch Azure Consumption-based abgerechnet,83
+Microsoft Lizenzen,microsoft-defender-fuer-server-plan-2,Microsoft Defender für Server-Plan 2,Kommerziell,azureMonatlich,11.23,,Preis wird durch Azure Consumption-based abgerechnet,84
+services,workplace-as-a-service,Workplace as a Service,Kommerziell,,43,,,8
+services,workplace-as-a-service-bis-20-user,Workplace as a Service (bis 20 User),Kommerziell,,53,,,9
+services,support-level-s-inkl-1-stunde-pro-user-pro-jahr,Support Level S (inkl. 1 Stunde pro User pro Jahr),Kommerziell,,0,ja,,10
+services,support-level-m-inkl-3-stunden-pro-user-pro-jahr,Support Level M (inkl. 3 Stunden pro User pro Jahr),Kommerziell,,30,,,11
+services,support-level-l-inkl-5-stunden-pro-user-pro-jahr,Support Level L (inkl. 5 Stunden pro User pro Jahr),Kommerziell,,60,,,12
+services,support-level-xl-inkl-10-stunden-pro-user-pro-jahr,Support Level XL (inkl. 10 Stunden pro User pro Jahr),Kommerziell,,125,,,13
+services,workplace-as-a-service-online-user-inkl-0-5-stunden-pro-user-pro-jahr,Workplace as a Service Online User (inkl. 0.5 Stunden pro User pro Jahr),Kommerziell,,20,,Inkl. Support Level XS (0.5h pro User pro Jahr) - Als Addon für WaaS,14
+services,cloud-backup-fuer-microsoft-365-unlimitierte-aufbewahrungszeit,Cloud Backup für Microsoft 365 (unlimitierte Aufbewahrungszeit),Kommerziell,,10,,,15
+services,cloud-backup-light-fuer-microsoft-365-3-jahre-aufbewahrungszeit,Cloud Backup Light für Microsoft 365 (3 Jahre Aufbewahrungszeit),Kommerziell,,7,,,16
+services,luware-managed-service,Luware - Managed Service,Kommerziell,,400,,,17
+services,scepman-managed-service,SCEPman - Managed Service,Kommerziell,,400,,,18
+services,seppmail-7-24-pikett,SEPPmail 7/24 Pikett,Kommerziell,,1000,,,19
+services,seppmail-managed-service,SEPPmail - Managed Service,Kommerziell,,500,,,20
+services,edr-endpoint-detection-und-response-clients,EDR (Endpoint Detection & Response) Clients,Kommerziell,,18,,ACHTUNG: benötigte Security Lizenzen müssen hinterlegt werden,21
+services,edr-endpoint-detection-und-response-server,EDR (Endpoint Detection & Response) Server,Kommerziell,,18,,ACHTUNG: benötigte Security Lizenzen müssen hinterlegt werden,22
+services,edr-und-xdr-extended-detection-und-response-clients,EDR & XDR (Extended Detection & Response) Clients,Kommerziell,,28,,ACHTUNG: benötigte Security Lizenzen müssen hinterlegt werden,23
+services,edr-und-xdr-extended-detection-und-response-server,EDR & XDR (Extended Detection & Response) Server,Kommerziell,,28,,ACHTUNG: benötigte Security Lizenzen müssen hinterlegt werden,24
+services,archivierung-fuer-microsoft-365-managed-service,Archivierung für Microsoft 365 - Managed Service,Kommerziell,,500,,,25
+services,erweiterte-oeffnungszeiten-07-00-08-00-17-00-18-00,Erweiterte Öffnungszeiten (07:00-08:00 / 17:00-18:00),Kommerziell,,900,,Erweiterte Öffnungszeiten für die entgegennahme von Anfragen,26
+services,itsm-integration-ticketbonding,ITSM-Integration (Ticketbonding),Kommerziell,,400,,,27
+addons,ahead-internet-lizenz-pro-monat,ahead Internet Lizenz (pro Monat),Kommerziell,,8,,Mindestabnahmemenge ist 50 User pro Monat oder fixer Preis von 400.-/Monat,132
+addons,letsignit-lizenzen-basic,Letsignit Lizenzen - Basic,Kommerziell,,1.16,,,133
+addons,letsignit-lizenzen-full,Letsignit Lizenzen - Full,Kommerziell,,1.45,,,134
+addons,avepoint-fly-server-global-object-migration-prepaid,AvePoint Fly Server Global Object Migration - Prepaid,Kommerziell,,0.58,,"Preis Pro Monat heruntergebrochen, muss aber jährlich im Voraus bezahlt werden (6.96CHF/Jahr/Objekt). Die Objekt-Definition findet ihr im Link",135
+addons,avepoint-fly-saas-global-object-migration-prepaid,AvePoint Fly SaaS Global Object Migration - Prepaid,Kommerziell,,0.6,,"Preis Pro Monat heruntergebrochen, muss aber jährlich im Voraus bezahlt werden (7.20CHF/Jahr/Objekt). Die Objekt-Definition findet ihr im Link",136
+addons,avepoint-fly-server-user-based-prepaid-monthly-price-yearly-upfront-payment,AvePoint FLY (Server) User based - Prepaid (Monthly Price - Yearly Upfront Payment),Kommerziell,,1.1,,"Preis Pro Monat heruntergebrochen, muss aber jährlich im Voraus bezahlt werden (13.20CHF/Jahr/User). - Achtung aktuell nicht via Marketplace erhältlich bitte an Marketplace-Crew wenden",137
+addons,avepoint-opus-analysis-pro-tb-pro-monat-monthly-comittment,AvePoint Opus Analysis (pro TB pro Monat) - monthly comittment,Kommerziell,,10.65,,Wird nur während der Analyse-Phase oder für allfällige erneuten Analysen benötigt. Preisgestaltung pro TB an Scans (unlimitierte Anzahl Scans - Bsp. 3.5TB wird auf 4TB lizenziert).,138
+addons,avepoint-opus-action-and-store-pro-tb-pro-monat-monthly-comittment,AvePoint Opus Action and Store (pro TB pro Monat) - monthly comittment,Kommerziell,,63.89,,Basierend auf dem größten TB Volumen der 2 Aktionen (Löschen oder Archivieren) - - Bsp. 3.5TB wird auf 4TB lizenziert),139
+addons,cloud-backup-data-export,Cloud Backup - Data Export,Kommerziell,,1.2,,Eine Einheit entspricht 1GB. (GB/1.20CHF) - Es handelt sich um einen Export der bisherigen Cloud Backups von Avepoint. Dies muss gemäss Prozess veranlasst werden bitte an Marketplace-Crew wenden,140
+addons,seppmail-lizenz-pro-user,SEPPmail Lizenz pro User,Kommerziell,,0,ja,siehe separates Lizenz-Sheet (OC-SEPPmail.cloud),141
+addons,scepman-lizenzen-pro-user,SCEPman Lizenzen pro User,Kommerziell,,0,ja,Offerings können durch das isolutions Marketplace-Quotation-Tool durchgeführt werden (siehe Sales-Guide). Bei Fragen/Unsicherheiten an license@isolutions.ch wenden. (NPOs haben 20% Rabatt),142
+addons,luware-advanced-routing,Luware - Advanced Routing,Kommerziell,,0,ja,Offerings können durch das isolutions Marketplace-Quotation-Tool durchgeführt werden (siehe Sales-Guide). Bei Fragen/Unsicherheiten an license@isolutions.ch wenden.,143
+addons,luware-enterprise-routing,Luware - Enterprise Routing,Kommerziell,,0,ja,Offerings können durch das isolutions Marketplace-Quotation-Tool durchgeführt werden (siehe Sales-Guide). Bei Fragen/Unsicherheiten an license@isolutions.ch wenden.,144
+addons,luware-contact-center-voice,Luware - Contact Center Voice,Kommerziell,,0,ja,Offerings können durch das isolutions Marketplace-Quotation-Tool durchgeführt werden (siehe Sales-Guide). Bei Fragen/Unsicherheiten an license@isolutions.ch wenden.,145
+addons,luware-contact-center-omnichannel,Luware - Contact Center Omnichannel,Kommerziell,,0,ja,Offerings können durch das isolutions Marketplace-Quotation-Tool durchgeführt werden (siehe Sales-Guide). Bei Fragen/Unsicherheiten an license@isolutions.ch wenden.,146
+addons,luware-contact-center-omnichannel-addon-only-with-contact-center-voice,Luware - Contact Center Omnichannel Addon (Only with Contact Center Voice),Kommerziell,,0,ja,Offerings können durch das isolutions Marketplace-Quotation-Tool durchgeführt werden (siehe Sales-Guide). Bei Fragen/Unsicherheiten an license@isolutions.ch wenden.,147
+addons,luware-attendant-console,Luware - Attendant Console,Kommerziell,,0,ja,Offerings können durch das isolutions Marketplace-Quotation-Tool durchgeführt werden (siehe Sales-Guide). Bei Fragen/Unsicherheiten an license@isolutions.ch wenden.,148
+addons,luware-interact,Luware - Interact,Kommerziell,,0,ja,Offerings können durch das isolutions Marketplace-Quotation-Tool durchgeführt werden (siehe Sales-Guide). Bei Fragen/Unsicherheiten an license@isolutions.ch wenden.,149
+addons,asc-compliance-uc-recording,ASC - Compliance UC Recording,Kommerziell,,35.9,,"Aufzeichnung von Meetings, Sprache, Video und Bildschirmfreigabe, Parallele Aufzeichnung, Individuelle Aufzeichnungs- und Archivierungsregeln Aufzeichnung auf Abruf, Individuelle Benutzerrechte und Zugriffsverwaltung Suche und Wiedergabe, Wiedergabeberechtigung, Reports, Gesprächssicherung, Geo-redundante Speicherung",150
+addons,asc-compliance-voice-recording,ASC - Compliance Voice Recording,Kommerziell,,18.6,,"Aufzeichnung von Meetings, Sprache ,und Bildschirmfreigabe,Parallele Aufzeichnung,Individuelle Aufzeichnungs- und ,Archivierungsregeln,Aufzeichnung auf Abruf,Individuelle Benutzerrechte und Zugriffsverwaltung ,Suche und Wiedergabe,Wiederholungsberechtigung,Reports ,Gesprächssicherung,Geo-redundante Speicherung",151
+addons,asc-add-on-chat-recording,ASC - Add-On Chat Recording,Kommerziell,,4.02,,Add-on zur Aufzeichnung von Chats,152
+addons,asc-storage-und-archiving-storage-500-gb-grs-area2,ASC - Storage & Archiving - Storage 500 GB – GRS (Area2),Kommerziell,,79.21,,"Zusätzliche Speicherpakete pro Kunde 500 GB für Audio oder Mehrkanal (Microsoft Azure Blockobjektspeicher, lokaler und georedundanter Speicher)Verfügbar als Hot- oder Archive-Tier-Speicher",153
+addons,asc-storage-und-archiving-storage-500-gb-lrs-area1,ASC - Storage & Archiving - Storage 500 GB – LRS (Area1),Kommerziell,,35.9,,"Zusätzliche Speicherpakete pro Kunde 500 GB für Audio oder Mehrkanal (Microsoft Azure Blockobjektspeicher, lokaler und georedundanter Speicher)Verfügbar als Hot- oder Archive-Tier-Speicher",154
+addons,asc-export-storage-500-gb,ASC - Export (Storage 500 GB),Kommerziell,,111.45,,"500-GB-Pakete für den Datenexport, die Übertragung in entfernte Regionen oder in andere Abonnements",155
+azureServices,aoaas-basis-service-ohne-waas-pro-tenant,AOaaS Basis Service ohne WaaS (pro Tenant),Kommerziell,,800,,Preis für AOaaS Kunden OHNE WaaS,159
+azureServices,aoaas-basis-service-mit-waas-pro-tenant,AOaaS Basis Service mit WaaS (pro Tenant),Kommerziell,,400,,Preis für AOaaS Kunden MIT WaaS,160
+azureServices,backup-fuer-azure-sql-managed-instance-pro-instanz,Backup für Azure SQL Managed Instance (pro Instanz),Kommerziell,,105,,,161
+azureServices,backup-fuer-datenbanken-pro-instanz,Backup für Datenbanken (pro Instanz),Kommerziell,,35,,,162
+azureServices,backup-fuer-fileshares-pro-instanz,Backup für Fileshares (pro Instanz),Kommerziell,,35,,,163
+azureServices,backup-fuer-blob-container-pro-instanz,Backup für Blob-Container (pro Instanz),Kommerziell,,35,,,164
+azureServices,backup-fuer-virtuelle-maschinen-pro-instanz,Backup für virtuelle Maschinen (pro Instanz),Kommerziell,,35,,,165
+azureServices,backup-fuer-sql-auf-virtuelle-maschine-pro-instanz,Backup für SQL auf virtuelle Maschine (pro Instanz),Kommerziell,,35,,,166
+azureServices,update-management-fuer-virtuelle-maschinen-pro-instanz,Update Management für virtuelle Maschinen (pro Instanz),Kommerziell,,45,,,167
+azureServices,aoaas-monitoring-fuer-app-services-pro-instanz,AOaaS - Monitoring für App Services (pro Instanz),Kommerziell,,35,,,168
+azureServices,aoaas-monitoring-fuer-datenbanken-pro-instanz,AOaaS - Monitoring für Datenbanken (pro Instanz),Kommerziell,,35,,,169
+azureServices,aoaas-monitoring-fuer-virtuelle-maschinen-pro-instanz,AOaaS - Monitoring für virtuelle Maschinen (pro Instanz),Kommerziell,,45,,,170
+azureServices,monitoring-fuer-network-security-groups-pro-tenant,Monitoring für Network Security Groups (pro Tenant),Kommerziell,,90,,,171
+azureServices,monitoring-fuer-virtuelle-netzwerke-pro-tenant,Monitoring für virtuelle Netzwerke (pro Tenant),Kommerziell,,90,,,172
+azureServices,monitoring-hybrid-connectivity-pro-tenant,Monitoring Hybrid Connectivity (pro Tenant),Kommerziell,,80,,,173
+azureServices,monitoring-hybrid-identity-pro-tenant,Monitoring Hybrid Identity (pro Tenant),Kommerziell,,115,,,174
+azureServices,monitoring-fuer-sql-managed-instances,Monitoring für SQL Managed Instances,Kommerziell,,150,,,175
+azureServices,benutzerdefinierte-monitoring-regeln-mit-basispaket-pro-regel,Benutzerdefinierte Monitoring Regeln (mit Basispaket) (pro Regel),Kommerziell,,5,,,176
+azureServices,azure-firewall-managed-service,Azure Firewall Managed Service,Kommerziell,,400,,,177
+azureServices,azure-web-application-firewall,Azure Web Application Firewall,Kommerziell,,500,,,178
+azureServices,update-management-fuer-hybrid-identity,Update Management für hybrid Identity,Kommerziell,,90,,,179
+azureServices,landingzone-pro-tenant,Landingzone (pro Tenant),Kommerziell,,,ja,,180
+azureServices,weitere-workloads-pro-tenant,Weitere Workloads (pro Tenant),Kommerziell,,,ja,,181
+azureServices,virtuellen-server-pro-tenant,Virtuellen Server (pro Tenant),Kommerziell,,,ja,,182
+azureServices,azure-virtual-desktop-for-application-virtualization-bis-99-concurrent-user-pro-single-host,Azure Virtual Desktop for Application Virtualization (bis 99 Concurrent User - pro Single-Host),Kommerziell,,180,,,183
+azureServices,azure-virtual-desktop-for-application-virtualization-bis-149-concurrent-user-pro-single-host,Azure Virtual Desktop for Application Virtualization (bis 149 Concurrent User - pro Single-Host),Kommerziell,,280,,,184
+azureServices,azure-virtual-desktop-for-application-virtualization-150-concurrent-user-single-host-oder-host-pool,Azure Virtual Desktop for Application Virtualization (150+ Concurrent User - Single-Host oder Host-Pool),Kommerziell,,,ja,,185
+azureServices,desktop-virtualization-windows-365-basis-service,Desktop Virtualization (Windows 365) - Basis Service,Kommerziell,,400,,,186
+azureServices,benutzerdefinierte-monitoring-regeln-ohne-basispaket-pro-regel,Benutzerdefinierte Monitoring Regeln (ohne Basispaket) (pro Regel),Kommerziell,,25,,,191

@@ -1,0 +1,62 @@
+{
+  "quelle": {
+    "preise": "Big Boss / SEPPmail-Tool — Partnerpreise CHF pro User und Monat, vor isolutions-Marge",
+    "namen": "OC-SEPPmail.cloud (nur Produktnamen; Preise dort 0 / nicht Quelle)",
+    "hinweis": "Konfigurator am Add-on «SEPPmail Lizenz pro User». Managed Service und 7/24 Pikett bleiben eigene Services. Partnerpreise hier eintragen (price) und preisOffen auf false setzen."
+  },
+  "modes": [
+    {
+      "id": "inline",
+      "name": "Inline",
+      "beschreibung": "Inline-Mailflow über SEPPmail.cloud"
+    },
+    {
+      "id": "parallel",
+      "name": "Parallel (M365)",
+      "beschreibung": "Parallele Integration mit Microsoft 365"
+    }
+  ],
+  "options": [
+    {
+      "id": "base-service",
+      "name": "Base service",
+      "unitLabel": "pro User / Monat",
+      "price": null,
+      "preisOffen": true,
+      "defaultIncluded": true
+    },
+    {
+      "id": "sign-encrypt",
+      "name": "Sign+Encrypt",
+      "unitLabel": "pro User / Monat",
+      "price": null,
+      "preisOffen": true,
+      "defaultIncluded": false
+    },
+    {
+      "id": "user-certificate",
+      "name": "User certificate",
+      "unitLabel": "pro User / Monat",
+      "price": null,
+      "preisOffen": true,
+      "defaultIncluded": false
+    },
+    {
+      "id": "hin-gateway",
+      "name": "HIN Gateway",
+      "unitLabel": "pro User / Monat",
+      "price": null,
+      "preisOffen": true,
+      "defaultIncluded": false
+    },
+    {
+      "id": "m365-parallel-integration",
+      "name": "M365 (parallel) integration",
+      "unitLabel": "pro User / Monat",
+      "price": null,
+      "preisOffen": true,
+      "defaultIncluded": false,
+      "modes": ["parallel"]
+    }
+  ]
+}

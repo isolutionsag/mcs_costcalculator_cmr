@@ -10,5 +10,25 @@
   "buildPath": "./dist",
   "buildCommand": "npm run build",
   "buildEntryPoint": "index.html",
-  "repositoryId": "d4419063-c388-4065-a764-c2aec3054c76"
+  "repositoryId": "d4419063-c388-4065-a764-c2aec3054c76",
+  "connectionReferences": {
+    "0b5dbb30-4e0a-45b8-b0c0-c0305aa295a2": {
+      "id": "/providers/Microsoft.PowerApps/apis/shared_commondataserviceforapps",
+      "displayName": "Microsoft Dataverse",
+      "dataSources": [
+        "commondataserviceforapps",
+        "mcs_kalkulation"
+      ],
+      "authenticationType": "Oauth",
+      "dataSets": {
+        "https://org71950d06.api.crm17.dynamics.com": {
+          "dataSources": {
+            "mcs_kalkulation": {
+              "tableName": "mcs_kalkulations"
+            }
+          }
+        }
+      }
+    }
+  }
 }

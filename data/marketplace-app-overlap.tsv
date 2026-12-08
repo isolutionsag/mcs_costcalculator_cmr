@@ -1,0 +1,25 @@
+marketplaceId	marketplace	serviceName	displayName	productId	productName
+32223	WaaS / O365aaS	440484_DesktopVirtualizationWindows365BasisService_39047	Desktop Virtualization (Windows 365) - Basis Service	desktop-virtualization-windows-365-basis-service	Desktop Virtualization (Windows 365) - Basis Service
+33601	AvePoint managed	440484_CloudBackupDataExport_55026	Cloud Backup - Data Export	cloud-backup-data-export	Cloud Backup - Data Export
+33602	AvePoint unmanaged	440484_CloudBackupDataExport_55026	Cloud Backup - Data Export	cloud-backup-data-export	Cloud Backup - Data Export
+33912	AOaaS	440484_AzureFirewallManagedService_15687	Azure Firewall Managed Service	azure-firewall-managed-service	Azure Firewall Managed Service
+33912	AOaaS	440484_AzureWebApplicationFirewall_43245	Azure Web Application Firewall	azure-web-application-firewall	Azure Web Application Firewall
+33912	AOaaS	440484_BackupfrAzureSQLManagedInstance_53865	Backup für Azure SQL Managed Instance	backup-fuer-azure-sql-managed-instance-pro-instanz	Backup für Azure SQL Managed Instance (pro Instanz)
+33912	AOaaS	440484_MonitoringfrNetworkSecurityGroups_54878	Monitoring für Network Security Groups	monitoring-fuer-network-security-groups-pro-tenant	Monitoring für Network Security Groups (pro Tenant)
+33912	AOaaS	440484_MonitoringfrSQLManagedInstance_41957	Monitoring für SQL Managed Instance	monitoring-fuer-sql-managed-instances	Monitoring für SQL Managed Instances
+33912	AOaaS	440484_MonitoringfrvirtuelleNetzwerke_36378	Monitoring für virtuelle Netzwerke	monitoring-fuer-virtuelle-netzwerke-pro-tenant	Monitoring für virtuelle Netzwerke (pro Tenant)
+33912	AOaaS	440484_UpdateManagementfrhybridIdentity_75796	Update Management für hybrid Identity	update-management-fuer-hybrid-identity	Update Management für hybrid Identity
+33912	AOaaS	440484_UpdateManagementfrvirtuelleMaschinen_58551	Update Management für virtuelle Maschinen	update-management-fuer-virtuelle-maschinen-pro-instanz	Update Management für virtuelle Maschinen (pro Instanz)
+34075	NCE Standard	101653_ExchanOnlinePlan1_91954	(NCE) Exchange Online (Plan 1)	exchange-online-plan-1	Exchange Online Plan 1
+34075	NCE Standard	101653_ExchanOnlinePlan2_78170	(NCE) Exchange Online (Plan 2)	exchange-online-plan-2	Exchange Online Plan 2
+34075	NCE Standard	101653_Micros365AudioConfer_27959	(NCE) Microsoft 365 Audio Conferencing	microsoft-365-audio-conferencing	Microsoft 365 Audio Conferencing
+34075	NCE Standard	101653_Micros365F5SecuriAddon_68932	(NCE) Microsoft Defender Suite Add-on FLW	microsoft-defender-suite-addon	Microsoft Defender Suite - Addon
+34075	NCE Standard	101653_MicrosDefendForEndpoiP2_16601	(NCE) Microsoft Defender for Endpoint P2	microsoft-defender-for-endpoint-p2	Microsoft Defender for Endpoint P2
+34075	NCE Standard	101653_MicrosDefendForOffice365Plan1_59133	(NCE) Microsoft Defender for Office 365 (Plan 1)	microsoft-defender-for-office-365-plan-1	Microsoft Defender for Office 365 (Plan 1)
+34075	NCE Standard	101653_MicrosDefendForOffice365Plan2_65327	(NCE) Microsoft Defender for Office 365 (Plan 2)	microsoft-defender-for-office-365-plan-2	Microsoft Defender for Office 365 (Plan 2)
+34075	NCE Standard	101653_NCEMicrosDefendForBusineServer_90863	(NCE) Microsoft Defender for Business servers	microsoft-defender-for-business-servers	Microsoft Defender for Business servers
+35891	MCS 3rd-Party	440484_ArchivingServiceManagedService_76107	Archivierung für Microsoft 365 - Managed Service	archivierung-fuer-microsoft-365-managed-service	Archivierung für Microsoft 365 - Managed Service
+35891	MCS 3rd-Party	440484_ManagedServiceSEPPmail_13424	SEPPmail Managed Service	seppmail-managed-service	SEPPmail - Managed Service
+35891	MCS 3rd-Party	440484_SCEPmanManagedService_22524	SCEPman Managed Service	scepman-managed-service	SCEPman - Managed Service
+48332	WaaS 2.0	440484_EndpointManagement_36839	WaaS Endpoint Management	endpoint-management	Endpoint Management
+48332	WaaS 2.0	440484_Microsoft365Management_80312	WaaS Microsoft 365 Management	m365-management	Microsoft 365 Management

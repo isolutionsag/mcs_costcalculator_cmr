@@ -1,0 +1,159 @@
+productName	marketplace	displayName	appPrice	charge	purchase	suggestedRetail	custom
+Microsoft 365 Management	WaaS 2.0 Marketplace	WaaS Microsoft 365 Management	inkl 16.68 / exkl 9.77	Base fee **(Anzahl User)**	0.00	7.00	7.00
+Endpoint Management	WaaS 2.0 Marketplace	WaaS Endpoint Management	inkl 27.59 / exkl 16.15	Base fee **(Anzahl User)**	0.00	19.50	19.50
+ISAE3402	WaaS / O365aaS Marketplace	ISAE 3402 Berichtswesen	600.00	Base fee **(Anzahl)**	0.00	0.00	0.00
+Exchange Online Plan 1	Standard-NCE-CSP-Marketplace (Microsoft licenses)	(NCE) Exchange Online (Plan 1)	Jahr voraus 3.20; Jahr Verpflichtung 3.36; Monat 3.84	Billing Type = Monthly (with 1-year commitment) - P1Y **(Quantity)**	2.86	3.36	3.36
+Exchange Online Plan 1	Standard-NCE-CSP-Marketplace (Microsoft licenses)	(NCE) Exchange Online (Plan 1)	Jahr voraus 3.20; Jahr Verpflichtung 3.36; Monat 3.84	Billing Type = Prepaid (with 1-year commitment) - P1Y **(Quantity)**	2.72	3.20	3.20
+Exchange Online Plan 1	Standard-NCE-CSP-Marketplace (Microsoft licenses)	(NCE) Exchange Online (Plan 1)	Jahr voraus 3.20; Jahr Verpflichtung 3.36; Monat 3.84	Billing Type = Monthly (with 1-month commitment) - P1M **(Quantity)**	3.26	3.84	3.84
+Exchange Online Plan 1	Standard-NCE-CSP-Marketplace (Microsoft licenses)	(NCE) Exchange Online (Plan 1)	Jahr voraus 3.20; Jahr Verpflichtung 3.36; Monat 3.84	Billing Type = Extended service term - P1M **(Quantity)**	3.36	3.96	3.96
+Exchange Online Plan 2	Standard-NCE-CSP-Marketplace (Microsoft licenses)	(NCE) Exchange Online (Plan 2)	Jahr voraus 6.50; Jahr Verpflichtung 6.83; Monat 7.80	Billing Type = Monthly (with 1-year commitment) - P1Y **(Quantity)**	5.80	6.82	6.82
+Exchange Online Plan 2	Standard-NCE-CSP-Marketplace (Microsoft licenses)	(NCE) Exchange Online (Plan 2)	Jahr voraus 6.50; Jahr Verpflichtung 6.83; Monat 7.80	Billing Type = Prepaid (with 1-year commitment) - P1Y **(Quantity)**	5.53	6.50	6.50
+Exchange Online Plan 2	Standard-NCE-CSP-Marketplace (Microsoft licenses)	(NCE) Exchange Online (Plan 2)	Jahr voraus 6.50; Jahr Verpflichtung 6.83; Monat 7.80	Billing Type = Monthly (with 1-month commitment) - P1M **(Quantity)**	6.63	7.80	7.80
+Exchange Online Plan 2	Standard-NCE-CSP-Marketplace (Microsoft licenses)	(NCE) Exchange Online (Plan 2)	Jahr voraus 6.50; Jahr Verpflichtung 6.83; Monat 7.80	Billing Type = Extended service term - P1M **(Quantity)**	6.83	8.03	8.03
+Teams Phone Standard License	Standard-NCE-CSP-Marketplace (Microsoft licenses)	(NCE) Microsoft Teams Phone Standard	Jahr voraus 8.10; Jahr Verpflichtung 8.51; Monat 9.72	Billing Type = Monthly (with 1-year commitment) - P1Y **(Quantity)**	6.80	8.51	8.51
+Teams Phone Standard License	Standard-NCE-CSP-Marketplace (Microsoft licenses)	(NCE) Microsoft Teams Phone Standard	Jahr voraus 8.10; Jahr Verpflichtung 8.51; Monat 9.72	Billing Type = Prepaid (with 1-year commitment) - P1Y **(Quantity)**	6.48	8.10	8.10
+Teams Phone Standard License	Standard-NCE-CSP-Marketplace (Microsoft licenses)	(NCE) Microsoft Teams Phone Standard	Jahr voraus 8.10; Jahr Verpflichtung 8.51; Monat 9.72	Billing Type = Monthly (with 1-month commitment) - P1M **(Quantity)**	7.78	9.72	9.72
+Teams Phone Standard License	Standard-NCE-CSP-Marketplace (Microsoft licenses)	(NCE) Microsoft Teams Phone Standard	Jahr voraus 8.10; Jahr Verpflichtung 8.51; Monat 9.72	Billing Type = Extended service term - P1M **(Quantity)**	8.01	10.01	10.01
+Microsoft 365 Audio Conferencing	Standard-NCE-CSP-Marketplace (Microsoft licenses)	(NCE) Microsoft 365 Audio Conferencing	Jahr voraus 2.00; Jahr Verpflichtung 2.10; Monat 2.40	Billing Type = Monthly (with 1-year commitment) - P1Y **(Quantity)**	2.10	2.10	2.10
+Microsoft 365 Audio Conferencing	Standard-NCE-CSP-Marketplace (Microsoft licenses)	(NCE) Microsoft 365 Audio Conferencing	Jahr voraus 2.00; Jahr Verpflichtung 2.10; Monat 2.40	Billing Type = Prepaid (with 1-year commitment) - P1Y **(Quantity)**	2.00	2.00	2.00
+Microsoft 365 Audio Conferencing	Standard-NCE-CSP-Marketplace (Microsoft licenses)	(NCE) Microsoft 365 Audio Conferencing	Jahr voraus 2.00; Jahr Verpflichtung 2.10; Monat 2.40	Billing Type = Monthly (with 1-month commitment) - P1M **(Quantity)**	2.40	2.40	2.40
+Microsoft 365 Audio Conferencing	Standard-NCE-CSP-Marketplace (Microsoft licenses)	(NCE) Microsoft 365 Audio Conferencing	Jahr voraus 2.00; Jahr Verpflichtung 2.10; Monat 2.40	Billing Type = Extended service term - P1M **(Quantity)**	2.47	2.47	2.47
+Microsoft Defender for Endpoint P2	Standard-NCE-CSP-Marketplace (Microsoft licenses)	(NCE) Microsoft Defender for Endpoint P2	Jahr voraus 4.20; Jahr Verpflichtung 4.41; Monat 5.04	Billing Type = Monthly (with 1-year commitment) - P1Y **(Quantity)**	3.53	4.41	4.41
+Microsoft Defender for Endpoint P2	Standard-NCE-CSP-Marketplace (Microsoft licenses)	(NCE) Microsoft Defender for Endpoint P2	Jahr voraus 4.20; Jahr Verpflichtung 4.41; Monat 5.04	Billing Type = Prepaid (with 1-year commitment) - P1Y **(Quantity)**	3.36	4.20	4.20
+Microsoft Defender for Endpoint P2	Standard-NCE-CSP-Marketplace (Microsoft licenses)	(NCE) Microsoft Defender for Endpoint P2	Jahr voraus 4.20; Jahr Verpflichtung 4.41; Monat 5.04	Billing Type = Monthly (with 1-month commitment) - P1M **(Quantity)**	4.03	5.04	5.04
+Microsoft Defender for Endpoint P2	Standard-NCE-CSP-Marketplace (Microsoft licenses)	(NCE) Microsoft Defender for Endpoint P2	Jahr voraus 4.20; Jahr Verpflichtung 4.41; Monat 5.04	Billing Type = Extended service term - P1M **(Quantity)**	4.15	5.19	5.19
+Microsoft Defender for Office 365 (Plan 1)	Standard-NCE-CSP-Marketplace (Microsoft licenses)	(NCE) Microsoft Defender for Office 365 (Plan 1)	Jahr voraus 1.62; Jahr Verpflichtung 1.70; Monat 1.94	Billing Type = Monthly (with 1-year commitment) - P1Y **(Quantity)**	1.36	1.70	1.70
+Microsoft Defender for Office 365 (Plan 1)	Standard-NCE-CSP-Marketplace (Microsoft licenses)	(NCE) Microsoft Defender for Office 365 (Plan 1)	Jahr voraus 1.62; Jahr Verpflichtung 1.70; Monat 1.94	Billing Type = Prepaid (with 1-year commitment) - P1Y **(Quantity)**	1.30	1.62	1.62
+Microsoft Defender for Office 365 (Plan 1)	Standard-NCE-CSP-Marketplace (Microsoft licenses)	(NCE) Microsoft Defender for Office 365 (Plan 1)	Jahr voraus 1.62; Jahr Verpflichtung 1.70; Monat 1.94	Billing Type = Monthly (with 1-month commitment) - P1M **(Quantity)**	1.56	1.94	1.94
+Microsoft Defender for Office 365 (Plan 1)	Standard-NCE-CSP-Marketplace (Microsoft licenses)	(NCE) Microsoft Defender for Office 365 (Plan 1)	Jahr voraus 1.62; Jahr Verpflichtung 1.70; Monat 1.94	Billing Type = Extended service term - P1M **(Quantity)**	1.60	2.00	2.00
+Microsoft Defender for Office 365 (Plan 2)	Standard-NCE-CSP-Marketplace (Microsoft licenses)	(NCE) Microsoft Defender for Office 365 (Plan 2)	Jahr voraus 4.00; Jahr Verpflichtung 4.20; Monat 4.80	Billing Type = Monthly (with 1-year commitment) - P1Y **(Quantity)**	3.36	4.20	4.20
+Microsoft Defender for Office 365 (Plan 2)	Standard-NCE-CSP-Marketplace (Microsoft licenses)	(NCE) Microsoft Defender for Office 365 (Plan 2)	Jahr voraus 4.00; Jahr Verpflichtung 4.20; Monat 4.80	Billing Type = Prepaid (with 1-year commitment) - P1Y **(Quantity)**	3.20	4.00	4.00
+Microsoft Defender for Office 365 (Plan 2)	Standard-NCE-CSP-Marketplace (Microsoft licenses)	(NCE) Microsoft Defender for Office 365 (Plan 2)	Jahr voraus 4.00; Jahr Verpflichtung 4.20; Monat 4.80	Billing Type = Monthly (with 1-month commitment) - P1M **(Quantity)**	3.84	4.80	4.80
+Microsoft Defender for Office 365 (Plan 2)	Standard-NCE-CSP-Marketplace (Microsoft licenses)	(NCE) Microsoft Defender for Office 365 (Plan 2)	Jahr voraus 4.00; Jahr Verpflichtung 4.20; Monat 4.80	Billing Type = Extended service term - P1M **(Quantity)**	3.96	4.94	4.94
+Microsoft Defender for Business servers	Standard-NCE-CSP-Marketplace (Microsoft licenses)	(NCE) Microsoft Defender for Business servers	Jahr voraus 2.40; Jahr Verpflichtung 2.52; Monat 2.88	Billing Type = Prepaid (with 3-year commitment) - P3Y **(Quantity)**	1.92	2.40	2.40
+Microsoft Defender for Business servers	Standard-NCE-CSP-Marketplace (Microsoft licenses)	(NCE) Microsoft Defender for Business servers	Jahr voraus 2.40; Jahr Verpflichtung 2.52; Monat 2.88	Billing Type = Annual Prepaid (with 3-year commitment) - P3Y **(Quantity)**	1.92	2.40	2.40
+Microsoft Defender for Business servers	Standard-NCE-CSP-Marketplace (Microsoft licenses)	(NCE) Microsoft Defender for Business servers	Jahr voraus 2.40; Jahr Verpflichtung 2.52; Monat 2.88	Billing Type = Monthly (with 1-year commitment) - P1Y **(Quantity)**	2.02	2.52	2.52
+Microsoft Defender for Business servers	Standard-NCE-CSP-Marketplace (Microsoft licenses)	(NCE) Microsoft Defender for Business servers	Jahr voraus 2.40; Jahr Verpflichtung 2.52; Monat 2.88	Billing Type = Prepaid (with 1-year commitment) - P1Y **(Quantity)**	1.92	2.40	2.40
+Microsoft Defender for Business servers	Standard-NCE-CSP-Marketplace (Microsoft licenses)	(NCE) Microsoft Defender for Business servers	Jahr voraus 2.40; Jahr Verpflichtung 2.52; Monat 2.88	Billing Type = Monthly (with 1-month commitment) - P1M **(Quantity)**	2.30	2.88	2.88
+Microsoft Defender for Business servers	Standard-NCE-CSP-Marketplace (Microsoft licenses)	(NCE) Microsoft Defender for Business servers	Jahr voraus 2.40; Jahr Verpflichtung 2.52; Monat 2.88	Billing Type = Extended service term - P1M **(Quantity)**	2.37	2.97	2.97
+Workplace as a Service Online User (inkl. 0.5 Stunden pro User pro Jahr)	WaaS / O365aaS Marketplace	Workplace as a Service Online User (inkl. Support Level XS)	20.00	Base fee **(Anzahl WaaS User)**	0.00	20.00	20.00
+Cloud Backup für Microsoft 365 (unlimitierte Aufbewahrungszeit)	WaaS / O365aaS Marketplace	Cloud Backup für Microsoft 365	10.00	Base fee **(Anzahl Cloud Backup User)**	0.00	10.00	10.00
+SCEPman - Managed Service	MCS 3rd-Party License & Managed Services	SCEPman Managed Service	400.00	Base fee **(Anzahl)**	0.00	400.00	400.00
+SEPPmail - Managed Service	MCS 3rd-Party License & Managed Services	SEPPmail Managed Service	500.00	Base fee **(Anzahl Service)**	0.00	500.00	500.00
+EDR (Endpoint Detection & Response) Clients	CS Security Operations	EDR (Endpoint Detection & Response) Clients	18.00	Base fee **(Anzahl EDR Clients)**	0.00	18.00	18.00
+EDR (Endpoint Detection & Response) Server	CS Security Operations	EDR (Endpoint Detection & Response) Server	18.00	Base fee **(Anzahl EDR Server)**	0.00	18.00	18.00
+Archivierung für Microsoft 365 - Managed Service	MCS 3rd-Party License & Managed Services	Archivierung für Microsoft 365 - Managed Service	500.00	Base fee **(Anzahl Services)**	0.00	500.00	500.00
+ITSM-Integration (Ticketbonding)	MCS 3rd-Party License & Managed Services	Ticketbonding	400.00	Base fee **(Anzahl)**	0.00	400.00	400.00
+AvePoint Fly Server Global Object Migration - Prepaid	Standard-3rd-Party Marketplace without Backup-licenses (Adobe, Printix, Teamviewer,etc.)	AvePoint Fly Server Global Object Migration - Annual Pay Upfront	0.58	Base fee **(Number of Objects)**	0.54	0.58	0.58
+AvePoint Opus Analysis (pro TB pro Monat) - monthly comittment	Standard 3rd-Party M365 Backup- & Archive-licenses managed by isolutions (AvePoint) - MCS M365 Cloud Backup or OPUS managed is mandatory	Opus Analysis	10.65	Base fee	0.00	0.00	0.00
+AvePoint Opus Analysis (pro TB pro Monat) - monthly comittment	Standard 3rd-Party M365 Backup- & Archive-licenses managed by isolutions (AvePoint) - MCS M365 Cloud Backup or OPUS managed is mandatory	Opus Analysis	10.65	Base fee	0.00	0.00	0.00
+AvePoint Opus Analysis (pro TB pro Monat) - monthly comittment	Standard 3rd-Party M365 Backup- & Archive-licenses managed by isolutions (AvePoint) - MCS M365 Cloud Backup or OPUS managed is mandatory	Opus Analysis	10.65	Base fee **(Number of TB)**	9.87	10.65	10.65
+AvePoint Opus Action and Store (pro TB pro Monat) - monthly comittment	Standard 3rd-Party M365 Backup- & Archive-licenses managed by isolutions (AvePoint) - MCS M365 Cloud Backup or OPUS managed is mandatory	Opus Action and Store	63.89	Base fee	0.00	0.00	0.00
+AvePoint Opus Action and Store (pro TB pro Monat) - monthly comittment	Standard 3rd-Party M365 Backup- & Archive-licenses managed by isolutions (AvePoint) - MCS M365 Cloud Backup or OPUS managed is mandatory	Opus Action and Store	63.89	Base fee	0.00	0.00	0.00
+AvePoint Opus Action and Store (pro TB pro Monat) - monthly comittment	Standard 3rd-Party M365 Backup- & Archive-licenses managed by isolutions (AvePoint) - MCS M365 Cloud Backup or OPUS managed is mandatory	Opus Action and Store	63.89	Base fee **(Number of TB)**	59.19	63.89	63.89
+Cloud Backup - Data Export	Standard 3rd-Party M365 Backup- & Archive-licenses managed by isolutions (AvePoint) - MCS M365 Cloud Backup or OPUS managed is mandatory	Cloud Backup - Data Export	1.20	Base fee **(GB (Kompletter Export))**	0.00	1.20	1.20
+Luware - Advanced Routing	MCS Special-3rd-Party Licenses Implementation 	Luware Nimbus - Advanced Routing - Annual - New		Service Range = 1-4 **(Service Anzahl)**	0.00	98.00	98.00
+Luware - Advanced Routing	MCS Special-3rd-Party Licenses Implementation 	Luware Nimbus - Advanced Routing - Annual - New		Service Range = 5-9 **(Service Anzahl)**	0.00	98.00	98.00
+Luware - Advanced Routing	MCS Special-3rd-Party Licenses Implementation 	Luware Nimbus - Advanced Routing - Annual - New		Service Range = 10-14 **(Service Anzahl)**	0.00	92.00	92.00
+Luware - Advanced Routing	MCS Special-3rd-Party Licenses Implementation 	Luware Nimbus - Advanced Routing - Annual - New		Service Range = 15-24 **(Service Anzahl)**	0.00	92.00	92.00
+Luware - Advanced Routing	MCS Special-3rd-Party Licenses Implementation 	Luware Nimbus - Advanced Routing - Annual - New		Service Range = 25-49 **(Service Anzahl)**	0.00	77.00	77.00
+Luware - Advanced Routing	MCS Special-3rd-Party Licenses Implementation 	Luware Nimbus - Advanced Routing - Annual - New		Service Range = 50-100 **(Service Anzahl)**	0.00	67.00	67.00
+Luware - Advanced Routing	MCS Special-3rd-Party Licenses Implementation 	Luware Nimbus - Advanced Routing - Annual - New		Base fee **(Service Anzahl)**	0.00	0.00	0.00
+Luware - Enterprise Routing	MCS Special-3rd-Party Licenses Implementation 	Luware Nimbus - Enterprise Routing Bundle - Annual - New		Service Range = 1-4 **(Service Anzahl)**	0.00	195.00	195.00
+Luware - Enterprise Routing	MCS Special-3rd-Party Licenses Implementation 	Luware Nimbus - Enterprise Routing Bundle - Annual - New		Service Range = 5-9 **(Service Anzahl)**	0.00	195.00	195.00
+Luware - Enterprise Routing	MCS Special-3rd-Party Licenses Implementation 	Luware Nimbus - Enterprise Routing Bundle - Annual - New		Service Range = 10-14 **(Service Anzahl)**	0.00	185.00	185.00
+Luware - Enterprise Routing	MCS Special-3rd-Party Licenses Implementation 	Luware Nimbus - Enterprise Routing Bundle - Annual - New		Service Range = 15-24 **(Service Anzahl)**	0.00	185.00	185.00
+Luware - Enterprise Routing	MCS Special-3rd-Party Licenses Implementation 	Luware Nimbus - Enterprise Routing Bundle - Annual - New		Service Range = 25-49 **(Service Anzahl)**	0.00	154.00	154.00
+Luware - Enterprise Routing	MCS Special-3rd-Party Licenses Implementation 	Luware Nimbus - Enterprise Routing Bundle - Annual - New		Service Range = 50-100 **(Service Anzahl)**	0.00	134.00	134.00
+Luware - Enterprise Routing	MCS Special-3rd-Party Licenses Implementation 	Luware Nimbus - Enterprise Routing Bundle - Annual - New		Base fee **(Service Anzahl)**	0.00	0.00	0.00
+Luware - Contact Center Omnichannel	MCS Special-3rd-Party Licenses Implementation 	Luware Nimbus - Contact Center Omnichannel - Annual - New		User Range = 1-4 **(User Anzahl)**	0.00	136.00	136.00
+Luware - Contact Center Omnichannel	MCS Special-3rd-Party Licenses Implementation 	Luware Nimbus - Contact Center Omnichannel - Annual - New		User Range = 5-9 **(User Anzahl)**	0.00	136.00	136.00
+Luware - Contact Center Omnichannel	MCS Special-3rd-Party Licenses Implementation 	Luware Nimbus - Contact Center Omnichannel - Annual - New		User Range = 10-14 **(User Anzahl)**	0.00	120.00	120.00
+Luware - Contact Center Omnichannel	MCS Special-3rd-Party Licenses Implementation 	Luware Nimbus - Contact Center Omnichannel - Annual - New		User Range = 15-24 **(User Anzahl)**	0.00	120.00	120.00
+Luware - Contact Center Omnichannel	MCS Special-3rd-Party Licenses Implementation 	Luware Nimbus - Contact Center Omnichannel - Annual - New		User Range = 25-49 **(User Anzahl)**	0.00	104.00	104.00
+Luware - Contact Center Omnichannel	MCS Special-3rd-Party Licenses Implementation 	Luware Nimbus - Contact Center Omnichannel - Annual - New		User Range = 50-100 **(User Anzahl)**	0.00	97.00	97.00
+Luware - Contact Center Omnichannel	MCS Special-3rd-Party Licenses Implementation 	Luware Nimbus - Contact Center Omnichannel - Annual - New		Base fee **(User Anzahl)**	0.00	0.00	0.00
+Luware - Contact Center Omnichannel Addon (Only with Contact Center Voice)	MCS Special-3rd-Party Licenses Implementation 	Luware Nimbus - Contact Center Omnichannel Add-on  - Annual - New		User Range = 1-4 **(User Anzahl)**	0.00	26.00	26.00
+Luware - Contact Center Omnichannel Addon (Only with Contact Center Voice)	MCS Special-3rd-Party Licenses Implementation 	Luware Nimbus - Contact Center Omnichannel Add-on  - Annual - New		User Range = 5-9 **(User Anzahl)**	0.00	26.00	26.00
+Luware - Contact Center Omnichannel Addon (Only with Contact Center Voice)	MCS Special-3rd-Party Licenses Implementation 	Luware Nimbus - Contact Center Omnichannel Add-on  - Annual - New		User Range = 10-14 **(User Anzahl)**	0.00	21.00	21.00
+Luware - Contact Center Omnichannel Addon (Only with Contact Center Voice)	MCS Special-3rd-Party Licenses Implementation 	Luware Nimbus - Contact Center Omnichannel Add-on  - Annual - New		User Range = 15-24 **(User Anzahl)**	0.00	21.00	21.00
+Luware - Contact Center Omnichannel Addon (Only with Contact Center Voice)	MCS Special-3rd-Party Licenses Implementation 	Luware Nimbus - Contact Center Omnichannel Add-on  - Annual - New		User Range = 25-49 **(User Anzahl)**	0.00	16.00	16.00
+Luware - Contact Center Omnichannel Addon (Only with Contact Center Voice)	MCS Special-3rd-Party Licenses Implementation 	Luware Nimbus - Contact Center Omnichannel Add-on  - Annual - New		User Range = 50-100 **(User Anzahl)**	0.00	14.00	14.00
+Luware - Contact Center Omnichannel Addon (Only with Contact Center Voice)	MCS Special-3rd-Party Licenses Implementation 	Luware Nimbus - Contact Center Omnichannel Add-on  - Annual - New		Base fee **(User Anzahl)**	0.00	0.00	0.00
+Luware - Attendant Console	MCS Special-3rd-Party Licenses Implementation 	Luware Nimbus - Attendant Console Bundle - Annual - New		User Range = 1-4 **(User Anzahl)**	0.00	119.00	119.00
+Luware - Attendant Console	MCS Special-3rd-Party Licenses Implementation 	Luware Nimbus - Attendant Console Bundle - Annual - New		User Range = 5-9 **(User Anzahl)**	0.00	119.00	119.00
+Luware - Attendant Console	MCS Special-3rd-Party Licenses Implementation 	Luware Nimbus - Attendant Console Bundle - Annual - New		User Range = 10-14 **(User Anzahl)**	0.00	108.00	108.00
+Luware - Attendant Console	MCS Special-3rd-Party Licenses Implementation 	Luware Nimbus - Attendant Console Bundle - Annual - New		User Range = 15-24 **(User Anzahl)**	0.00	108.00	108.00
+Luware - Attendant Console	MCS Special-3rd-Party Licenses Implementation 	Luware Nimbus - Attendant Console Bundle - Annual - New		User Range = 25-49 **(User Anzahl)**	0.00	96.00	96.00
+Luware - Attendant Console	MCS Special-3rd-Party Licenses Implementation 	Luware Nimbus - Attendant Console Bundle - Annual - New		User Range = 50-100 **(User Anzahl)**	0.00	90.00	90.00
+Luware - Attendant Console	MCS Special-3rd-Party Licenses Implementation 	Luware Nimbus - Attendant Console Bundle - Annual - New		Base fee **(User Anzahl)**	0.00	0.00	0.00
+Luware - Interact	MCS Special-3rd-Party Licenses Implementation 	Luware Nimbus Interact - Annual  - New		User Range = 1-4 **(User Anzahl)**	0.00	45.00	45.00
+Luware - Interact	MCS Special-3rd-Party Licenses Implementation 	Luware Nimbus Interact - Annual  - New		User Range = 5-9 **(User Anzahl)**	0.00	45.00	45.00
+Luware - Interact	MCS Special-3rd-Party Licenses Implementation 	Luware Nimbus Interact - Annual  - New		User Range = 10-14 **(User Anzahl)**	0.00	36.00	36.00
+Luware - Interact	MCS Special-3rd-Party Licenses Implementation 	Luware Nimbus Interact - Annual  - New		User Range = 15-24 **(User Anzahl)**	0.00	36.00	36.00
+Luware - Interact	MCS Special-3rd-Party Licenses Implementation 	Luware Nimbus Interact - Annual  - New		User Range = 25-49 **(User Anzahl)**	0.00	27.00	27.00
+Luware - Interact	MCS Special-3rd-Party Licenses Implementation 	Luware Nimbus Interact - Annual  - New		User Range = 50-100 **(User Anzahl)**	0.00	23.00	23.00
+Luware - Interact	MCS Special-3rd-Party Licenses Implementation 	Luware Nimbus Interact - Annual  - New		Base fee **(User Anzahl)**	0.00	0.00	0.00
+Backup für Azure SQL Managed Instance (pro Instanz)	AOaaS Marketplace	Backup für Azure SQL Managed Instance	105.00	Base fee **(Anzahl)**	0.00	105.00	105.00
+Backup für Datenbanken (pro Instanz)	AOaaS Marketplace	Backup für Datenbank	35.00	Base fee **(Anzahl)**	0.00	35.00	35.00
+Backup für Fileshares (pro Instanz)	AOaaS Marketplace	Backup für Fileshare	35.00	Base fee **(Anzahl)**	0.00	35.00	35.00
+Backup für Blob-Container (pro Instanz)	AOaaS Marketplace	Backup für Blob-Container	35.00	Base fee **(Anzahl)**	0.00	35.00	35.00
+Backup für virtuelle Maschinen (pro Instanz)	AOaaS Marketplace	Backup für virtuelle Maschine	35.00	Base fee **(Anzahl)**	0.00	35.00	35.00
+Update Management für virtuelle Maschinen (pro Instanz)	AOaaS Marketplace	Update Management für virtuelle Maschinen	45.00	Base fee **(Anzahl)**	0.00	45.00	45.00
+AOaaS - Monitoring für App Services (pro Instanz)	AOaaS Marketplace	Monitoring für App Service	35.00	Base fee **(Anzahl)**	0.00	35.00	35.00
+AOaaS - Monitoring für Datenbanken (pro Instanz)	AOaaS Marketplace	Monitoring für Datenbank	35.00	Base fee **(Anzahl)**	0.00	35.00	35.00
+AOaaS - Monitoring für virtuelle Maschinen (pro Instanz)	AOaaS Marketplace	Monitoring für virtuelle Maschine	45.00	Base fee **(Anzahl)**	0.00	45.00	45.00
+Monitoring für Network Security Groups (pro Tenant)	AOaaS Marketplace	Monitoring für Network Security Groups	90.00	Base fee **(Anzahl)**	0.00	90.00	90.00
+Monitoring für virtuelle Netzwerke (pro Tenant)	AOaaS Marketplace	Monitoring für virtuelle Netzwerke	90.00	Base fee **(Anzahl)**	0.00	90.00	90.00
+Monitoring Hybrid Connectivity (pro Tenant)	AOaaS Marketplace	Monitoring für hybrid Connectivity	80.00	Base fee **(Anzahl)**	0.00	80.00	80.00
+Monitoring Hybrid Identity (pro Tenant)	AOaaS Marketplace	Monitoring für hybrid Identity	115.00	Base fee **(Anzahl)**	0.00	115.00	115.00
+Monitoring für SQL Managed Instances	AOaaS Marketplace	Monitoring für SQL Managed Instance	150.00	Base fee **(Anzahl)**	0.00	150.00	150.00
+Azure Firewall Managed Service	AOaaS Marketplace	Azure Firewall Managed Service	400.00	Base fee **(Anzahl)**	0.00	400.00	400.00
+Azure Web Application Firewall	AOaaS Marketplace	Azure Web Application Firewall	500.00	Base fee **(Anzahl)**	0.00	500.00	500.00
+Update Management für hybrid Identity	AOaaS Marketplace	Update Management für hybrid Identity	90.00	Base fee **(Anzahl)**	0.00	90.00	90.00
+Azure Virtual Desktop for Application Virtualization (bis 99 Concurrent User - pro Single-Host)	AOaaS Marketplace	Azure Virtual Desktop for Application Virtualization	180.00	Anzahl User = 0-99	0.00	180.00	180.00
+Azure Virtual Desktop for Application Virtualization (bis 99 Concurrent User - pro Single-Host)	AOaaS Marketplace	Azure Virtual Desktop for Application Virtualization	180.00	Anzahl User = 100-149	0.00	280.00	280.00
+Azure Virtual Desktop for Application Virtualization (bis 99 Concurrent User - pro Single-Host)	AOaaS Marketplace	Azure Virtual Desktop for Application Virtualization	180.00	Anzahl User = 150+	0.00	500.00	500.00
+Azure Virtual Desktop for Application Virtualization (bis 149 Concurrent User - pro Single-Host)	AOaaS Marketplace	Azure Virtual Desktop for Application Virtualization	280.00	Anzahl User = 0-99	0.00	180.00	180.00
+Azure Virtual Desktop for Application Virtualization (bis 149 Concurrent User - pro Single-Host)	AOaaS Marketplace	Azure Virtual Desktop for Application Virtualization	280.00	Anzahl User = 100-149	0.00	280.00	280.00
+Azure Virtual Desktop for Application Virtualization (bis 149 Concurrent User - pro Single-Host)	AOaaS Marketplace	Azure Virtual Desktop for Application Virtualization	280.00	Anzahl User = 150+	0.00	500.00	500.00
+Desktop Virtualization (Windows 365) - Basis Service	WaaS / O365aaS Marketplace	Desktop Virtualization (Windows 365) - Basis Service	400.00	Base fee **(Anzahl Services)**	0.00	400.00	400.00
+Vulnerability Management	isolutions Cyber Defense Services	Cyber Defense - Vulnerability Management		Price Range = 1-20 **(Anzahl User)**	0.00	4.00	4.00
+Vulnerability Management	isolutions Cyber Defense Services	Cyber Defense - Vulnerability Management		Price Range = 21-50 **(Anzahl User)**	0.00	3.40	3.40
+Vulnerability Management	isolutions Cyber Defense Services	Cyber Defense - Vulnerability Management		Price Range = 51-99 **(Anzahl User)**	0.00	3.10	3.10
+Vulnerability Management	isolutions Cyber Defense Services	Cyber Defense - Vulnerability Management		Price Range = 100-199 **(Anzahl User)**	0.00	2.80	2.80
+Vulnerability Management	isolutions Cyber Defense Services	Cyber Defense - Vulnerability Management		Price Range = 200-299 **(Anzahl User)**	0.00	2.60	2.60
+Vulnerability Management	isolutions Cyber Defense Services	Cyber Defense - Vulnerability Management		Price Range = 300-399 **(Anzahl User)**	0.00	2.40	2.40
+Vulnerability Management	isolutions Cyber Defense Services	Cyber Defense - Vulnerability Management		Price Range = 400-499 **(Anzahl User)**	0.00	2.20	2.20
+Vulnerability Management	isolutions Cyber Defense Services	Cyber Defense - Vulnerability Management		Price Range = 500-749 **(Anzahl User)**	0.00	2.00	2.00
+Vulnerability Management	isolutions Cyber Defense Services	Cyber Defense - Vulnerability Management		Price Range = >750 **(Anzahl User)**	0.00	2.00	2.00
+Mail Security (Fixpreis)	isolutions Cyber Defense Services	Cyber Defense - Mail Security	500.00	Price Range = 1-20 **(Anzahl User)**	0.00	8.00	8.00
+Mail Security (Fixpreis)	isolutions Cyber Defense Services	Cyber Defense - Mail Security	500.00	Price Range = 21-50 **(Anzahl User)**	0.00	7.10	7.10
+Mail Security (Fixpreis)	isolutions Cyber Defense Services	Cyber Defense - Mail Security	500.00	Price Range = 51-99 **(Anzahl User)**	0.00	6.50	6.50
+Mail Security (Fixpreis)	isolutions Cyber Defense Services	Cyber Defense - Mail Security	500.00	Price Range = 100-199 **(Anzahl User)**	0.00	6.00	6.00
+Mail Security (Fixpreis)	isolutions Cyber Defense Services	Cyber Defense - Mail Security	500.00	Price Range = 200-299 **(Anzahl User)**	0.00	5.70	5.70
+Mail Security (Fixpreis)	isolutions Cyber Defense Services	Cyber Defense - Mail Security	500.00	Price Range = 300-399 **(Anzahl User)**	0.00	5.40	5.40
+Mail Security (Fixpreis)	isolutions Cyber Defense Services	Cyber Defense - Mail Security	500.00	Price Range = 400-499 **(Anzahl User)**	0.00	5.20	5.20
+Mail Security (Fixpreis)	isolutions Cyber Defense Services	Cyber Defense - Mail Security	500.00	Price Range = 500-749 **(Anzahl User)**	0.00	5.00	5.00
+Mail Security (Fixpreis)	isolutions Cyber Defense Services	Cyber Defense - Mail Security	500.00	Price Range = >750 **(Anzahl User)**	0.00	5.00	5.00
+Data & Application Security (Fixpreis)	isolutions Cyber Defense Services	Cyber Defense - Data & Application Security	500.00	Price Range = 1-20 **(Anzahl User)**	0.00	4.00	4.00
+Data & Application Security (Fixpreis)	isolutions Cyber Defense Services	Cyber Defense - Data & Application Security	500.00	Price Range = 21-50 **(Anzahl User)**	0.00	3.40	3.40
+Data & Application Security (Fixpreis)	isolutions Cyber Defense Services	Cyber Defense - Data & Application Security	500.00	Price Range = 51-99 **(Anzahl User)**	0.00	3.10	3.10
+Data & Application Security (Fixpreis)	isolutions Cyber Defense Services	Cyber Defense - Data & Application Security	500.00	Price Range = 100-199 **(Anzahl User)**	0.00	2.80	2.80
+Data & Application Security (Fixpreis)	isolutions Cyber Defense Services	Cyber Defense - Data & Application Security	500.00	Price Range = 200-299 **(Anzahl User)**	0.00	2.60	2.60
+Data & Application Security (Fixpreis)	isolutions Cyber Defense Services	Cyber Defense - Data & Application Security	500.00	Price Range = 300-399 **(Anzahl User)**	0.00	2.40	2.40
+Data & Application Security (Fixpreis)	isolutions Cyber Defense Services	Cyber Defense - Data & Application Security	500.00	Price Range = 400-499 **(Anzahl User)**	0.00	2.20	2.20
+Data & Application Security (Fixpreis)	isolutions Cyber Defense Services	Cyber Defense - Data & Application Security	500.00	Price Range = 500-749 **(Anzahl User)**	0.00	2.00	2.00
+Data & Application Security (Fixpreis)	isolutions Cyber Defense Services	Cyber Defense - Data & Application Security	500.00	Price Range = >750 **(Anzahl User)**	0.00	2.00	2.00
+Microsoft Copilot for Microsoft 365	Standard-NCE-CSP-Marketplace (Microsoft licenses)	(NCE) Microsoft 365 Business Premium with Copilot	24.28 / 25.52	voraus / Verpflichtung / monatlich			25.92 / 27.22 / 31.10
+Microsoft Copilot for Microsoft 365	Standard-NCE-CSP-Marketplace (Microsoft licenses)	(NCE) Microsoft 365 Business Standard with Copilot	24.28 / 25.52	voraus / Verpflichtung / monatlich			19.03 / 19.98 / 22.84
+Microsoft Copilot for Microsoft 365	Standard-NCE-CSP-Marketplace (Microsoft licenses)	(NCE) Microsoft 365 Business Basic and Microsoft 365 Copilot Business	24.28 / 25.52	voraus / Verpflichtung / monatlich			22.68 / 23.81 / 27.22
+Microsoft Copilot for Microsoft 365	Standard-NCE-CSP-Marketplace (Microsoft licenses)	(NCE) Microsoft Copilot Studio	24.28 / 25.52	voraus / Verpflichtung / monatlich			162.00 / 170.10 / 194.40
+AvePoint FLY (Server) User based	Standard-3rd-Party Marketplace without Backup-licenses	AvePoint FLY SaaS Tenant to Tenant - Annual Pay Upfront	1.10	pro User			1.87
+AvePoint FLY (Server) User based	Standard-3rd-Party Marketplace without Backup-licenses	Annual Pay Upfront Global Object Migration - Fly (SaaS)	1.10	pro Objekt			0.60
+AvePoint FLY (Server) User based	Standard-3rd-Party Marketplace without Backup-licenses	AvePoint Fly Server Global Object Migration - Annual Pay Upfront	1.10	pro Objekt			0.58
+ASC Voice, Storage, Export	MCS Special-3rd-Party Licenses Implementation	ASC - Compliance Base	18.60 / 79.21 / 35.90 / 111.45	pro Service			6.26
+ASC Voice, Storage, Export	MCS Special-3rd-Party Licenses Implementation	ASC - Data Export Azure 500 GB (Group 1)	18.60 / 79.21 / 35.90 / 111.45	pro Service			31.58
+ASC Voice, Storage, Export	MCS Special-3rd-Party Licenses Implementation	ASC - Microsoft Teams UC Recording	18.60 / 79.21 / 35.90 / 111.45	pro Service			30.31
+ASC Voice, Storage, Export	MCS Special-3rd-Party Licenses Implementation	ASC - Microsoft Teams Chat Compliance Archiving	18.60 / 79.21 / 35.90 / 111.45	pro Service			4.08
+AOaaS Basis Service mit WaaS	AOaaS Marketplace	Azure Operations Basis Service	400.00	pro Tenant			800.00

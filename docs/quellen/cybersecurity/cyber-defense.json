@@ -1,0 +1,15 @@
+{
+  "source": "Stand Meeting 01.12.2026, Preise etwa, von Bernhard bestätigen",
+  "minMitarbeiter": 50,
+  "tbdAbMitarbeiter": 800,
+  "tiers": [
+    { "minInclusive": 1, "maxInclusive": 20, "pricePerUserMonth": 35.0 },
+    { "minInclusive": 21, "maxInclusive": 50, "pricePerUserMonth": 30.5 },
+    { "minInclusive": 51, "maxInclusive": 99, "pricePerUserMonth": 27.8 },
+    { "minInclusive": 100, "maxInclusive": 199, "pricePerUserMonth": 25.4 },
+    { "minInclusive": 200, "maxInclusive": 299, "pricePerUserMonth": 23.9 },
+    { "minInclusive": 300, "maxInclusive": 399, "pricePerUserMonth": 22.4 },
+    { "minInclusive": 400, "maxInclusive": 499, "pricePerUserMonth": 21.2 },
+    { "minInclusive": 500, "maxInclusive": 799, "pricePerUserMonth": 19.9 }
+  ]
+}

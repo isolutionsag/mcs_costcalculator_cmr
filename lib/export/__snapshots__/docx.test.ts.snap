@@ -1,0 +1,77 @@
+// Vitest Snapshot v1, https://vitest.dev/guide/snapshot.html
+
+exports[`Word-Vorlage > entspricht der Beispielkalkulation 1`] = `
+"Managed Services – 
+Prices
+Overview
+Position
+Price / Year
+Managed Services
+4'003.20
+Professional Services
+21'500.00
+AOaaS Azure
+840.00
+Cybersecurity
+6'096.00
+Total
+32'439.20
+Licenses
+Licenses are provided by isolutions. Microsoft 365 E3 (mit Teams). Commercial licensing.
+Managed Services
+Position
+Price
+/Unit /
+Period
+Amount
+Price / Year
+Microsoft 365 Management
+16.68
+/user /month
+20
+4'003.20
+Total / Year
+4'003.20
+Professional Services
+Position
+Price
+/Unit /
+Period
+Amount
+Price / Year
+nach Aufwand
+215.00
+Hour
+100
+21'500.00
+Total / Year
+21'500.00
+AOaaS Azure
+Position
+Price
+/Unit /
+Period
+Amount
+Price / Year
+Backup für virtuelle Maschinen (pro Instanz)
+35.00
+/unit /month
+2
+840.00
+Total / Year
+840.00
+Cybersecurity
+Position
+Price
+/Unit /
+Period
+Amount
+Price / Year
+Cyber Defense Services (100–199 Mitarbeitende)
+25.40
+/user /month
+20
+6'096.00
+Total / Year
+6'096.00"
+`;
