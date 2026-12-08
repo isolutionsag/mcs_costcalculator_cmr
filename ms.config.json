@@ -1,0 +1,14 @@
+{
+  "$schema": "https://developer.microsoft.com/json-schemas/copilot-managed-runtime/config/v0.0/schema.json",
+  "version": "0.0",
+  "appId": "4336266d-3b57-4c30-9828-c13d21b60e36",
+  "appDisplayName": "MCS Cost Calculator",
+  "environmentId": "2ef7b7ba-9391-e1d7-8f8e-2ccc317b6d4f",
+  "description": "MCS Cost Calculator auf Copilot Managed Runtime",
+  "repoType": "native",
+  "cloud": "public",
+  "buildPath": "./dist",
+  "buildCommand": "npm run build",
+  "buildEntryPoint": "index.html",
+  "repositoryId": "d4419063-c388-4065-a764-c2aec3054c76"
+}
