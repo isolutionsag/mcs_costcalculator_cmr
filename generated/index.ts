@@ -12,6 +12,7 @@ export * as Mcs_marketplacezuordnungsModel from './models/Mcs_marketplacezuordnu
 export * as Mcs_preishistoriesModel from './models/Mcs_preishistoriesModel';
 export * as Mcs_produktsModel from './models/Mcs_produktsModel';
 export * as MicrosoftDataverseModel from './models/MicrosoftDataverseModel';
+export * as OpportunitiesModel from './models/OpportunitiesModel';
 
 // Services
 export * from './services/AccountsService';
@@ -21,3 +22,4 @@ export * from './services/Mcs_marketplacezuordnungsService';
 export * from './services/Mcs_preishistoriesService';
 export * from './services/Mcs_produktsService';
 export * from './services/MicrosoftDataverseService';
+export * from './services/OpportunitiesService';

@@ -18,11 +18,12 @@
       "dataSources": [
         "commondataserviceforapps",
         "mcs_kalkulation",
-        "account",
         "mcs_produkt",
         "mcs_kalkulationsposition",
         "mcs_preishistorie",
-        "mcs_marketplacezuordnung"
+        "mcs_marketplacezuordnung",
+        "account",
+        "opportunity"
       ],
       "authenticationType": "Oauth",
       "dataSets": {
@@ -45,10 +46,13 @@
             }
           }
         },
-        "https://org4b5f4d07.api.crm4.dynamics.com": {
+        "https://isolutions.api.crm4.dynamics.com": {
           "dataSources": {
             "account": {
               "tableName": "accounts"
+            },
+            "opportunity": {
+              "tableName": "opportunities"
             }
           }
         }

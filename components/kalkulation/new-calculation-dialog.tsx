@@ -10,8 +10,11 @@ import {
 } from "@/components/ui";
 import { KundenFeld } from "@/components/kalkulation/kunden-feld";
 import { ApiError, getApi } from "@/lib/api";
+import { CRM_DATAVERSE_ENVIRONMENT_ID } from "@/lib/data/crm";
 import type { CrmCustomer } from "@/lib/data/repository";
 import type { LicenseMode } from "@/lib/data/types";
+
+const crmBereit = CRM_DATAVERSE_ENVIRONMENT_ID.trim().length > 0;
 
 export function NewCalculationDialog({
   onCreated,
@@ -20,6 +23,7 @@ export function NewCalculationDialog({
 }) {
   const [open, setOpen] = useState(false);
   const [name, setName] = useState("");
+  const [customerName, setCustomerName] = useState("");
   const [customer, setCustomer] = useState<CrmCustomer | null>(null);
   const [contactPerson, setContactPerson] = useState("");
   const [userCount, setUserCount] = useState("1");
@@ -32,6 +36,7 @@ export function NewCalculationDialog({
 
   function reset() {
     setName("");
+    setCustomerName("");
     setCustomer(null);
     setContactPerson("");
     setUserCount("1");
@@ -42,10 +47,12 @@ export function NewCalculationDialog({
 
   async function handleCreate() {
     const nextErrors: { name?: string; customer?: string } = {};
+    const chosenName = crmBereit ? customer?.name.trim() ?? "" : customerName.trim();
+    const chosenId = crmBereit ? customer?.id : undefined;
     if (!name.trim()) nextErrors.name = "Name ist erforderlich.";
-    if (!customer) nextErrors.customer = "Kunde ist erforderlich.";
+    if (!chosenName) nextErrors.customer = "Kunde ist erforderlich.";
     setErrors(nextErrors);
-    if (!customer || Object.keys(nextErrors).length > 0) return;
+    if (!chosenName || Object.keys(nextErrors).length > 0) return;
 
     setSubmitting(true);
     setFormError(null);
@@ -53,8 +60,8 @@ export function NewCalculationDialog({
       const parsedUsers = Math.max(1, Math.floor(Number(userCount)) || 1);
       const calculation = await getApi().createCalculation({
         name,
-        customer: customer.name,
-        crmId: customer.id,
+        customer: chosenName,
+        ...(chosenId ? { crmId: chosenId } : {}),
         contactPerson,
         licenseMode,
         userCount: parsedUsers,
@@ -98,12 +105,22 @@ export function NewCalculationDialog({
             error={errors.name}
             autoFocus
           />
-          <KundenFeld
-            id="new-calc-customer"
-            selected={customer}
-            onSelect={setCustomer}
-            error={errors.customer}
-          />
+          {crmBereit ? (
+            <KundenFeld
+              id="new-calc-customer"
+              selected={customer}
+              onSelect={setCustomer}
+              error={errors.customer}
+            />
+          ) : (
+            <TextField
+              id="new-calc-customer"
+              label="Kunde"
+              value={customerName}
+              onChange={(event) => setCustomerName(event.target.value)}
+              error={errors.customer}
+            />
+          )}
           <TextField
             id="new-calc-contact"
             label="Ansprechperson"

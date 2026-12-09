@@ -4,215 +4,390 @@
  */
 
 export const Accountsaccountcategorycode = {
-  1: 'Preferred Customer',
+  1: 'Bevorzugter Kunde',
   2: 'Standard',
 } as const;
 
 export type Accountsaccountcategorycode = keyof typeof Accountsaccountcategorycode;
 
 export const Accountsaccountclassificationcode = {
-  1: 'Default Value',
+  1: 'Standardwert',
 } as const;
 
 export type Accountsaccountclassificationcode = keyof typeof Accountsaccountclassificationcode;
 
 export const Accountsaccountratingcode = {
-  1: 'Default Value',
+  1: 'Standardwert',
 } as const;
 
 export type Accountsaccountratingcode = keyof typeof Accountsaccountratingcode;
 
 export const Accountsaddress1_addresstypecode = {
-  1: 'Bill To',
-  2: 'Ship To',
-  3: 'Primary',
-  4: 'Other',
+  1: 'Rechnungsadresse',
+  2: 'Lieferadresse',
+  3: 'Primär',
+  4: 'Sonstiges',
 } as const;
 
 export type Accountsaddress1_addresstypecode = keyof typeof Accountsaddress1_addresstypecode;
 
 export const Accountsaddress1_freighttermscode = {
-  1: 'FOB',
-  2: 'No Charge',
+  1: 'Frei an Bord',
+  3: 'Kosten und Fracht',
+  21: 'Abholung',
 } as const;
 
 export type Accountsaddress1_freighttermscode = keyof typeof Accountsaddress1_freighttermscode;
 
 export const Accountsaddress1_shippingmethodcode = {
-  1: 'Airborne',
   2: 'DHL',
   3: 'FedEx',
   4: 'UPS',
   5: 'Postal Mail',
-  6: 'Full Load',
-  7: 'Will Call',
+  7: 'Selbstabholer',
+  13: 'Deutsche Post',
+  14: 'DPD',
 } as const;
 
 export type Accountsaddress1_shippingmethodcode = keyof typeof Accountsaddress1_shippingmethodcode;
 
 export const Accountsaddress2_addresstypecode = {
-  1: 'Default Value',
+  1: 'Standardwert',
 } as const;
 
 export type Accountsaddress2_addresstypecode = keyof typeof Accountsaddress2_addresstypecode;
 
 export const Accountsaddress2_freighttermscode = {
-  1: 'Default Value',
+  1: 'Standardwert',
 } as const;
 
 export type Accountsaddress2_freighttermscode = keyof typeof Accountsaddress2_freighttermscode;
 
 export const Accountsaddress2_shippingmethodcode = {
-  1: 'Default Value',
+  1: 'Standardwert',
 } as const;
 
 export type Accountsaddress2_shippingmethodcode = keyof typeof Accountsaddress2_shippingmethodcode;
 
 export const Accountsbusinesstypecode = {
-  1: 'Default Value',
+  1: 'Standardwert',
 } as const;
 
 export type Accountsbusinesstypecode = keyof typeof Accountsbusinesstypecode;
 
 export const Accountscustomersizecode = {
-  1: 'Default Value',
+  1: 'Standardwert',
 } as const;
 
 export type Accountscustomersizecode = keyof typeof Accountscustomersizecode;
 
 export const Accountscustomertypecode = {
-  1: 'Competitor',
-  2: 'Consultant',
-  3: 'Customer',
-  4: 'Investor',
-  5: 'Partner',
-  6: 'Influencer',
-  7: 'Press',
-  8: 'Prospect',
-  9: 'Reseller',
-  10: 'Supplier',
-  11: 'Vendor',
-  12: 'Other',
+  300800018: 'Kunde',
+  300800006: 'Ehemaliger Kunde',
+  300800007: 'Marketing (Pot. Neukunde)',
+  300800008: 'Partner',
+  300800009: 'Partner VIP',
+  300800010: 'HR Partner',
+  300800017: 'HR Partner VIP',
+  300800011: 'Konkurrent',
+  300800012: 'Lieferant',
+  300800000: 'Lieferant VIP',
+  300800013: 'Medien',
+  300800015: 'Freelancer',
+  300800016: 'Freelancer VIP',
+  300800014: 'Andere',
 } as const;
 
 export type Accountscustomertypecode = keyof typeof Accountscustomertypecode;
 
 export const Accountsindustrycode = {
-  1: 'Accounting',
-  2: 'Agriculture and Non-petrol Natural Resource Extraction',
-  3: 'Broadcasting Printing and Publishing',
-  4: 'Brokers',
-  5: 'Building Supply Retail',
-  6: 'Business Services',
-  7: 'Consulting',
-  8: 'Consumer Services',
-  9: 'Design, Direction and Creative Management',
-  10: 'Distributors, Dispatchers and Processors',
-  11: "Doctor's Offices and Clinics",
-  12: 'Durable Manufacturing',
-  13: 'Eating and Drinking Places',
-  14: 'Entertainment Retail',
-  15: 'Equipment Rental and Leasing',
-  16: 'Financial',
-  17: 'Food and Tobacco Processing',
-  18: 'Inbound Capital Intensive Processing',
-  19: 'Inbound Repair and Services',
-  20: 'Insurance',
-  21: 'Legal Services',
-  22: 'Non-Durable Merchandise Retail',
-  23: 'Outbound Consumer Service',
-  24: 'Petrochemical Extraction and Distribution',
-  25: 'Service Retail',
-  26: 'SIG Affiliations',
-  27: 'Social Services',
-  28: 'Special Outbound Trade Contractors',
-  29: 'Specialty Realty',
-  30: 'Transportation',
-  31: 'Utility Creation and Distribution',
-  32: 'Vehicle Retail',
-  33: 'Wholesale',
+  300800001: 'Autogewerbe',
+  300800002: 'Baugewerbe',
+  300800003: 'Detailhandel',
+  300800004: 'Druck und Verlag',
+  300800005: 'Elektronik',
+  300800006: 'Elektrotechnik',
+  300800007: 'Energieversorgung',
+  300800008: 'Financial Services / Versicherungen',
+  300800009: 'Gastgewerbe',
+  300800010: 'Gesundheitswesen',
+  300800011: 'Handel',
+  300800012: 'Holzindustrie',
+  300800013: 'Immobilienwesen',
+  300800014: 'Industrie',
+  300800015: 'IT-Dienstleister',
+  300800016: 'Kunststoff- und  Möbelindustrie',
+  300800000: 'MICE',
+  300800017: 'NGO / NPO',
+  300800018: 'Öffentliche Verwaltung',
+  300800019: 'Pharma/Chemie',
+  300800020: 'Post/Telecom',
+  300800021: 'Sozialwesen',
+  300800022: 'Textil/Bekleidung',
+  300800023: 'Transport/Logistik',
+  300800024: 'Unternehmensdienstleistungen',
+  300800025: 'Unterrichtswesen',
 } as const;
 
 export type Accountsindustrycode = keyof typeof Accountsindustrycode;
 
-export const Accountsmsft_datastate = {
-  0: 'Default',
-  1: 'Retain',
+export const Accountsis_automaticclassification = {
+  300800000: 'Key Account (>1000K)',
+  300800001: 'Target Account',
+  300800002: 'A-Customer (>500K)',
+  300800003: 'B-Customer (>250K)',
+  300800004: 'C-Customer (<250K)',
 } as const;
 
-export type Accountsmsft_datastate = keyof typeof Accountsmsft_datastate;
+export type Accountsis_automaticclassification = keyof typeof Accountsis_automaticclassification;
+
+export const Accountsis_canton = {
+  300800019: 'AG',
+  300800016: 'AI',
+  300800015: 'AR',
+  300800001: 'BE',
+  300800013: 'BL',
+  300800012: 'BS',
+  300800010: 'FR',
+  300800025: 'GE',
+  300800008: 'GL',
+  300800018: 'GR',
+  300800026: 'JU',
+  300800003: 'LU',
+  300800024: 'NE',
+  300800007: 'NW',
+  300800006: 'OW',
+  300800017: 'SG',
+  300800014: 'SH',
+  300800011: 'SO',
+  300800005: 'SZ',
+  300800020: 'TG',
+  300800021: 'TI',
+  300800004: 'UR',
+  300800022: 'VD',
+  300800023: 'VS',
+  300800009: 'ZG',
+  300800002: 'ZH',
+} as const;
+
+export type Accountsis_canton = keyof typeof Accountsis_canton;
+
+export const Accountsis_companysize = {
+  300800000: 'Micro (1-9)',
+  300800001: 'Small (10-49)',
+  300800002: 'Small +  (50-249)',
+  300800003: 'Medium (250-499)',
+  300800004: 'Medium + (500-1999)',
+  300800005: 'Enterprise (2000-4999)',
+  300800006: 'Enterprise + (> 5000)',
+} as const;
+
+export type Accountsis_companysize = keyof typeof Accountsis_companysize;
+
+export const Accountsis_connect = {
+  300800000: '1 - Kein Zugang',
+  300800001: '2 - Mitarbeiter',
+  300800002: '3 - Beinflusser',
+  300800003: '4 - Entscheider',
+} as const;
+
+export type Accountsis_connect = keyof typeof Accountsis_connect;
+
+export const Accountsis_country = {
+  100000000: 'Holland',
+  100000001: 'Kanada',
+  300800001: 'Schweiz',
+  300800020: 'Australien',
+  300800002: 'Deutschland',
+  300800003: 'Österreich',
+  300800000: 'Liechtenstein',
+  300800017: 'Luxembourg',
+  300800009: 'Dänemark',
+  300800005: 'England',
+  300800004: 'Frankreich',
+  300800011: 'Indien',
+  300800006: 'Irland',
+  300800016: 'Italien',
+  300800008: 'Portugal',
+  300800007: 'Spanien',
+  300800010: 'U.S.A.',
+  300800012: 'Ukraine',
+  300800013: 'Czech Republic',
+  300800018: 'Poland',
+  300800014: 'Finnland',
+  300800015: 'Türkei',
+  300800019: 'Malaysia',
+  300800021: 'Zypern',
+  300800022: 'Singapur',
+} as const;
+
+export type Accountsis_country = keyof typeof Accountsis_country;
+
+export const Accountsis_finalclassification = {
+  300800000: 'Key Account (>1000K)',
+  300800001: 'Target Account',
+  300800002: 'A-Customer (>500K)',
+  300800003: 'B-Customer (>250K)',
+  300800004: 'C-Customer (<250K)',
+} as const;
+
+export type Accountsis_finalclassification = keyof typeof Accountsis_finalclassification;
+
+export const Accountsis_manualclassification = {
+  300800000: 'Key Account (>1000K)',
+  300800001: 'Target Account',
+  300800002: 'A-Customer (>500K)',
+  300800003: 'B-Customer (>250K)',
+  300800004: 'C-Customer (<250K)',
+} as const;
+
+export type Accountsis_manualclassification = keyof typeof Accountsis_manualclassification;
+
+export const Accountsis_marketunit = {
+  300800000: 'MU Public',
+  300800001: 'MU Financial Services Industry',
+  300800002: 'MU Industry',
+  300800003: 'MU Cross-Market',
+} as const;
+
+export type Accountsis_marketunit = keyof typeof Accountsis_marketunit;
+
+export const Accountsis_msaffinity = {
+  300800000: '1 - Gering',
+  300800001: '2 - Mittel',
+  300800002: '3 - Hoch',
+} as const;
+
+export type Accountsis_msaffinity = keyof typeof Accountsis_msaffinity;
+
+export const Accountsis_origin = {
+  300800012: 'isolutions Business Consulting',
+  300800000: 'Up & Cross-Selling bestehender Kunde',
+  300800001: 'Digital Marketing',
+  300800002: 'Event Marketing (intern)',
+  300800010: 'Event Marketing (extern)',
+  300800003: 'MSFT Allgemein',
+  300800004: '(obsolete) MSFT Dynamics 365',
+  300800005: 'Mitarbeiterempfehlung',
+  300800006: 'Ausschreibung (RFI & RFP)',
+  300800007: 'Ausschreibung (WTO)',
+  300800008: 'Partnerfirmen',
+  300800009: 'Kundenempfehlung',
+  300800011: 'ahead',
+} as const;
+
+export type Accountsis_origin = keyof typeof Accountsis_origin;
+
+export const Accountsis_source = {
+  300800000: 'Digital Marketing',
+  300800001: 'Event Marketing',
+  300800002: 'MSFT Dynamics 365',
+  300800003: 'MSFT Allgemein',
+} as const;
+
+export type Accountsis_source = keyof typeof Accountsis_source;
+
+export const Accountsis_territory = {
+  300800000: 'Public sector "Bund"',
+  300800001: 'Public sector "Kantone"',
+  300800009: 'Public sector "Städte"',
+  300800008: 'Public sector "Gemeinden"',
+  300800010: 'Public sector "Andere"',
+  300800002: 'Energy',
+  300800003: 'Financial Services Industry',
+  300800004: 'Manufacturing',
+  300800005: 'Transport & Logistics',
+  300800006: 'Health',
+  300800007: 'x-Markets',
+} as const;
+
+export type Accountsis_territory = keyof typeof Accountsis_territory;
+
+export const Accountsmsevtmgt_hotelgroup = {
+  100000001: 'Nein',
+  100000002: 'Ja',
+} as const;
+
+export type Accountsmsevtmgt_hotelgroup = keyof typeof Accountsmsevtmgt_hotelgroup;
+
+export const Accountsmsevtmgt_rentalcarprovider = {
+  100000001: 'Nein',
+  100000002: 'Ja',
+} as const;
+
+export type Accountsmsevtmgt_rentalcarprovider = keyof typeof Accountsmsevtmgt_rentalcarprovider;
 
 export const Accountsownershipcode = {
-  1: 'Public',
-  2: 'Private',
-  3: 'Subsidiary',
-  4: 'Other',
+  1: 'Öffentlich',
+  2: 'Privat',
+  3: 'Niederlassung',
+  4: 'Sonstiges',
 } as const;
 
 export type Accountsownershipcode = keyof typeof Accountsownershipcode;
 
 export const Accountspaymenttermscode = {
-  1: 'Net 30',
-  2: '2% 10, Net 30',
-  3: 'Net 45',
-  4: 'Net 60',
+  2: '10 Tage 2%, 30 Tage netto',
+  5: '7 Tage netto',
+  7: '14 Tage netto',
+  8: '21 Tage netto',
 } as const;
 
 export type Accountspaymenttermscode = keyof typeof Accountspaymenttermscode;
 
 export const Accountspreferredappointmentdaycode = {
-  0: 'Sunday',
-  1: 'Monday',
-  2: 'Tuesday',
-  3: 'Wednesday',
-  4: 'Thursday',
-  5: 'Friday',
-  6: 'Saturday',
+  0: 'Sonntag',
+  1: 'Montag',
+  2: 'Dienstag',
+  3: 'Mittwoch',
+  4: 'Donnerstag',
+  5: 'Freitag',
+  6: 'Samstag',
 } as const;
 
 export type Accountspreferredappointmentdaycode = keyof typeof Accountspreferredappointmentdaycode;
 
 export const Accountspreferredappointmenttimecode = {
-  1: 'Morning',
-  2: 'Afternoon',
-  3: 'Evening',
+  1: 'Morgens',
+  2: 'Nachmittags',
+  3: 'Abends',
 } as const;
 
 export type Accountspreferredappointmenttimecode =
   keyof typeof Accountspreferredappointmenttimecode;
 
 export const Accountspreferredcontactmethodcode = {
-  1: 'Any',
-  2: 'Email',
-  3: 'Phone',
+  1: 'Beliebig',
+  2: 'E-Mail',
+  3: 'Telefon',
   4: 'Fax',
-  5: 'Mail',
+  5: 'Post',
 } as const;
 
 export type Accountspreferredcontactmethodcode = keyof typeof Accountspreferredcontactmethodcode;
 
 export const Accountsshippingmethodcode = {
-  1: 'Default Value',
+  1: 'Standardwert',
 } as const;
 
 export type Accountsshippingmethodcode = keyof typeof Accountsshippingmethodcode;
 
 export const Accountsstatecode = {
-  0: 'Active',
-  1: 'Inactive',
+  0: 'Aktiv',
+  1: 'Inaktiv',
 } as const;
 
 export type Accountsstatecode = keyof typeof Accountsstatecode;
 
 export const Accountsstatuscode = {
-  1: 'Active',
-  2: 'Inactive',
+  1: 'Aktiv',
+  2: 'Inaktiv',
 } as const;
 
 export type Accountsstatuscode = keyof typeof Accountsstatuscode;
 
 export const Accountsterritorycode = {
-  1: 'Default Value',
+  1: 'Standardwert',
 } as const;
 
 export type Accountsterritorycode = keyof typeof Accountsterritorycode;
@@ -225,18 +400,18 @@ export interface AccountsBase {
   accountratingcode?: Accountsaccountratingcode;
   address1_addressid?: string;
   address1_addresstypecode?: Accountsaddress1_addresstypecode;
-  address1_city?: string;
+  address1_city: string;
   address1_country?: string;
   address1_county?: string;
   address1_fax?: string;
   address1_freighttermscode?: Accountsaddress1_freighttermscode;
   address1_latitude?: number;
-  address1_line1?: string;
+  address1_line1: string;
   address1_line2?: string;
   address1_line3?: string;
   address1_longitude?: number;
   address1_name?: string;
-  address1_postalcode?: string;
+  address1_postalcode: string;
   address1_postofficebox?: string;
   address1_primarycontactname?: string;
   address1_shippingmethodcode?: Accountsaddress1_shippingmethodcode;
@@ -277,7 +452,8 @@ export interface AccountsBase {
   creditlimit?: number;
   creditonhold?: boolean;
   customersizecode?: Accountscustomersizecode;
-  customertypecode?: Accountscustomertypecode;
+  customertypecode: Accountscustomertypecode;
+  'defaultpricelevelid@odata.bind'?: string;
   description?: string;
   donotbulkemail?: boolean;
   donotbulkpostalmail?: boolean;
@@ -294,14 +470,73 @@ export interface AccountsBase {
   followemail?: boolean;
   ftpsiteurl?: string;
   importsequencenumber?: number;
-  industrycode?: Accountsindustrycode;
+  industrycode: Accountsindustrycode;
+  is_accountplan?: string;
+  is_automaticclassification?: Accountsis_automaticclassification;
+  is_canton?: Accountsis_canton;
+  is_companysize?: Accountsis_companysize;
+  is_connect?: Accountsis_connect;
+  is_country: Accountsis_country;
+  is_createkeeperfolder?: boolean;
+  is_customeruri?: string;
+  is_enterprisecode?: string;
+  is_entrakeeperaccesspackageid?: string;
+  is_entrakeeperaccesspackagetemporaryid?: string;
+  is_entrakeepergroupid?: string;
+  is_entrakeepergroupprojectmanagersid?: string;
+  is_entrakeepergrouptemporaryid?: string;
+  is_finalclassification?: Accountsis_finalclassification;
+  is_forcewtssalesproject?: boolean;
+  'is_gl_partnerid@odata.bind'?: string;
+  is_importnr?: string;
+  is_ka_activities?: string;
+  is_ka_projects?: string;
+  is_keeperfolderuid?: string;
+  is_managedaccountlist?: boolean;
+  is_manualclassification?: Accountsis_manualclassification;
+  is_manualclassificationjustification?: string;
+  is_markedka?: string;
+  is_marketunit: Accountsis_marketunit;
+  'is_microsoftmanager@odata.bind'?: string;
+  is_msaffinity?: Accountsis_msaffinity;
+  is_onetoone?: boolean;
+  is_origin?: Accountsis_origin;
+  is_passwordmanageradmingroupid?: string;
+  is_passwordmanagercreategroup?: boolean;
+  is_passwordmanagergroupid?: string;
+  is_provisionsnowaccount?: boolean;
+  'is_responsiblekamid@odata.bind'?: string;
+  is_salesdeliverywtslink?: string;
+  is_salesdeliverywtsuri?: string;
+  is_security_incident_additional_information?: string;
+  'is_security_incident_contact_person@odata.bind'?: string;
+  is_security_incident_general_contact?: string;
+  is_security_requirements?: string;
+  'is_security_requirements_contract@odata.bind'?: string;
+  is_security_requirements_further_information?: string;
+  'is_servicemanager@odata.bind'?: string;
+  is_source?: Accountsis_source;
+  is_targetcsat?: string;
+  is_targetsales?: string;
+  is_territory?: Accountsis_territory;
+  is_token?: string;
+  is_workspace?: string;
   lastonholdtime?: string;
   lastusedincampaign?: string;
   marketcap?: number;
   marketingonly?: boolean;
   'msa_managingpartnerid@odata.bind'?: string;
+  'msdyn_accountkpiid@odata.bind'?: string;
+  msdyn_gdproptout?: boolean;
+  msdyn_primarytimezone?: number;
+  'msdyn_salesaccelerationinsightid@odata.bind'?: string;
+  'msdyn_segmentid@odata.bind'?: string;
+  msdyncrm_insights_placeholder?: string;
+  msevtmgt_hotelgroup?: Accountsmsevtmgt_hotelgroup;
+  msevtmgt_rentalcarprovider?: Accountsmsevtmgt_rentalcarprovider;
   name: string;
   numberofemployees?: number;
+  'originatingleadid@odata.bind'?: string;
   overriddencreatedon?: string;
   ownershipcode?: Accountsownershipcode;
   'parentaccountid@odata.bind'?: string;
@@ -310,6 +545,8 @@ export interface AccountsBase {
   preferredappointmentdaycode?: Accountspreferredappointmentdaycode;
   preferredappointmenttimecode?: Accountspreferredappointmenttimecode;
   preferredcontactmethodcode?: Accountspreferredcontactmethodcode;
+  'preferredequipmentid@odata.bind'?: string;
+  'preferredserviceid@odata.bind'?: string;
   'preferredsystemuserid@odata.bind'?: string;
   'primarycontactid@odata.bind'?: string;
   primarysatoriid?: string;
@@ -324,10 +561,12 @@ export interface AccountsBase {
   statecode: Accountsstatecode;
   statuscode?: Accountsstatuscode;
   stockexchange?: string;
+  teamsfollowed?: number;
   telephone1?: string;
   telephone2?: string;
   telephone3?: string;
   territorycode?: Accountsterritorycode;
+  'territoryid@odata.bind'?: string;
   tickersymbol?: string;
   timezoneruleversionnumber?: number;
   'transactioncurrencyid@odata.bind'?: string;
@@ -367,6 +606,7 @@ export interface Accounts extends AccountsBase {
   creditonholdname?: string;
   customersizecodename?: string;
   customertypecodename?: string;
+  defaultpricelevelidname: string;
   donotbulkemailname?: string;
   donotbulkpostalmailname?: string;
   donotemailname?: string;
@@ -380,6 +620,43 @@ export interface Accounts extends AccountsBase {
   exchangerate?: number;
   followemailname?: string;
   industrycodename?: string;
+  is_automaticclassificationname?: string;
+  is_cantonname?: string;
+  is_companysizename?: string;
+  is_connectname?: string;
+  is_countryname?: string;
+  is_createkeeperfoldername?: string;
+  is_finalclassificationname?: string;
+  is_forcewtssalesprojectname?: string;
+  is_gl_partneridname?: string;
+  is_gl_partneridyominame?: string;
+  is_lostopportunity?: number;
+  is_lostopportunity_base?: number;
+  is_lostopportunity_date?: string;
+  is_lostopportunity_state?: number;
+  is_managedaccountlistname?: string;
+  is_manualclassificationname?: string;
+  is_marketunitname?: string;
+  is_microsoftmanagername?: string;
+  is_microsoftmanageryominame?: string;
+  is_msaffinityname?: string;
+  is_onetoonename?: string;
+  is_originname?: string;
+  is_passwordmanagercreategroupname?: string;
+  is_provisionsnowaccountname?: string;
+  is_responsiblekamidname?: string;
+  is_responsiblekamidyominame?: string;
+  is_security_incident_contact_personname?: string;
+  is_security_incident_contact_personyominame?: string;
+  is_security_requirements_contractname?: string;
+  is_servicemanagername?: string;
+  is_servicemanageryominame?: string;
+  is_sourcename?: string;
+  is_territoryname?: string;
+  is_wonopportunity?: number;
+  is_wonopportunity_base?: number;
+  is_wonopportunity_date?: string;
+  is_wonopportunity_state?: number;
   isprivate?: boolean;
   isprivatename?: string;
   marketcap_base?: number;
@@ -397,9 +674,22 @@ export interface Accounts extends AccountsBase {
   modifiedonbehalfbyyominame?: string;
   msa_managingpartneridname?: string;
   msa_managingpartneridyominame?: string;
-  msft_datastate?: Accountsmsft_datastate;
-  msft_datastatename?: string;
+  msdyn_accountkpiidname?: string;
+  msdyn_gdproptoutname?: string;
+  msdyn_salesaccelerationinsightidname?: string;
+  msdyn_segmentidname?: string;
+  msevtmgt_hotelgroupname?: string;
+  msevtmgt_rentalcarprovidername?: string;
   onholdtime?: number;
+  opendeals?: number;
+  opendeals_date?: string;
+  opendeals_state?: number;
+  openrevenue?: number;
+  openrevenue_base?: number;
+  openrevenue_date?: string;
+  openrevenue_state?: number;
+  originatingleadidname?: string;
+  originatingleadidyominame?: string;
   ownerid: string;
   owneridname: string;
   owneridtype: string;
@@ -413,6 +703,8 @@ export interface Accounts extends AccountsBase {
   preferredappointmentdaycodename?: string;
   preferredappointmenttimecodename?: string;
   preferredcontactmethodcodename?: string;
+  preferredequipmentidname: string;
+  preferredserviceidname: string;
   preferredsystemuseridname?: string;
   preferredsystemuseridyominame?: string;
   primarycontactidname?: string;
@@ -424,6 +716,7 @@ export interface Accounts extends AccountsBase {
   statecodename?: string;
   statuscodename?: string;
   territorycodename?: string;
+  territoryidname: string;
   timespentbymeonemailandmeetings?: string;
   transactioncurrencyidname?: string;
   versionnumber?: number;
@@ -433,6 +726,20 @@ export interface Accounts extends AccountsBase {
   _createdbyexternalparty_value?: string;
   createdonbehalfby?: object;
   _createdonbehalfby_value?: string;
+  defaultpricelevelid?: object;
+  _defaultpricelevelid_value?: string;
+  is_gl_partnerid?: object;
+  _is_gl_partnerid_value?: string;
+  is_microsoftmanager?: object;
+  _is_microsoftmanager_value?: string;
+  is_responsiblekamid?: object;
+  _is_responsiblekamid_value?: string;
+  is_security_incident_contact_person?: object;
+  _is_security_incident_contact_person_value?: string;
+  is_security_requirements_contract?: object;
+  _is_security_requirements_contract_value?: string;
+  is_servicemanager?: object;
+  _is_servicemanager_value?: string;
   masterid?: object;
   _masterid_value?: string;
   modifiedby?: object;
@@ -443,6 +750,14 @@ export interface Accounts extends AccountsBase {
   _modifiedonbehalfby_value?: string;
   msa_managingpartnerid?: object;
   _msa_managingpartnerid_value?: string;
+  msdyn_accountkpiid?: object;
+  _msdyn_accountkpiid_value?: string;
+  msdyn_salesaccelerationinsightid?: object;
+  _msdyn_salesaccelerationinsightid_value?: string;
+  msdyn_segmentid?: object;
+  _msdyn_segmentid_value?: string;
+  originatingleadid?: object;
+  _originatingleadid_value?: string;
   owningbusinessunit?: object;
   _owningbusinessunit_value?: string;
   owningteam?: object;
@@ -451,6 +766,10 @@ export interface Accounts extends AccountsBase {
   _owninguser_value?: string;
   parentaccountid?: object;
   _parentaccountid_value?: string;
+  preferredequipmentid?: object;
+  _preferredequipmentid_value?: string;
+  preferredserviceid?: object;
+  _preferredserviceid_value?: string;
   preferredsystemuserid?: object;
   _preferredsystemuserid_value?: string;
   primarycontactid?: object;
@@ -459,6 +778,8 @@ export interface Accounts extends AccountsBase {
   _slaid_value?: string;
   slainvokedid?: object;
   _slainvokedid_value?: string;
+  territoryid?: object;
+  _territoryid_value?: string;
   transactioncurrencyid?: object;
   _transactioncurrencyid_value?: string;
 }

@@ -2100,5 +2100,12 @@ export default {
     "primaryKey": "mcs_produktid",
     "dataSourceType": "Dataverse",
     "apis": {}
+  },
+  "opportunity": {
+    "tableId": "opportunities",
+    "version": "",
+    "primaryKey": "opportunityid",
+    "dataSourceType": "Dataverse",
+    "apis": {}
   }
 };

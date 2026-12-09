@@ -1,6 +1,12 @@
 /**
- * account ist auf der CRM-Organisation gebunden und wird nur gelesen.
- * opportunity hat die CLI nicht angelegt: die Tabelle ist in dieser Organisation nicht sichtbar.
+ * Environment-ID der CRM-Organisation isolutions AG
+ * (https://isolutions.crm4.dynamics.com, Unique Name isolutionsch2).
+ * account und opportunity sind mit diesem Wert gebunden.
+ */
+export const CRM_DATAVERSE_ENVIRONMENT_ID = "bcfa2e50-1851-4f83-b619-ffb9f6f13032";
+
+/**
+ * account und opportunity liegen auf https://isolutions.api.crm4.dynamics.com.
  */
 import { searchCustomers, type CrmCustomer } from "@/lib/data/repository";
 
@@ -20,7 +26,7 @@ export async function listAccounts(query = ""): Promise<CrmCustomer[]> {
 export function listOpportunities(): Promise<never> {
   return Promise.reject(
     new CrmNotConnectedError(
-      "opportunity ist nicht verbunden. Die CLI meldet auf org4b5f4d07: EntityMetadata LogicalName='opportunity' does not exist.",
+      "opportunity ist gebunden, wird von der Kalkulation aber noch nicht gelesen.",
     ),
   );
 }

@@ -8,6 +8,7 @@
 import type { McsApi } from "@/lib/api/contract";
 import { dataverseApi } from "@/lib/api/dataverse";
 import { mockApi } from "@/lib/api/mock";
+import { CRM_DATAVERSE_ENVIRONMENT_ID } from "@/lib/data/crm";
 import { seedKalkulationen } from "@/lib/data/kalkulationen";
 
 export type RepositoryKind = "mock" | "platform";
@@ -50,8 +51,9 @@ function embeddedInHost(): boolean {
   }
 }
 
-/** CRM, sobald die App im Play-Host oder in der veröffentlichten App läuft. Tests und localhost bleiben auf mock. */
+/** CRM nur mit gesetzter Environment-ID. Sonst die lokalen Beispielkunden, ohne Fehler. */
 function useCrm(source: string | null | undefined): boolean {
+  if (!CRM_DATAVERSE_ENVIRONMENT_ID.trim()) return false;
   if (source === "mock" || source === "dataverse") return false;
   if (source === "platform") return true;
   return embeddedInHost();
@@ -70,6 +72,20 @@ function odataText(value: string): string {
   return value.replaceAll("'", "''");
 }
 
+function failureText(error: unknown): string {
+  if (error instanceof Error && error.message) return error.message;
+  if (typeof error === "string" && error) return error;
+  if (error && typeof error === "object" && "message" in error) {
+    const message = (error as { message?: unknown }).message;
+    if (typeof message === "string" && message) return message;
+  }
+  try {
+    return JSON.stringify(error);
+  } catch {
+    return "Die Konten konnten nicht gelesen werden.";
+  }
+}
+
 async function platformCustomers(query: string): Promise<CrmCustomer[]> {
   const needle = query.trim();
   const filter = needle
@@ -85,13 +101,9 @@ async function platformCustomers(query: string): Promise<CrmCustomer[]> {
     $top: 50,
   });
   if (!result.success) {
-    const detail =
-      result.error instanceof Error
-        ? result.error.message
-        : "Die Konten konnten nicht gelesen werden.";
-    throw new Error(detail);
+    throw new Error(failureText(result.error));
   }
-  return (result.data.value ?? [])
+  return (result.data?.value ?? [])
     .filter((row) => row.accountid && row.name?.trim())
     .map((row) => ({
       id: row.accountid,
@@ -99,13 +111,13 @@ async function platformCustomers(query: string): Promise<CrmCustomer[]> {
     }));
 }
 
-/** Suche nach Kontonamen. Ausserhalb des Hosts und in Tests bleiben die Beispielkunden. */
+/** Suche nach Kontonamen. Ohne CRM nur die Beispielkunden. Ein Lesefehler geht in die Oberfläche. */
 export async function searchCustomers(
   query: string,
   source: string | undefined | null = readDataSource(),
 ): Promise<CrmCustomer[]> {
-  if (useCrm(source)) return platformCustomers(query);
-  return mockCustomers(query);
+  if (!useCrm(source)) return mockCustomers(query);
+  return platformCustomers(query);
 }
 
 export { mockApi, dataverseApi };
