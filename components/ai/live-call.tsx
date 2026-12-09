@@ -27,6 +27,45 @@ const EMPTY: LiveView = {
   segments: 0,
 };
 
+const STATUSES = new Set<LiveView["status"]>([
+  "idle",
+  "connecting",
+  "listening",
+  "stopped",
+  "error",
+]);
+
+function asText(value: unknown): string | null {
+  if (typeof value === "string" && value.trim()) return value;
+  if (value && typeof value === "object" && "message" in value) {
+    const message = (value as { message?: unknown }).message;
+    if (typeof message === "string" && message.trim()) return message;
+  }
+  return null;
+}
+
+/** Host-Antworten können Fehlerobjekte enthalten. Die Oberfläche rendert nur Text. */
+export function liveViewFromPayload(payload: unknown): LiveView {
+  const row =
+    payload && typeof payload === "object"
+      ? (payload as Record<string, unknown>)
+      : {};
+  const status = row.status;
+  return {
+    configured: row.configured === true,
+    signedIn: row.signedIn === true,
+    name: asText(row.name),
+    status: STATUSES.has(status as LiveView["status"])
+      ? (status as LiveView["status"])
+      : "idle",
+    meeting: asText(row.meeting),
+    error: asText(row.error),
+    latest: asText(row.latest),
+    busy: row.busy === true,
+    segments: typeof row.segments === "number" ? row.segments : 0,
+  };
+}
+
 export function useLiveCall(
   onProposal: (proposal: AgentProposal) => Promise<void>,
   current: AgentRequest["current"] | null,
@@ -52,21 +91,43 @@ export function useLiveCall(
   useEffect(() => {
     let cancelled = false;
     void fetch("/api/live/session")
-      .then((response) => response.json())
-      .then((payload: LiveView) => {
+      .then(async (response) => {
+        let payload: unknown = null;
+        try {
+          payload = await response.json();
+        } catch {
+          payload = null;
+        }
+        if (!response.ok) {
+          throw new Error(
+            asText(payload) ??
+              asText(
+                payload && typeof payload === "object"
+                  ? (payload as { error?: unknown }).error
+                  : null,
+              ) ??
+              "Die Live-Verbindung ist unterbrochen.",
+          );
+        }
+        return liveViewFromPayload(payload);
+      })
+      .then((payload) => {
         if (!cancelled) {
-          setView({ ...EMPTY, ...payload });
+          setView(payload);
           setLoaded(true);
         }
       })
-      .catch(() => {
+      .catch((cause: unknown) => {
         if (!cancelled) {
           setLoaded(true);
-          setView((prev) => ({
-            ...prev,
+          setView({
+            ...EMPTY,
             configured: false,
-            error: "Die Live-Verbindung ist unterbrochen.",
-          }));
+            error:
+              cause instanceof Error && cause.message
+                ? cause.message
+                : "Die Live-Verbindung ist unterbrochen.",
+          });
         }
       });
     return () => {
@@ -78,22 +139,35 @@ export function useLiveCall(
     if (!view.signedIn) return;
     const source = new EventSource("/api/live/events");
     const applyStatus = (raw: string) => {
-      const payload = JSON.parse(raw) as LiveView;
-      setView({ ...EMPTY, ...payload });
+      try {
+        setView(liveViewFromPayload(JSON.parse(raw)));
+      } catch {
+        setView((prev) => ({
+          ...prev,
+          error: "Die Live-Verbindung ist unterbrochen.",
+        }));
+      }
     };
     source.addEventListener("status", (event) => {
       applyStatus((event as MessageEvent<string>).data);
     });
     source.addEventListener("proposal", (event) => {
-      const payload = JSON.parse((event as MessageEvent<string>).data) as {
-        proposal: AgentProposal;
-      };
-      void onProposalRef.current(payload.proposal).catch(() => {
+      try {
+        const payload = JSON.parse((event as MessageEvent<string>).data) as {
+          proposal: AgentProposal;
+        };
+        void onProposalRef.current(payload.proposal).catch(() => {
+          setView((prev) => ({
+            ...prev,
+            error: "Die Kalkulation konnte nicht gespeichert werden.",
+          }));
+        });
+      } catch {
         setView((prev) => ({
           ...prev,
           error: "Die Kalkulation konnte nicht gespeichert werden.",
         }));
-      });
+      }
     });
     source.onerror = () => {
       if (source.readyState !== EventSource.CLOSED) return;
@@ -159,7 +233,10 @@ export function LiveCallBar({
   className?: string;
 }) {
   if (!loaded) return null;
-  const problem = loginError ?? view.error;
+  const problem =
+    loginError ?? (typeof view.error === "string" ? view.error : null);
+  const meeting = typeof view.meeting === "string" ? view.meeting : null;
+  const latest = typeof view.latest === "string" ? view.latest : null;
   return (
     <div className={cn("w-full max-w-xl text-left", className)}>
       {!view.configured ? (
@@ -183,7 +260,7 @@ export function LiveCallBar({
       {view.status === "listening" ? (
         <div className="flex flex-wrap items-center gap-3">
           <p className="text-body text-ink">
-            Hört zu{view.meeting ? ` · ${view.meeting}` : ""}
+            Hört zu{meeting ? ` · ${meeting}` : ""}
             {view.busy ? " · rechnet" : ""}
           </p>
           <Button type="button" variant="ghost" onClick={onStop}>
@@ -191,8 +268,8 @@ export function LiveCallBar({
           </Button>
         </div>
       ) : null}
-      {view.latest ? (
-        <p className="mt-2 text-body-sm text-ink-muted">{view.latest}</p>
+      {latest ? (
+        <p className="mt-2 text-body-sm text-ink-muted">{latest}</p>
       ) : null}
       {problem ? <p className="mt-2 text-body-sm text-status-danger">{problem}</p> : null}
     </div>

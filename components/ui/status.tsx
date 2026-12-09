@@ -18,7 +18,9 @@ export interface StatusProps {
 }
 
 export function Status({ variant, className }: StatusProps) {
-  const { label, colorClass } = config[variant];
+  const known = config[variant];
+  const label = known?.label ?? variant;
+  const colorClass = known?.colorClass ?? "bg-ink-muted";
 
   return (
     <span

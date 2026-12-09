@@ -22,7 +22,7 @@ export function AiPage() {
   const hydrated = useStoreHydration();
   const ai = useCalculationStore((s) => s.ai);
   const draft = useCalculationStore((s) =>
-    s.ai.draftCalculationId
+    s.ai?.draftCalculationId
       ? s.getById(s.ai.draftCalculationId)
       : undefined,
   );
@@ -39,11 +39,14 @@ export function AiPage() {
   const [bootError, setBootError] = useState<string | null>(null);
   const transcriptRef = useRef("");
 
+  const highlights = ai?.highlightedBausteinIds ?? [];
+  const messages = ai?.messages ?? [];
+
   useEffect(() => {
-    if (ai.highlightedBausteinIds.length === 0) return;
+    if (highlights.length === 0) return;
     const timer = window.setTimeout(() => clearHighlights(), 2000);
     return () => window.clearTimeout(timer);
-  }, [ai.highlightedBausteinIds, clearHighlights]);
+  }, [highlights, clearHighlights]);
 
   const ensureAiDraft = useCallback(async (): Promise<Calculation> => {
     const state = useCalculationStore.getState();
@@ -99,7 +102,9 @@ export function AiPage() {
 
   const live = useLiveCall(
     commitProposal,
-    draft ? agentStateFromCalculation(draft) : null,
+    draft?.customer != null && draft.lines
+      ? agentStateFromCalculation(draft)
+      : null,
   );
 
   const runAssistant = useCallback(
@@ -184,7 +189,7 @@ export function AiPage() {
     );
   }
 
-  if (ai.mode === "start") {
+  if ((ai?.mode ?? "start") === "start") {
     return (
       <div className="bg-aurora flex min-h-screen flex-col items-center justify-center px-6 py-12">
         <div className="flex w-full max-w-[720px] flex-col items-center text-center">
@@ -204,7 +209,7 @@ export function AiPage() {
               rows={3}
               submitLabel="Erstellen"
               placeholder="Beschreibe die Kalkulation…"
-              attachedFileName={ai.transcriptName}
+              attachedFileName={ai?.transcriptName}
               onAttachTranscript={(file) => {
                 void readTranscriptFile(file)
                   .then((text) => {
@@ -294,7 +299,7 @@ export function AiPage() {
           />
         </div>
 
-        <ChatThread messages={ai.messages} isTyping={isTyping} />
+        <ChatThread messages={messages} isTyping={isTyping} />
 
         <div className="border-t border-line p-4">
           {bootError ? (
@@ -317,7 +322,7 @@ export function AiPage() {
         {draft ? (
           <SummaryPreview
             calculation={draft}
-            highlightedBausteinIds={ai.highlightedBausteinIds}
+            highlightedBausteinIds={highlights}
           />
         ) : (
           <p className="text-body text-ink-muted">Noch kein Entwurf.</p>

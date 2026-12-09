@@ -214,6 +214,12 @@ export const useCalculationStore = create<CalculationStore>()(
         return {
           ...current,
           ...stored,
+          ai: {
+            ...defaultAi,
+            ...stored?.ai,
+            messages: stored?.ai?.messages ?? [],
+            highlightedBausteinIds: stored?.ai?.highlightedBausteinIds ?? [],
+          },
           settings: { ...defaultSettings, ...stored?.settings },
         };
       },
