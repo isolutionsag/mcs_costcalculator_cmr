@@ -5,6 +5,13 @@
  */
 
 export default {
+  "account": {
+    "tableId": "accounts",
+    "version": "",
+    "primaryKey": "accountid",
+    "dataSourceType": "Dataverse",
+    "apis": {}
+  },
   "commondataserviceforapps": {
     "tableId": "",
     "version": "",
@@ -2063,6 +2070,34 @@ export default {
     "tableId": "mcs_kalkulations",
     "version": "",
     "primaryKey": "mcs_kalkulationid",
+    "dataSourceType": "Dataverse",
+    "apis": {}
+  },
+  "mcs_kalkulationsposition": {
+    "tableId": "mcs_kalkulationspositions",
+    "version": "",
+    "primaryKey": "mcs_kalkulationspositionid",
+    "dataSourceType": "Dataverse",
+    "apis": {}
+  },
+  "mcs_marketplacezuordnung": {
+    "tableId": "mcs_marketplacezuordnungs",
+    "version": "",
+    "primaryKey": "mcs_marketplacezuordnungid",
+    "dataSourceType": "Dataverse",
+    "apis": {}
+  },
+  "mcs_preishistorie": {
+    "tableId": "mcs_preishistories",
+    "version": "",
+    "primaryKey": "mcs_preishistorieid",
+    "dataSourceType": "Dataverse",
+    "apis": {}
+  },
+  "mcs_produkt": {
+    "tableId": "mcs_produkts",
+    "version": "",
+    "primaryKey": "mcs_produktid",
     "dataSourceType": "Dataverse",
     "apis": {}
   }

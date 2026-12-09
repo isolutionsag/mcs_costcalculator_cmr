@@ -17,7 +17,12 @@
       "displayName": "Microsoft Dataverse",
       "dataSources": [
         "commondataserviceforapps",
-        "mcs_kalkulation"
+        "mcs_kalkulation",
+        "account",
+        "mcs_produkt",
+        "mcs_kalkulationsposition",
+        "mcs_preishistorie",
+        "mcs_marketplacezuordnung"
       ],
       "authenticationType": "Oauth",
       "dataSets": {
@@ -25,6 +30,25 @@
           "dataSources": {
             "mcs_kalkulation": {
               "tableName": "mcs_kalkulations"
+            },
+            "mcs_produkt": {
+              "tableName": "mcs_produkts"
+            },
+            "mcs_kalkulationsposition": {
+              "tableName": "mcs_kalkulationspositions"
+            },
+            "mcs_preishistorie": {
+              "tableName": "mcs_preishistories"
+            },
+            "mcs_marketplacezuordnung": {
+              "tableName": "mcs_marketplacezuordnungs"
+            }
+          }
+        },
+        "https://org4b5f4d07.api.crm4.dynamics.com": {
+          "dataSources": {
+            "account": {
+              "tableName": "accounts"
             }
           }
         }

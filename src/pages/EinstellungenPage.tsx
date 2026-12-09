@@ -1,4 +1,4 @@
-
+import { Link } from "react-router-dom";
 import { SelectField, Switch } from "@/components/ui";
 import { useCalculationStore } from "@/lib/store/calculation-store";
 import { useStoreHydration } from "@/lib/store/use-hydration";
@@ -43,6 +43,12 @@ export function EinstellungenPage() {
           checked={settings.showDiscountByDefault}
           onCheckedChange={setShowDiscountByDefault}
         />
+
+        {import.meta.env.DEV ? (
+          <Link to="/admin/import" className="text-body text-ink underline">
+            Produktkatalog nach Dataverse importieren
+          </Link>
+        ) : null}
       </div>
     </div>
   );

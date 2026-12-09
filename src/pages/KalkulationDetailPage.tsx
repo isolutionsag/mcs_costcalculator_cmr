@@ -21,6 +21,7 @@ import {
   ApiError,
   getApi,
   getBaustein,
+  requestedDataSource,
   getSector,
   getStep,
   listBausteineForStep,
@@ -84,7 +85,11 @@ export function KalkulationDetailPage({
     setLoading(true);
     setError(null);
     try {
-      const item = await getApi().getCalculation(id);
+      const api = getApi();
+      if (requestedDataSource(import.meta.env.VITE_DATA_SOURCE) === "platform") {
+        await api.listBausteine();
+      }
+      const item = await api.getCalculation(id);
       if (item) setCalculation(item);
       else {
         setCalculation(null);

@@ -93,6 +93,30 @@
           "x-ms-dataverse-type": "IntegerType",
           "x-ms-schema-name": "ImportSequenceNumber"
         },
+        "mcs_ansprechpartner": {
+          "type": "string",
+          "title": "Ansprechpartner",
+          "x-ms-dataverse-attribute": "mcs_ansprechpartner",
+          "x-ms-dataverse-type": "StringType",
+          "x-ms-schema-name": "mcs_Ansprechpartner",
+          "maxLength": 200
+        },
+        "mcs_bemerkung": {
+          "type": "string",
+          "title": "Bemerkung",
+          "x-ms-dataverse-attribute": "mcs_bemerkung",
+          "x-ms-dataverse-type": "MemoType",
+          "x-ms-schema-name": "mcs_Bemerkung",
+          "maxLength": 2000
+        },
+        "mcs_crmid": {
+          "type": "string",
+          "title": "CRM-Id",
+          "x-ms-dataverse-attribute": "mcs_crmid",
+          "x-ms-dataverse-type": "StringType",
+          "x-ms-schema-name": "mcs_CrmId",
+          "maxLength": 100
+        },
         "mcs_demo": {
           "type": "string",
           "title": "Demo",
@@ -157,6 +181,37 @@
           "x-ms-schema-name": "mcs_Kunde",
           "maxLength": 100
         },
+        "mcs_lizenzmodus": {
+          "type": "string",
+          "title": "Lizenzmodus",
+          "x-ms-dataverse-attribute": "mcs_lizenzmodus",
+          "x-ms-dataverse-type": "PicklistType",
+          "x-ms-schema-name": "mcs_Lizenzmodus",
+          "enum": [
+            "Kommerziell",
+            "NPO"
+          ],
+          "x-ms-enum-values": [
+            100000000,
+            100000001
+          ],
+          "Color": [
+            null,
+            null
+          ],
+          "x-ms-optionsetmetadataid": "0ee8c179-a9f3-f111-a5ed-002248db522e",
+          "x-ms-isGlobal": false,
+          "x-ms-optionsetdisplayname": "Lizenzmodus",
+          "x-ms-optionSetType": "Picklist"
+        },
+        "mcs_lizenzmodusname": {
+          "type": "string",
+          "title": "mcs_lizenzmodusname",
+          "x-ms-dataverse-attribute": "mcs_lizenzmodusname",
+          "x-ms-dataverse-type": "VirtualType",
+          "x-ms-schema-name": "mcs_lizenzmodusName",
+          "x-ms-read-only": true
+        },
         "mcs_name": {
           "type": "string",
           "title": "Name",
@@ -205,13 +260,22 @@
           "x-ms-schema-name": "mcs_Status",
           "enum": [
             "Entwurf",
-            "Abgeschlossen"
+            "Abgeschlossen",
+            "Prüfung offen",
+            "Freigegeben",
+            "Abgelehnt"
           ],
           "x-ms-enum-values": [
             861570000,
-            861570001
+            861570001,
+            861570002,
+            861570003,
+            861570004
           ],
           "Color": [
+            null,
+            null,
+            null,
             null,
             null
           ],
@@ -226,6 +290,47 @@
           "x-ms-dataverse-attribute": "mcs_statusname",
           "x-ms-dataverse-type": "VirtualType",
           "x-ms-schema-name": "mcs_statusName",
+          "x-ms-read-only": true
+        },
+        "mcs_totalpromonat": {
+          "type": "string",
+          "title": "Total pro Monat",
+          "x-ms-dataverse-attribute": "mcs_totalpromonat",
+          "x-ms-dataverse-type": "DecimalType",
+          "x-ms-schema-name": "mcs_TotalProMonat"
+        },
+        "mcs_typ": {
+          "type": "string",
+          "title": "Typ",
+          "x-ms-dataverse-attribute": "mcs_typ",
+          "x-ms-dataverse-type": "PicklistType",
+          "x-ms-schema-name": "mcs_Typ",
+          "enum": [
+            "Betrieb",
+            "Projekt",
+            "Rahmenvertrag"
+          ],
+          "x-ms-enum-values": [
+            100000000,
+            100000001,
+            100000002
+          ],
+          "Color": [
+            null,
+            null,
+            null
+          ],
+          "x-ms-optionsetmetadataid": "bf9e94b7-1bf3-f111-a5ed-002248db522e",
+          "x-ms-isGlobal": false,
+          "x-ms-optionsetdisplayname": "Typ",
+          "x-ms-optionSetType": "Picklist"
+        },
+        "mcs_typname": {
+          "type": "string",
+          "title": "mcs_typname",
+          "x-ms-dataverse-attribute": "mcs_typname",
+          "x-ms-dataverse-type": "VirtualType",
+          "x-ms-schema-name": "mcs_typName",
           "x-ms-read-only": true
         },
         "modifiedby": {

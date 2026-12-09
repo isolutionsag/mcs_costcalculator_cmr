@@ -1,4 +1,4 @@
-import type { CatalogProduct, ProductLine } from "@/lib/data/produkte";
+import type { OberflaechenProdukt, ProduktFilter } from "@/lib/data/oberflaechen-produkt";
 import type {
   Baustein,
   Calculation,
@@ -115,11 +115,8 @@ export interface McsApi {
   /** Status In Prüfung, Snapshots, Datum — danach schreibgeschützt. */
   submitCalculation(id: string): Promise<Calculation>;
 
-  listProducts(filters?: {
-    query?: string;
-    line?: ProductLine | "alle";
-  }): Promise<CatalogProduct[]>;
-  getProduct(id: string): Promise<CatalogProduct | undefined>;
+  listProducts(filters?: ProduktFilter): Promise<OberflaechenProdukt[]>;
+  getProduct(id: string): Promise<OberflaechenProdukt | undefined>;
 }
 
 export const CALCULATION_TYPES: CalculationType[] = [

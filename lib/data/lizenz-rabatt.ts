@@ -3,6 +3,7 @@ import {
   resolveUnitPrice,
   roundMoney,
 } from "@/lib/calc";
+import { azureConsumptionRabattProzent, lizenzrabattProzent } from "@/lib/preise";
 import type {
   Baustein,
   Calculation,
@@ -53,16 +54,12 @@ export function licenseDiscountTier(
   annualRevenue: number,
   mode: LicenseMode,
 ): number {
-  if (annualRevenue < 50_001) return 0;
-  if (mode === "npo") return 5;
-  if (annualRevenue <= 200_000) return 5;
-  if (annualRevenue <= 400_000) return 10;
-  return 15;
+  return lizenzrabattProzent(annualRevenue, mode === "npo" ? "npo" : "kommerziell");
 }
 
 /** Azure Consumption: ab 50'001 im Jahr 5 %, sonst 0 %. */
 export function azureConsumptionDiscountTier(annualRevenue: number): number {
-  return annualRevenue >= 50_001 ? 5 : 0;
+  return azureConsumptionRabattProzent(annualRevenue);
 }
 
 function annualSum(

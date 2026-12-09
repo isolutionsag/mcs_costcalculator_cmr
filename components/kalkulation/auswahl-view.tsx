@@ -54,6 +54,7 @@ import type {
   StepDefinition,
 } from "@/lib/data/types";
 import { formatChf } from "@/lib/format";
+import { cyberDefensePreis, CYBER_DEFENSE_VORAUSSETZUNG } from "@/lib/preise";
 import { ICON_STROKE } from "@/lib/icons";
 import { useCalculationStore } from "@/lib/store/calculation-store";
 import { computeLine } from "@/lib/totals";
@@ -490,9 +491,21 @@ export function AuswahlView({
   );
 
   const activeTab = addonTab || step.tabs?.[0]?.id || "";
+  const cyberWarnung = catalog.some((baustein) => {
+    if (!baustein.id.startsWith("cyber-defense-") && !baustein.name.startsWith("Cyber Defense")) {
+      return false;
+    }
+    const line = calculation.lines[baustein.id];
+    return Boolean(line?.included) && cyberDefensePreis(line?.quantity ?? 0).warnung;
+  });
 
   return (
     <div className="flex flex-col gap-6">
+      {cyberWarnung ? (
+        <p className="text-body text-ink">
+          {`Unter 50 Mitarbeitenden ist Cyber Defense noch nicht die vorgesehene Staffel. ${CYBER_DEFENSE_VORAUSSETZUNG}. Der Preis wird trotzdem gerechnet.`}
+        </p>
+      ) : null}
       {step.tabs ? (
         <Tabs value={activeTab} onValueChange={onAddonTabChange}>
           <TabsList>

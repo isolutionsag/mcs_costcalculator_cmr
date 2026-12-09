@@ -1,6 +1,7 @@
 import {
   seppmailCloudOptionsTotal,
 } from "@/lib/data/seppmail-cloud";
+import { aheadInternetMonat, cyberDefensePreis, m365ManagementMonat } from "@/lib/preise";
 import type {
   Baustein,
   BillingMode,
@@ -372,12 +373,45 @@ export function lineConfiguratorExtras(
   return 0;
 }
 
+export function sonderpreisMonat(
+  baustein: Pick<Baustein, "id" | "name">,
+  quantity: number,
+  included: boolean,
+): number | null {
+  if (!included) return null;
+  const id = baustein.id;
+  const name = baustein.name;
+  const menge = Math.max(0, quantity);
+  if (id === "m365-management" || name.startsWith("Microsoft 365 Management")) {
+    return m365ManagementMonat(menge);
+  }
+  if (id.startsWith("cyber-defense-") && id !== "cyber-defense-ab-800") {
+    return cyberDefensePreis(menge).total ?? 0;
+  }
+  if (id.startsWith("ahead-internet")) return aheadInternetMonat(menge);
+  return null;
+}
+
+function sonderMonat(item: LineCalcItem): number | null {
+  return sonderpreisMonat(item.baustein, item.line.quantity, item.line.included);
+}
+
 /** Zeilentotal inkl. Konfigurator-Optionen. */
 export function lineGrandTotal(
   item: LineCalcItem,
   licenseMode: LicenseMode = "profit",
   status?: CalculationStatus,
 ): number {
+  const sonder = sonderMonat(item);
+  if (sonder != null) {
+    const discount = normalizeDiscount(
+      item.line.discountPercent,
+      item.baustein.maxDiscountPercent,
+    );
+    return roundMoney(
+      sonder * (1 - discount / 100) + lineConfiguratorExtras(item.baustein, item.line),
+    );
+  }
   return roundMoney(
     lineTotal(toLineInput(item, licenseMode, status)) +
       lineConfiguratorExtras(item.baustein, item.line),

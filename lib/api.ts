@@ -55,6 +55,9 @@ import type {
 } from "@/lib/data/types";
 import { createDefaultLines } from "@/lib/defaults";
 import { listBausteineForStepSync } from "@/lib/data/accessors";
+import { bausteinPasstZuSchritt } from "@/lib/data/oberflaechen-produkt";
+import { readPlatformBausteinCache } from "@/lib/data/produkt-cache";
+import { requestedDataSource } from "@/lib/api/index";
 
 /** @deprecated Nutze getApi().listSectors() — Sync nur für Seed/Calc. */
 export function listSectors(): Sector[] {
@@ -73,18 +76,32 @@ export function getStep(nummer: number): StepDefinition | undefined {
   return schritte.find((step) => step.nummer === nummer);
 }
 
+function platformKatalogAktiv(): boolean {
+  try {
+    return requestedDataSource(import.meta.env?.VITE_DATA_SOURCE) === "platform";
+  } catch {
+    return requestedDataSource(process.env.VITE_DATA_SOURCE) === "platform";
+  }
+}
+
 export function listBausteine(): Baustein[] {
+  if (platformKatalogAktiv()) return readPlatformBausteinCache();
   return [...bausteine];
 }
 
 export function getBaustein(id: string): Baustein | undefined {
-  return bausteine.find((item) => item.id === id);
+  return listBausteine().find((item) => item.id === id);
 }
 
 export function listBausteineForStep(
   step: StepDefinition,
   options?: { addonArea?: string },
 ): Baustein[] {
+  if (platformKatalogAktiv()) {
+    return readPlatformBausteinCache().filter((item) =>
+      bausteinPasstZuSchritt(item, step, options),
+    );
+  }
   return listBausteineForStepSync(step, options);
 }
 

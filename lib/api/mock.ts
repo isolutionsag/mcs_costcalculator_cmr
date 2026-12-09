@@ -1,17 +1,5 @@
 import { bausteine } from "@/lib/data/bausteine";
 import { seedKalkulationen } from "@/lib/data/kalkulationen";
-import { resolveProductKategorie } from "@/lib/data/produkt-kategorien";
-import {
-  catalogProducts,
-  type CatalogProduct,
-  type ProductLine,
-} from "@/lib/data/produkte";
-import { waasCatalogProducts } from "@/lib/data/waas-katalog";
-
-const allCatalogProducts: CatalogProduct[] = [
-  ...catalogProducts,
-  ...waasCatalogProducts,
-];
 import { schritte } from "@/lib/data/schritte";
 import { sektoren } from "@/lib/data/sektoren";
 import type {
@@ -278,24 +266,16 @@ export const mockApi: McsApi = {
   },
 
   async listProducts(filters = {}) {
-    const query = filters.query?.trim().toLowerCase() ?? "";
-    return allCatalogProducts.filter((item) => {
-      const kategorie = resolveProductKategorie(item.id);
-      if (!kategorie) return false;
-      if (filters.line && filters.line !== "alle" && kategorie !== filters.line) {
-        return false;
-      }
-      if (!query) return true;
-      return (
-        item.name.toLowerCase().includes(query) ||
-        item.hinweis.toLowerCase().includes(query)
-      );
-    });
+    const { katalogZeilen } = await import("@/lib/data/import-produkte");
+    const { filterProdukte, produktAusImportzeile } = await import(
+      "@/lib/data/oberflaechen-produkt"
+    );
+    return filterProdukte(katalogZeilen().map(produktAusImportzeile), filters);
   },
 
   async getProduct(id: string) {
-    return allCatalogProducts.find((item) => item.id === id);
+    const rows = await this.listProducts();
+    return rows.find((item) => item.id === id);
   },
 };
 
-export type { CatalogProduct, ProductLine };

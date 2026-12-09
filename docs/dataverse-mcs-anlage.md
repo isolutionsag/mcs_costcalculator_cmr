@@ -6,7 +6,7 @@ Besitz jeder Tabelle: **Benutzer** (User). Dadurch legt Dataverse Owner, Created
 
 Geldbeträge sind **Dezimalzahl, Genauigkeit 2**, nicht Währung. Choices in der genannten Reihenfolge anlegen. Das Skript vergibt die Werte ab `100000000`; das Maker-Portal macht das in derselben Reihenfolge von selbst.
 
-Primärspalte überall: Anzeigename **Name**, logischer Name **mcs_name**, eine Textzeile, Länge **200**, geschäftlich erforderlich. Im Assistenten den vorgeschlagenen Primärnamen auf `mcs_name` ändern. Wenn das Portal aus «Name» schon `mcs_name` bildet, nicht `mcs_mcs_name` daraus machen.
+Primärspalte, Anzeigename überall **Name**. Logischer Name bei `mcs_produkt` und `mcs_kalkulation`: **mcs_name**. Bei `mcs_kalkulationsposition`, `mcs_marketplacezuordnung` und `mcs_preishistorie` heisst die Primärspalte intern **mcs_newcolumn**. Angezeigt wird trotzdem Name. Dataverse lässt diesen logischen Namen nach dem Anlegen nicht umbenennen. Der Code schreibt `mcs_newcolumn`.
 
 ## Solution öffnen
 
@@ -15,7 +15,7 @@ Primärspalte überall: Anzeigename **Name**, logischer Name **mcs_name**, eine 
 3. **Neu** → **Tabelle** → **Tabelle erstellen** (leere Tabelle, nicht aus einer Vorlage).
 4. Nach allen fünf Tabellen **Alle Anpassungen veröffentlichen**.
 
-Lookup-Spalte: Anzeigename so wählen, dass der logische Name exakt der unten genannte ist (`mcs_kalkulation`, `mcs_produkt`).
+Lookups, so wie sie in der Umgebung stehen: `mcs_kalkulationid` (Position auf Kalkulation, Pflicht) und `mcs_produktid` (Position, Marketplace-Zuordnung und Preishistorie auf Produkt).
 
 ## 1. Produkt (`mcs_produkt`)
 
@@ -40,62 +40,69 @@ Anzeigename Produkt, Plural Produkte.
 
 ## 2. Kalkulation (`mcs_kalkulation`)
 
-Anzeigename Kalkulation, Plural Kalkulationen. Kein Lookup.
+Anzeigename Kalkulation. Entity-Set `mcs_kalkulations`. Primärspalte `mcs_name`. Kein Lookup.
 
 | Anzeigename | Logischer Name | Typ | Details |
 |---|---|---|---|
-| Name | `mcs_name` | Text, 200 | Primärspalte |
-| Kunde | `mcs_kunde` | Text, 200 | |
-| CRM-ID | `mcs_crmid` | Text, 100 | Platzhalter für die spätere CRM-Verknüpfung |
-| Ansprechpartner | `mcs_ansprechpartner` | Text, 200 | |
-| Typ | `mcs_typ` | Choice | Betrieb, Projekt |
-| Status | `mcs_status` | Choice | Entwurf, Prüfung offen, Freigegeben, Abgelehnt |
-| Rabatt Lizenzen Prozent | `mcs_rabattlizenzenprozent` | Dezimal, 2 | |
-| Total pro Monat | `mcs_totalpromonat` | Dezimal, 2 | |
-| Bemerkung | `mcs_bemerkung` | Mehrere Textzeilen, 2000 | |
+| Name | `mcs_name` | Text | Primärspalte |
+| Kunde | `mcs_kunde` | Text | |
+| CRM-ID | `mcs_crmid` | Text | |
+| Ansprechpartner | `mcs_ansprechpartner` | Text | |
+| Typ | `mcs_typ` | Choice | 100000000 Betrieb, 100000001 Projekt, 100000002 Rahmenvertrag |
+| Lizenzmodus | `mcs_lizenzmodus` | Choice | 100000000 Kommerziell, 100000001 NPO |
+| Status | `mcs_status` | Choice | 861570000 Entwurf, 861570001 Abgeschlossen, 861570002 Prüfung offen, 861570003 Freigegeben, 861570004 Abgelehnt |
+| Rabatt in Prozent | `mcs_rabattinprozent` | Dezimal | |
+| Total pro Monat | `mcs_totalpromonat` | Dezimal | |
+| Bemerkung | `mcs_bemerkung` | Mehrere Textzeilen | |
+
+Ignorieren, nicht beschreiben und nicht schreiben: `mcs_demo`, `mcs_snapshot`, `mcs_preisprouserundmonat`, `mcs_gesamtpreisprojahrnetto`.
 
 ## 3. Kalkulationsposition (`mcs_kalkulationsposition`)
 
-Anzeigename Kalkulationsposition, Plural Kalkulationspositionen. Erst anlegen, wenn Produkt und Kalkulation existieren.
+Entity-Set `mcs_kalkulationspositions`. Primärspalte `mcs_newcolumn`, Anzeigename Name.
 
 | Anzeigename | Logischer Name | Typ | Details |
 |---|---|---|---|
-| Name | `mcs_name` | Text, 200 | Primärspalte |
-| Kalkulation | `mcs_kalkulation` | Lookup → Kalkulation | Erforderlich. Beziehungstyp **Parental** (Elterlich). Löschen: **Cascade All / Alles kaskadieren**, damit Positionen mit der Kalkulation gelöscht werden. |
-| Produkt | `mcs_produkt` | Lookup → Produkt | Optional. Beziehungstyp **Referential**. Löschen: **Remove Link / Verknüpfung entfernen**. |
-| Menge | `mcs_menge` | Dezimal, 2 | |
-| Einzelpreis | `mcs_einzelpreis` | Dezimal, 2 | Wird beim Speichern aus dem Produkt **kopiert**, nicht live verknüpft. |
-| Rabatt Prozent | `mcs_rabattprozent` | Dezimal, 2 | |
-| Zeilentotal | `mcs_zeilentotal` | Dezimal, 2 | |
-| Herkunft | `mcs_herkunft` | Choice | Manuell, Agent, Vorschlag |
+| Name | `mcs_newcolumn` | Text | Primärspalte. Im Code `mcs_newcolumn`, in der Oberfläche Name. |
+| Kalkulation | `mcs_kalkulationid` | Lookup → Kalkulation | Pflicht |
+| Produkt | `mcs_produktid` | Lookup → Produkt | Optional |
+| Menge | `mcs_menge` | Dezimal | |
+| Einzelpreis | `mcs_einzelpreis` | Dezimal | |
+| Rabatt Prozent | `mcs_rabattprozent` | Dezimal | |
+| Zeilentotal | `mcs_zeilentotal` | Dezimal | |
+| Herkunft | `mcs_herkunft` | Choice | 100000000 Manuell, 100000001 Agent, 100000002 Vorschlag |
+| Preismodell | `mcs_preismodell` | Choice | 100000000 pro User, 100000001 Pauschal |
+| NPO-Preis | `mcs_npopreis` | Dezimal, 2 | Betrag, kein Ja/Nein |
+| Buchungsart | `mcs_buchungsart` | Choice | 100000000 Jährlich Vorauszahlung, 100000001 Jährlich Verpflichtung, 100000002 Monatlich Verpflichtung, 100000003 Azure monatlich |
+| Incident Management | `mcs_incidentmanagement` | Ja/Nein | Ja = inkl. Incident |
 
-## 4. Marketplace-Mapping (`mcs_marketplacemapping`)
+## 4. Marketplace-Zuordnung (`mcs_marketplacezuordnung`)
 
-Anzeigename Marketplace-Mapping, Plural Marketplace-Mappings.
+Entity-Set `mcs_marketplacezuordnungs`. Nicht `mcs_marketplacemapping`. Primärspalte `mcs_newcolumn`, Anzeigename Name.
 
 | Anzeigename | Logischer Name | Typ | Details |
 |---|---|---|---|
-| Name | `mcs_name` | Text, 200 | Primärspalte |
-| Produkt | `mcs_produkt` | Lookup → Produkt | Referential, Löschen: Verknüpfung entfernen |
-| Priceable Item ID | `mcs_priceableitemid` | Ganze Zahl | Minimum 0 |
-| Product Number | `mcs_productnumber` | Text, 100 | |
-| Material Number | `mcs_materialnumber` | Text, 100 | |
-| Preisfeld | `mcs_preisfeld` | Choice | SuggestedRetailPrice, CustomPrice, PurchasePrice |
-| Marketplace ID | `mcs_marketplaceid` | Ganze Zahl | Minimum 0 |
-| Letzter Abgleich | `mcs_letzterabgleich` | Datum und Uhrzeit | Verhalten: Benutzerlokal |
+| Name | `mcs_newcolumn` | Text | Primärspalte. Im Code `mcs_newcolumn`, in der Oberfläche Name. |
+| Produkt | `mcs_produktid` | Lookup → Produkt | |
+| Priceable Item ID | `mcs_priceableitemid` | Ganze Zahl | |
+| Product Number | `mcs_productnumber` | Text | |
+| Material Number | `mcs_materialnumber` | Text | |
+| Preisfeld | `mcs_preisfeld` | Choice | 100000000 SuggestedRetailPrice, 100000001 CustomPrice, 100000002 PurchasePrice |
+| Marketplace ID | `mcs_marketplaceid` | Ganze Zahl | |
+| Letzter Abgleich | `mcs_letzterabgleich` | Datum und Uhrzeit | |
 
 ## 5. Preishistorie (`mcs_preishistorie`)
 
-Anzeigename Preishistorie, Plural Preishistorien.
+Entity-Set `mcs_preishistories`. Primärspalte `mcs_newcolumn`, Anzeigename Name.
 
 | Anzeigename | Logischer Name | Typ | Details |
 |---|---|---|---|
-| Name | `mcs_name` | Text, 200 | Primärspalte |
-| Produkt | `mcs_produkt` | Lookup → Produkt | Referential, Löschen: Verknüpfung entfernen |
-| Preis | `mcs_preis` | Dezimal, 2 | |
-| Einkaufspreis | `mcs_einkaufspreis` | Dezimal, 2 | |
-| Gültig ab | `mcs_gueltigab` | Datum und Uhrzeit | Verhalten: Benutzerlokal |
-| Quelle | `mcs_quelle` | Choice | Marketplace, Manuell |
+| Name | `mcs_newcolumn` | Text | Primärspalte. Im Code `mcs_newcolumn`, in der Oberfläche Name. |
+| Produkt | `mcs_produktid` | Lookup → Produkt | |
+| Preis | `mcs_preis` | Dezimal | |
+| Einkaufspreis | `mcs_einkaufspreis` | Dezimal | |
+| Gültig ab | `mcs_gueltigab` | Datum und Uhrzeit | |
+| Quelle | `mcs_quelle` | Choice | 100000000 Marketplace, 100000001 Manuell |
 
 ## Danach
 

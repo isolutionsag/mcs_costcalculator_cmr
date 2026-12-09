@@ -34,16 +34,35 @@ Governance blockiert die Dataverse-Connectors nicht. Es wurde kein Ersatz gebaut
 
 | Tabelle | Ergebnis |
 |---|---|
-| `mcs_kalkulation` | Gebunden. Service: `generated/services/Mcs_kalkulationsService.ts`. Lesen über `lib/data/platform-kalkulation.ts`. |
-| `mcs_produkt` | 404, `EntityMetadata ... does not exist` auf org71950d06 |
-| `mcs_kalkulationsposition` | dieselbe 404 |
-| `mcs_marketplacemapping` | dieselbe 404 |
-| `mcs_preishistorie` | dieselbe 404 |
-| `account`, `opportunity` | nicht gebunden |
+| `mcs_kalkulation` | Neu gelesen. Service: `generated/services/Mcs_kalkulationsService.ts`. Spalten weichen von der Vorlage ab, siehe unten. |
+| `mcs_produkt` | Gebunden auf org71950d06. Einmaliger Katalogimport über den Play-Host: 232 Zeilen geschrieben, 0 fehlgeschlagen. |
+| `mcs_kalkulationsposition` | Gebunden auf org71950d06. Entity-Set `mcs_kalkulationspositions`. Primärspalte ist `mcs_newcolumn`, nicht `mcs_name`. |
+| `mcs_marketplacezuordnung` | Gebunden auf org71950d06. Entity-Set `mcs_marketplacezuordnungs`. Der frühere Name `mcs_marketplacemapping` existiert nicht. Primärspalte `mcs_newcolumn`. |
+| `mcs_preishistorie` | Gebunden auf org71950d06. Entity-Set `mcs_preishistories`. Primärspalte ist `mcs_newcolumn`, nicht `mcs_name`. |
+| `account` | Gebunden an `https://org4b5f4d07.api.crm4.dynamics.com`. Service: `generated/services/AccountsService.ts`. Die App liest nur `ListRecords`. |
+| `opportunity` | Dieselbe Umgebung, 404: `EntityMetadata LogicalName='opportunity' does not exist` |
 
-Die gebundene Tabelle hat andere Spalten als `docs/dataverse-mcs-anlage.md`: `mcs_name`, `mcs_kunde`, `mcs_snapshot`, `mcs_preisprouserundmonat`, `mcs_gesamtpreisprojahrnetto`, `mcs_status` mit Entwurf und Abgeschlossen. Die Kalkulationszeilen der App hängen nicht an dieser Tabelle. Lokal bleibt der Schalter auf mock.
+`mcs_kalkulation` nach dem Refresh gegen `docs/dataverse-mcs-anlage.md`: vorhanden sind `mcs_name`, `mcs_kunde`, `mcs_crmid`, `mcs_ansprechpartner`, `mcs_typ` (100000000 Betrieb, 100000001 Projekt, 100000002 Rahmenvertrag), `mcs_lizenzmodus` (100000000 Kommerziell, 100000001 NPO), `mcs_totalpromonat` (Dezimal), `mcs_bemerkung` (2000). Der Rabatt heisst `mcs_rabattinprozent`, nicht `mcs_rabattlizenzenprozent`. Status ist ein älteres Choice-Set: 861570000 Entwurf, 861570001 Abgeschlossen, 861570002 Prüfung offen, 861570003 Freigegeben, 861570004 Abgelehnt. Zusätzlich stehen noch `mcs_demo`, `mcs_snapshot`, `mcs_preisprouserundmonat` und `mcs_gesamtpreisprojahrnetto` (Währung). Diese vier schreibt die App nicht. Betrieb bleibt der gespeicherte Wert für Managed Services.
 
-`account` und `opportunity` brauchen `--dataverse-environment-id` mit einer GUID der CRM-Umgebung. `DATAVERSE_ENVIRONMENT_ID` in `.env.local` ist keine GUID. Die CLI hat keinen Befehl, der Umgebungen auflistet. `pac` ist nicht installiert. Die CRM-Organisation aus der bestehenden Konfiguration ist `org4b5f4d07.crm4.dynamics.com`. Ohne GUID wurde nichts an die CRM-Umgebung gehängt.
+Speichern und Lesen auf `platform` laufen über `lib/data/platform-kalkulation.ts`. Ein Lauf im Play-Host hat eine Kalkulation und eine Position angelegt, zurückgelesen (Name, Kunde, Status Entwurf, Typ Projekt, Rabatt 5, Menge 2, Rabatt 10, Einzelpreis 15) und wieder gelöscht. `GetItem` antwortet für eine vorhandene Id mit 404, deshalb liest der Code per `ListRecords` und `mcs_kalkulationid eq …`. Ohne `VITE_DATA_SOURCE=platform` bleibt die Oberfläche auf mock.
+
+`mcs_kalkulationsposition` hat Menge, Einzelpreis, Rabatt Prozent, Zeilentotal und Herkunft (100000000 Manuell, 100000001 Agent, 100000002 Vorschlag). Dazu `mcs_preismodell` (100000000 pro User, 100000001 Pauschal), `mcs_npopreis` (Dezimal, zwei Stellen), `mcs_buchungsart` (100000000 Jährlich Vorauszahlung, 100000001 Jährlich Verpflichtung, 100000002 Monatlich Verpflichtung, 100000003 Azure monatlich) und `mcs_incidentmanagement` (Ja = inkl. Incident). Der Lookup auf die Kalkulation ist `mcs_kalkulationid` und erforderlich, der auf das Produkt `mcs_produktid` und optional. Die Primärspalte heisst `mcs_newcolumn` («New column», 850 Zeichen). `mcs_name` fehlt.
+
+`mcs_preishistorie` hat Preis, Einkaufspreis, Gültig ab, Quelle (100000000 Marketplace, 100000001 Manuell) und den optionalen Produkt-Lookup `mcs_produktid`. Die Primärspalte ist ebenfalls `mcs_newcolumn`. `mcs_name` fehlt.
+
+## CRM-Umgebung
+
+Die Befehlsreferenz und `ms app add data-source --help` kennen für eine Dataverse-Umgebung ausserhalb der App nur `--dataverse-environment-id`. Die Hilfe nennt dafür eine GUID. Ein Flag für die Organisations-URL oder den Unique Name gibt es nicht. `--dataset` ist das Dataset einer Tabelle (bei SQL die Datenbank, bei SharePoint die Website), nicht die Umgebungsadresse. Es gibt keinen Befehl, der Umgebungen auflistet. `ms connector list` und `ms app list` nehmen eine Umgebungs-ID entgegen, sie liefern keine Liste.
+
+Versuche für `account`, Connector `shared_commondataserviceforapps`, `--as table`, `--use-sso`:
+
+| Wert | Ergebnis |
+|---|---|
+| `a6bbab92-053e-490b-bd7e-5cd03763b746` | DNS-Fehler. Die CLI baut daraus `a6bbab92053e490bbd7e5cd03763b7.46.environment.api.powerplatform.com`. |
+| `c805c58d-09e3-4c82-affe-30c8762cf3ee` | Derselbe DNS-Fehler, Host `c805c58d09e34c82affe30c8762cf3.ee.environment.api.powerplatform.com`. |
+| `Default-a6bbab92-053e-490b-bd7e-5cd03763b746` | Erfolgreich. Dataset `https://org4b5f4d07.api.crm4.dynamics.com`, Tabelle `account` / Entity-Set `accounts`. |
+
+`opportunity` mit demselben Präfix-Wert trifft die richtige Organisation und scheitert an der Tabelle, nicht an der Umgebungs-ID. Die CLI hat kein Flag, das eine Datenquelle auf Lesen beschränkt. Der generierte Service enthält deshalb auch Schreibmethoden. `searchCustomers` in `lib/data/repository.ts` ruft nur `ListRecords` auf, und nur wenn `VITE_DATA_SOURCE` genau `platform` ist. Sonst kommen die Namen aus den Mock-Kalkulationen.
 
 Der erste fehlgeschlagene Tabellenaufruf hat trotzdem die Connector-Verbindung angelegt (`connectionReferences` in `ms.config.json`, Authentifizierung Oauth, `dataSets` damals leer). `mcs_kalkulation` steht jetzt in `dataSets` dieser Verbindung.
 
@@ -53,16 +72,11 @@ Beim lokalen `ms app dev` und für Endbenutzer gilt die Lizenzprüfung. Power Ap
 
 ## Was die IT noch freigeben muss
 
-- System-Customizer in der Entwicklerumgebung `2ef7b7ba-9391-e1d7-8f8e-2ccc317b6d4f`, damit `mcs_produkt`, `mcs_kalkulationsposition`, `mcs_marketplacemapping` und `mcs_preishistorie` angelegt werden können. Die vier Tabellen fehlen. Der Connector ist erlaubt.
-- Die GUID der CRM-Umgebung `org4b5f4d07.crm4.dynamics.com`, plus eine nur lesende Dataverse-Verbindung für `account` und `opportunity`. Danach, pro Tabelle:
-
-```bash
-ms app add data-source --connector shared_commondataserviceforapps --as table --table account --dataverse-environment-id <crm-guid> --use-sso
-ms app add data-source --connector shared_commondataserviceforapps --as table --table opportunity --dataverse-environment-id <crm-guid> --use-sso
-```
+- `mcs_produkt` ist gebunden und mit 232 Katalogzeilen gefüllt. `mcs_kalkulationsposition`, `mcs_marketplacezuordnung` und `mcs_preishistorie` sind gebunden. Ihre Primärspalte bleibt `mcs_newcolumn`; die Oberfläche nennt das Feld Name. Der Rabatt auf `mcs_kalkulation` heisst `mcs_rabattinprozent`. Der Status nutzt die Werte ab 861570000.
+- Leserecht auf `opportunity` in `org4b5f4d07`, oder die Bestätigung, unter welchem logischen Namen die Verkaufschance dort liegt. `account` ist verbunden. `opportunity` antwortet mit `0x80060888`, die Entität existiere nicht. Ein anderer Tabellenname wurde nicht ausprobiert.
 
 - Power Apps Premium oder Copilot Credits für jede Person, die `ms app dev` oder die veröffentlichte App nutzt.
-- Falls Chrome oder Edge den Local-Play-Link sperrt: Zugriff auf lokale Netzwerke für `https://play.preview.managedapps.cloud.microsoft` erlauben. Der Link aus diesem Lauf lautet `https://play.preview.managedapps.cloud.microsoft/apps/dev?ms_localGatewayAppUrl=http%3A%2F%2Flocalhost%3A3000%2F`.
+- Falls Chrome oder Edge den Local-Play-Link sperrt: Zugriff auf lokale Netzwerke für `https://play.preview.managedapps.cloud.microsoft` erlauben. Der Link lautet `https://play.preview.managedapps.cloud.microsoft/apps/dev?ms_localGatewayAppUrl=http%3A%2F%2Flocalhost%3A3000%2F`. Die lokale Adresse darf nur `http://localhost:3000/` sein. Ein Pfad dahinter ergibt `Expected an origin-only HTTP(S) URL`.
 - Die Oauth-Verbindung zum Dataverse-Connector liegt auf dem Konto, das `ms auth login` ausgeführt hat. Weitere Benutzer brauchen dieselbe Freigabe, wenn sie die Verbindung mitbenutzen.
 - Entra für den Teams-Live-Agent ist eine eigene Sache und hier nicht eingerichtet.
 

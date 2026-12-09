@@ -2,7 +2,6 @@ import {
   applyMinimumFlat,
   lineConfiguratorExtras,
   lineFullTotal,
-  lineSavings,
   lineTotal,
   monthlySavings,
   monthlyTotal,
@@ -12,6 +11,7 @@ import {
   resolveQuantity,
   resolveUnitPrice,
   roundMoney,
+  sonderpreisMonat,
   sumLineTotals,
   type LineCalcItem,
 } from "@/lib/calc";
@@ -119,15 +119,21 @@ export function computeLine(
     preisOffen: Boolean(baustein.preisOffen),
   };
   const extras = lineConfiguratorExtras(baustein, line);
+  const sonder = sonderpreisMonat(baustein, line.quantity, line.included);
   const baseTotal = lineTotal(input);
   const baseFull = baustein.preisOffen ? 0 : lineFullTotal(input);
+  const faktor = 1 - (appliedDiscount ?? 0) / 100;
+  const total =
+    sonder == null ? roundMoney(baseTotal + extras) : roundMoney(sonder * faktor + extras);
+  const fullTotal =
+    sonder == null ? roundMoney(baseFull + extras) : roundMoney(sonder + extras);
   return {
     baustein,
     line,
     unitPrice,
-    total: roundMoney(baseTotal + extras),
-    fullTotal: roundMoney(baseFull + extras),
-    savings: baustein.preisOffen ? 0 : lineSavings(input),
+    total,
+    fullTotal,
+    savings: baustein.preisOffen ? 0 : roundMoney(fullTotal - total),
     pricingModel,
     appliedDiscount,
   };

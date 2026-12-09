@@ -6,6 +6,7 @@ import { EinstellungenPage } from "@/src/pages/EinstellungenPage";
 import { KalkulationDetailPage } from "@/src/pages/KalkulationDetailPage";
 import { KalkulationenPage } from "@/src/pages/KalkulationenPage";
 import { ProduktePage } from "@/src/pages/ProduktePage";
+import { ProduktImportPage } from "@/src/pages/ProduktImportPage";
 import { ProfilPage } from "@/src/pages/ProfilPage";
 
 function ShellLayout({ children }: { children: React.ReactNode }) {
@@ -18,6 +19,9 @@ export function App() {
       <Routes>
         <Route path="/" element={<Navigate to="/kalkulation" replace />} />
         <Route path="/design" element={<DesignPage />} />
+        {import.meta.env.DEV ? (
+          <Route path="/admin/import" element={<ProduktImportPage />} />
+        ) : null}
         <Route
           path="/kalkulation"
           element={
