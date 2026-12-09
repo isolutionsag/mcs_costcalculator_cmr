@@ -42,11 +42,27 @@ export function customersUsePlatform(
   return value === "platform";
 }
 
+function embeddedInHost(): boolean {
+  try {
+    return typeof window !== "undefined" && window.parent !== window;
+  } catch {
+    return false;
+  }
+}
+
+/** CRM, sobald die App im Play-Host oder in der veröffentlichten App läuft. Tests und localhost bleiben auf mock. */
+function useCrm(source: string | null | undefined): boolean {
+  if (source === "mock" || source === "dataverse") return false;
+  if (source === "platform") return true;
+  return embeddedInHost();
+}
+
 function mockCustomers(query: string): CrmCustomer[] {
   const needle = query.trim().toLowerCase();
   const names = [...new Set(seedKalkulationen.map((item) => item.customer))];
   return names
     .filter((name) => name.toLowerCase().includes(needle))
+    .sort((a, b) => a.localeCompare(b, "de"))
     .map((name) => ({ id: name, name }));
 }
 
@@ -56,31 +72,39 @@ function odataText(value: string): string {
 
 async function platformCustomers(query: string): Promise<CrmCustomer[]> {
   const needle = query.trim();
-  if (!needle) return [];
+  const filter = needle
+    ? `statecode eq 0 and contains(name,'${odataText(needle)}')`
+    : "statecode eq 0";
   const { default: AccountsService } = await import(
     "../../generated/services/AccountsService"
   );
   const result = await AccountsService.ListRecords({
     $select: "accountid,name",
-    $filter: `contains(name,'${odataText(needle)}')`,
+    $filter: filter,
     $orderby: "name asc",
-    $top: 25,
+    $top: 50,
   });
   if (!result.success) {
-    throw result.error ?? new Error("Die Konten konnten nicht gelesen werden.");
+    const detail =
+      result.error instanceof Error
+        ? result.error.message
+        : "Die Konten konnten nicht gelesen werden.";
+    throw new Error(detail);
   }
-  return (result.data.value ?? []).map((row) => ({
-    id: row.accountid,
-    name: row.name,
-  }));
+  return (result.data.value ?? [])
+    .filter((row) => row.accountid && row.name?.trim())
+    .map((row) => ({
+      id: row.accountid,
+      name: row.name.trim(),
+    }));
 }
 
-/** Suche nach Kontonamen. Standard ist mock, auch wenn die Variable fehlt. */
+/** Suche nach Kontonamen. Ausserhalb des Hosts und in Tests bleiben die Beispielkunden. */
 export async function searchCustomers(
   query: string,
   source: string | undefined | null = readDataSource(),
 ): Promise<CrmCustomer[]> {
-  if (source === "platform") return platformCustomers(query);
+  if (useCrm(source)) return platformCustomers(query);
   return mockCustomers(query);
 }
 

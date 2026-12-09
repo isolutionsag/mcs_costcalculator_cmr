@@ -8,7 +8,9 @@ import {
   SegmentedControl,
   TextField,
 } from "@/components/ui";
+import { KundenFeld } from "@/components/kalkulation/kunden-feld";
 import { ApiError, getApi } from "@/lib/api";
+import type { CrmCustomer } from "@/lib/data/repository";
 import type { LicenseMode } from "@/lib/data/types";
 
 export function NewCalculationDialog({
@@ -18,7 +20,7 @@ export function NewCalculationDialog({
 }) {
   const [open, setOpen] = useState(false);
   const [name, setName] = useState("");
-  const [customer, setCustomer] = useState("");
+  const [customer, setCustomer] = useState<CrmCustomer | null>(null);
   const [contactPerson, setContactPerson] = useState("");
   const [userCount, setUserCount] = useState("1");
   const [licenseMode, setLicenseMode] = useState<LicenseMode>("profit");
@@ -30,7 +32,7 @@ export function NewCalculationDialog({
 
   function reset() {
     setName("");
-    setCustomer("");
+    setCustomer(null);
     setContactPerson("");
     setUserCount("1");
     setLicenseMode("profit");
@@ -41,9 +43,9 @@ export function NewCalculationDialog({
   async function handleCreate() {
     const nextErrors: { name?: string; customer?: string } = {};
     if (!name.trim()) nextErrors.name = "Name ist erforderlich.";
-    if (!customer.trim()) nextErrors.customer = "Kunde ist erforderlich.";
+    if (!customer) nextErrors.customer = "Kunde ist erforderlich.";
     setErrors(nextErrors);
-    if (Object.keys(nextErrors).length > 0) return;
+    if (!customer || Object.keys(nextErrors).length > 0) return;
 
     setSubmitting(true);
     setFormError(null);
@@ -51,7 +53,8 @@ export function NewCalculationDialog({
       const parsedUsers = Math.max(1, Math.floor(Number(userCount)) || 1);
       const calculation = await getApi().createCalculation({
         name,
-        customer,
+        customer: customer.name,
+        crmId: customer.id,
         contactPerson,
         licenseMode,
         userCount: parsedUsers,
@@ -95,11 +98,10 @@ export function NewCalculationDialog({
             error={errors.name}
             autoFocus
           />
-          <TextField
+          <KundenFeld
             id="new-calc-customer"
-            label="Kunde"
-            value={customer}
-            onChange={(event) => setCustomer(event.target.value)}
+            selected={customer}
+            onSelect={setCustomer}
             error={errors.customer}
           />
           <TextField

@@ -179,6 +179,7 @@ export const mockApi: McsApi = {
           : `calc-${Date.now()}`,
       name: input.name.trim(),
       customer: input.customer.trim(),
+      crmId: input.crmId?.trim() || undefined,
       contactPerson: input.contactPerson.trim(),
       type: input.type ?? "Managed Services",
       status: "entwurf",

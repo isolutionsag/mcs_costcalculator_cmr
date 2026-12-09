@@ -39,6 +39,8 @@ export interface CalculationListFilters {
 export interface CreateCalculationInput {
   name: string;
   customer: string;
+  /** Dataverse-accountid, wenn der Kunde aus dem CRM gewählt wurde. */
+  crmId?: string;
   contactPerson: string;
   type?: CalculationType;
   licenseMode?: LicenseMode;

@@ -160,6 +160,7 @@ export function lookupBind(entitySet: string, id: string): string {
 export interface KalkulationWrite {
   mcs_name: string;
   mcs_kunde: string;
+  mcs_crmid?: string;
   mcs_ansprechpartner: string;
   mcs_status: Mcs_kalkulationsmcs_status;
   mcs_rabattinprozent?: number;
@@ -171,6 +172,7 @@ export interface KalkulationWrite {
 export function kalkulationToWrite(input: {
   name: string;
   customer: string;
+  crmId?: string;
   contactPerson: string;
   status: CalculationStatus;
   type?: CalculationType;
@@ -178,9 +180,11 @@ export function kalkulationToWrite(input: {
   licenseDiscountPercent?: number | null;
 }): KalkulationWrite {
   const typ = input.type ? typeToChoice(input.type) : undefined;
+  const crmId = input.crmId?.trim();
   return {
     mcs_name: input.name.trim(),
     mcs_kunde: input.customer.trim(),
+    ...(crmId ? { mcs_crmid: crmId } : {}),
     mcs_ansprechpartner: input.contactPerson.trim(),
     mcs_status: statusToChoice(input.status),
     ...(input.licenseDiscountPercent != null
@@ -243,6 +247,7 @@ export interface KalkulationRow {
   mcs_kalkulationid?: string;
   mcs_name?: string;
   mcs_kunde?: string;
+  mcs_crmid?: string;
   mcs_ansprechpartner?: string;
   mcs_status?: number;
   mcs_typ?: number;
@@ -273,6 +278,7 @@ export function rowToCalculation(
     id: row.mcs_kalkulationid ?? "",
     name: row.mcs_name ?? "",
     customer: row.mcs_kunde ?? "",
+    crmId: row.mcs_crmid || undefined,
     contactPerson: row.mcs_ansprechpartner ?? "",
     type: choiceToType(row.mcs_typ),
     status: choiceToStatus(row.mcs_status),

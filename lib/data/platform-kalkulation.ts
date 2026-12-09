@@ -48,6 +48,7 @@ const HEADER_SELECT = [
   "mcs_kalkulationid",
   "mcs_name",
   "mcs_kunde",
+  "mcs_crmid",
   "mcs_ansprechpartner",
   "mcs_status",
   "mcs_typ",
@@ -158,6 +159,7 @@ export async function createPlatformCalculation(input: CreateCalculationInput): 
     kalkulationToWrite({
       name: input.name,
       customer: input.customer,
+      crmId: input.crmId,
       contactPerson: input.contactPerson,
       status: "entwurf",
       type: input.type ?? "Managed Services",

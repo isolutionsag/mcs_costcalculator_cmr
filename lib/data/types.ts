@@ -266,6 +266,8 @@ export interface Calculation {
   id: string;
   name: string;
   customer: string;
+  /** accountid aus dem CRM, wenn der Kunde darüber gewählt wurde. */
+  crmId?: string;
   contactPerson: string;
   type: CalculationType;
   status: CalculationStatus;
