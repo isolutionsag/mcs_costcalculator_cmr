@@ -5,18 +5,17 @@ export interface BrandMarkProps {
   className?: string;
 }
 
-/** Einfache Bildmarke MCS. */
+/** Bildmarke der App. */
 export function BrandMark({ size = "lg", className }: BrandMarkProps) {
   return (
-    <div
+    <img
+      src="/brand/cca-app-icon.png"
+      alt=""
       className={cn(
-        "inline-flex items-center justify-center rounded-md bg-brand text-on-brand",
-        size === "lg" ? "size-14 text-h2" : "size-9 text-caption",
+        "inline-block object-contain",
+        size === "lg" ? "size-24" : "size-11",
         className,
       )}
-      aria-hidden
-    >
-      MCS
-    </div>
+    />
   );
 }

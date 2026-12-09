@@ -1,12 +1,14 @@
 
+import { BrandMark } from "@/components/ui/brand-mark";
 import { cn } from "@/lib/cn";
 import { ICON_STROKE } from "@/lib/icons";
-import { Calculator, Package, Settings, Sparkles, User } from "lucide-react";
+import { Calculator, Mic, Package, Settings, Sparkles, User } from "lucide-react";
 import { Link, useLocation } from "react-router-dom";
 
 export type NavItemId =
   | "kalkulation"
   | "ai"
+  | "live"
   | "produkte"
   | "profil"
   | "einstellungen";
@@ -30,6 +32,12 @@ const primaryItems: NavItem[] = [
     label: "AI",
     href: "/ai",
     icon: <Sparkles strokeWidth={ICON_STROKE} />,
+  },
+  {
+    id: "live",
+    label: "Live-Gespräch",
+    href: "/live",
+    icon: <Mic strokeWidth={ICON_STROKE} />,
   },
   {
     id: "produkte",
@@ -125,9 +133,12 @@ export function Nav({ activeId, className, userLabel, onNavigate }: NavProps) {
       )}
       aria-label="Hauptnavigation"
     >
-      <div className="border-b border-line px-4 py-5">
-        <p className="text-h2 text-ink">MCS</p>
-        <p className="text-caption text-ink-muted">Cost Calculator</p>
+      <div className="flex items-center gap-3 border-b border-line px-4 py-5">
+        <BrandMark size="sm" />
+        <div className="min-w-0">
+          <p className="text-h2 text-ink">MCS</p>
+          <p className="text-caption text-ink-muted">Cost Calculator</p>
+        </div>
       </div>
 
       <nav className="flex flex-1 flex-col gap-1 p-3" aria-label="Bereiche">
