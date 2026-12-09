@@ -89,6 +89,11 @@ export function useLiveCall(
   }, []);
 
   useEffect(() => {
+    if (window.location.hostname !== "localhost") {
+      setView({ ...EMPTY, configured: false });
+      setLoaded(true);
+      return;
+    }
     let cancelled = false;
     void fetch("/api/live/session")
       .then(async (response) => {

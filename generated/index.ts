@@ -5,6 +5,7 @@
 
 // Models
 export * as AccountsModel from './models/AccountsModel';
+export * as AzureAIFoundryInferenceModel from './models/AzureAIFoundryInferenceModel';
 export * as CommonModels from './models/CommonModels';
 export * as Mcs_kalkulationsModel from './models/Mcs_kalkulationsModel';
 export * as Mcs_kalkulationspositionsModel from './models/Mcs_kalkulationspositionsModel';
@@ -16,6 +17,7 @@ export * as OpportunitiesModel from './models/OpportunitiesModel';
 
 // Services
 export * from './services/AccountsService';
+export * from './services/AzureAIFoundryInferenceService';
 export * from './services/Mcs_kalkulationspositionsService';
 export * from './services/Mcs_kalkulationsService';
 export * from './services/Mcs_marketplacezuordnungsService';

@@ -57,6 +57,14 @@
           }
         }
       }
+    },
+    "5720d08a-4473-450c-b9ff-75d2f5e46ee5": {
+      "id": "/providers/Microsoft.PowerApps/apis/shared_azureaifoundryinference",
+      "displayName": "Azure AI Foundry Inference",
+      "dataSources": [
+        "azureaifoundryinference"
+      ],
+      "dataSets": {}
     }
   }
 }

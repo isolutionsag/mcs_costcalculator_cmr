@@ -4,13 +4,68 @@ import { LiveCallBar, useLiveCall } from "@/components/ai/live-call";
 import { SummaryPreview } from "@/components/kalkulation/summary-preview";
 import { BrandMark, Button, Composer } from "@/components/ui";
 import { applyAgentProposal } from "@/lib/agent/apply";
-import { agentProposalSchema, type AgentProposal } from "@/lib/agent/proposal";
+import { proposeWithFoundry } from "@/lib/agent/foundry";
+import {
+  agentProposalSchema,
+  mapAgentError,
+  type AgentProposal,
+} from "@/lib/agent/proposal";
 import { agentStateFromCalculation } from "@/lib/agent/state";
 import { readTranscriptFile } from "@/lib/agent/transcript";
 import { ApiError, getApi } from "@/lib/api";
 import type { Calculation } from "@/lib/data/types";
 import { useCalculationStore } from "@/lib/store/calculation-store";
 import { useStoreHydration } from "@/lib/store/use-hydration";
+
+function assistantMessage(err: unknown): string {
+  const raw = err instanceof Error ? err.message : "";
+  if (/could not be found|requested app file/i.test(raw)) {
+    return "Der Assistent ist gerade nicht erreichbar.";
+  }
+  const mapped = mapAgentError(err);
+  if (mapped.message !== "Agent-Aufruf fehlgeschlagen.") return mapped.message;
+  if (raw && raw.length < 180 && !/key|token|secret|authorization/i.test(raw)) {
+    return raw;
+  }
+  return mapped.message;
+}
+
+function teamsLokal(): boolean {
+  return window.location.hostname === "localhost";
+}
+
+async function askLocalAgent(request: {
+  instruction: string;
+  transcript?: string;
+  current: ReturnType<typeof agentStateFromCalculation>;
+}): Promise<AgentProposal> {
+  const response = await fetch("/api/agent", {
+    method: "POST",
+    headers: { "content-type": "application/json" },
+    body: JSON.stringify(request),
+  });
+  let payload: unknown = null;
+  try {
+    payload = await response.json();
+  } catch {
+    throw new Error("Agent-Aufruf fehlgeschlagen.");
+  }
+  if (!response.ok) {
+    const message =
+      payload &&
+      typeof payload === "object" &&
+      "message" in payload &&
+      typeof payload.message === "string"
+        ? payload.message
+        : "Agent-Aufruf fehlgeschlagen.";
+    throw new Error(message);
+  }
+  return agentProposalSchema.parse(
+    payload && typeof payload === "object" && "proposal" in payload
+      ? payload.proposal
+      : null,
+  );
+}
 
 const SUGGESTIONS = [
   "Betrieb kalkulieren",
@@ -125,51 +180,23 @@ export function AiPage() {
         const current = await ensureAiDraft();
         const instruction =
           trimmed || "Erstelle die Kalkulation aus dem Transkript.";
-        const response = await fetch("/api/agent", {
-          method: "POST",
-          headers: { "content-type": "application/json" },
-          body: JSON.stringify({
-            instruction,
-            transcript: transcriptRef.current || undefined,
-            current: agentStateFromCalculation(current),
-          }),
-        });
-        const payload: unknown = await response.json();
-        if (!response.ok) {
-          const message =
-            payload &&
-            typeof payload === "object" &&
-            "message" in payload &&
-            typeof payload.message === "string"
-              ? payload.message
-              : "Agent-Aufruf fehlgeschlagen.";
-          throw new Error(message);
-        }
-        const proposal = agentProposalSchema.parse(
-          payload &&
-            typeof payload === "object" &&
-            "proposal" in payload
-            ? payload.proposal
-            : null,
-        );
+        const request = {
+          instruction,
+          transcript: transcriptRef.current || undefined,
+          current: agentStateFromCalculation(current),
+        };
+        const proposal =
+          window.location.hostname === "localhost"
+            ? await askLocalAgent(request)
+            : await proposeWithFoundry(request);
         await commitProposal(proposal);
         addChatMessage({ role: "assistant", content: proposal.reply });
       } catch (err) {
         console.error(err);
-        setBootError(
-          err instanceof ApiError
-            ? err.message
-            : err instanceof Error
-              ? err.message
-              : "Assistent konnte nicht speichern.",
-        );
-        addChatMessage({
-          role: "assistant",
-          content:
-            err instanceof Error
-              ? err.message
-              : "Beim Speichern ist etwas schiefgelaufen. Bitte erneut versuchen.",
-        });
+        const message =
+          err instanceof ApiError ? err.message : assistantMessage(err);
+        setBootError(message);
+        addChatMessage({ role: "assistant", content: message });
       } finally {
         setIsTyping(false);
       }
@@ -240,14 +267,16 @@ export function AiPage() {
             <p className="mt-4 text-body-sm text-status-danger">{bootError}</p>
           ) : null}
 
-          <LiveCallBar
-            className="mt-6"
-            view={live.view}
-            loaded={live.loaded}
-            loginError={live.loginError}
-            onStart={() => void live.start()}
-            onStop={() => void live.stop()}
-          />
+          {teamsLokal() ? (
+            <LiveCallBar
+              className="mt-6"
+              view={live.view}
+              loaded={live.loaded}
+              loginError={live.loginError}
+              onStart={() => void live.start()}
+              onStop={() => void live.stop()}
+            />
+          ) : null}
 
           <div className="mt-6 flex flex-wrap justify-center gap-3">
             {SUGGESTIONS.map((suggestion) => (
@@ -289,14 +318,16 @@ export function AiPage() {
           </button>
         </div>
         <div className="border-b border-line px-6 py-3">
-          <LiveCallBar
-            className="max-w-none"
-            view={live.view}
-            loaded={live.loaded}
-            loginError={live.loginError}
-            onStart={() => void live.start()}
-            onStop={() => void live.stop()}
-          />
+          {teamsLokal() ? (
+            <LiveCallBar
+              className="max-w-none"
+              view={live.view}
+              loaded={live.loaded}
+              loginError={live.loginError}
+              onStart={() => void live.start()}
+              onStop={() => void live.stop()}
+            />
+          ) : null}
         </div>
 
         <ChatThread messages={messages} isTyping={isTyping} />
