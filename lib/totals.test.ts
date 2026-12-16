@@ -21,6 +21,18 @@ describe("buildSummarySections", () => {
     expect(sections.some((section) => section.lines.length === 0)).toBe(false);
   });
 
+  it("nimmt User Help Desk und Security Level nicht automatisch auf", () => {
+    const draft = createAssistantDraft();
+    expect(draft.lines["user-help-desk"]?.included).toBe(false);
+    expect(draft.lines["security-level"]?.included).toBe(false);
+    const ids = buildSummarySections(draft, {
+      omitEmpty: true,
+      scope: "selection",
+    }).flatMap((section) => section.lines.map((line) => line.baustein.id));
+    expect(ids).not.toContain("user-help-desk");
+    expect(ids).not.toContain("security-level");
+  });
+
   it("zeigt gesetzte Null-Positionen nur unter Alles, nicht in der Abrechnung", () => {
     const draft = createAssistantDraft();
     draft.lines["intune-management"] = {
@@ -28,6 +40,18 @@ describe("buildSummarySections", () => {
       quantity: 90,
       discountPercent: null,
       incidentManagement: true,
+    };
+    draft.lines["user-help-desk"] = {
+      included: true,
+      quantity: 1,
+      discountPercent: null,
+      selectedOptionId: "spoc-support",
+    };
+    draft.lines["security-level"] = {
+      included: true,
+      quantity: 1,
+      discountPercent: null,
+      selectedOptionId: "basic",
     };
 
     const ids = (scope: "selection" | "billed") =>

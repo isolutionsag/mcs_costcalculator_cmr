@@ -106,6 +106,10 @@ Legacy-Äquivalente (nur falls noch genutzt): `pac auth create`, `pac code push`
 4. `/profil` zeigt Name/UPN aus `getContext()`  
 5. `npm test`, `npm run lint`, `npm run typecheck` grün
 
+## Live-Gespräch
+
+Die Browser-Transkription über `/api/transcribe` existiert nur im Vite-Dev-Server. Sie wird nicht mitdeployt. Betrieb braucht eine Azure Function oder einen freigegebenen Connector. Details stehen in `live-gespraech.md`.
+
 ## Grenzen (dokumentiert aus learn.microsoft.com)
 
 - `IGetAllOptions` unterstützt `skipToken` für Seitenmarken; Dataverse kennt kein klassisches Offset-Paging wie SQL `OFFSET`. Die App nutzt deshalb Vor/Zurück bzw. «Weitere laden» mit Token/`nextLink`-Muster.  

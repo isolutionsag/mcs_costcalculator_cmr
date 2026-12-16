@@ -114,6 +114,7 @@ export type ResolveUnitPriceBaustein = Pick<
       | "preisOffen"
       | "bookingPrices"
       | "defaultBookingType"
+      | "unitLabel"
     >
   >;
 
@@ -185,6 +186,7 @@ export function resolveUnitPrice(
     status?: CalculationStatus;
     line?: ResolveUnitPriceLine | null;
     relatedItems?: LineCalcItem[];
+    hourlyRate?: number | null;
   },
 ): number {
   if (baustein.preisOffen) return 0;
@@ -241,6 +243,7 @@ export function resolveUnitPrice(
           const unit = resolveUnitPrice(item.baustein, licenseMode, {
             status: options.status,
             line: item.line,
+            hourlyRate: options.hourlyRate,
             // keine Rekursion über relative Preise
             relatedItems: undefined,
           });
@@ -271,6 +274,15 @@ export function resolveUnitPrice(
       return baustein.priceInklIncident ?? baustein.price ?? 0;
     }
     return baustein.priceExklIncident ?? baustein.price ?? 0;
+  }
+
+  if (
+    !submitted &&
+    options?.hourlyRate != null &&
+    baustein.unitLabel &&
+    /stunde|hour/i.test(baustein.unitLabel)
+  ) {
+    return options.hourlyRate;
   }
 
   return baustein.price ?? 0;

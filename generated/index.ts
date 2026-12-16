@@ -7,21 +7,29 @@
 export * as AccountsModel from './models/AccountsModel';
 export * as AzureAIFoundryInferenceModel from './models/AzureAIFoundryInferenceModel';
 export * as CommonModels from './models/CommonModels';
+export * as Mcs_benutzerprofilsModel from './models/Mcs_benutzerprofilsModel';
 export * as Mcs_kalkulationsModel from './models/Mcs_kalkulationsModel';
 export * as Mcs_kalkulationspositionsModel from './models/Mcs_kalkulationspositionsModel';
 export * as Mcs_marketplacezuordnungsModel from './models/Mcs_marketplacezuordnungsModel';
 export * as Mcs_preishistoriesModel from './models/Mcs_preishistoriesModel';
 export * as Mcs_produktsModel from './models/Mcs_produktsModel';
 export * as MicrosoftDataverseModel from './models/MicrosoftDataverseModel';
+export * as OneDriveforBusinessModel from './models/OneDriveforBusinessModel';
 export * as OpportunitiesModel from './models/OpportunitiesModel';
+export * as WorkIQMCPModel from './models/WorkIQMCPModel';
+export * as WorkIQTeamsMCPModel from './models/WorkIQTeamsMCPModel';
 
 // Services
 export * from './services/AccountsService';
 export * from './services/AzureAIFoundryInferenceService';
+export * from './services/Mcs_benutzerprofilsService';
 export * from './services/Mcs_kalkulationspositionsService';
 export * from './services/Mcs_kalkulationsService';
 export * from './services/Mcs_marketplacezuordnungsService';
 export * from './services/Mcs_preishistoriesService';
 export * from './services/Mcs_produktsService';
 export * from './services/MicrosoftDataverseService';
+export * from './services/OneDriveforBusinessService';
 export * from './services/OpportunitiesService';
+export * from './services/WorkIQMCPService';
+export * from './services/WorkIQTeamsMCPService';

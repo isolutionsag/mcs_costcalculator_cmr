@@ -41,6 +41,24 @@ import {
   type CcSektorRow,
 } from "./dataverse-mappers";
 import { getGeneratedServices } from "./dataverse-services";
+import { bausteine } from "@/lib/data/bausteine";
+import { assertCanSubmit, assertDiscountApproval } from "@/lib/profile/gates";
+import {
+  applyProfilePatch,
+  canPreisabgleich,
+  defaultsForNewCalculation,
+  ensureProfile,
+  showsApprovals,
+} from "@/lib/profile/profil";
+import {
+  readCalculationDefaults,
+  rememberCalculationDefaults,
+} from "@/lib/profile/calc-defaults";
+import {
+  createProfil,
+  findProfilByObjectId,
+  updateProfil,
+} from "@/lib/data/platform-profil";
 
 function userMessageFromError(error: unknown): never {
   console.error("[Dataverse]", error);
@@ -77,10 +95,31 @@ export const dataverseApi: McsApi = {
         fullName: user.fullName || "Unbekannt",
         email: "",
         objectId: user.objectId || "",
+        tenantId: user.tenantId || "",
       };
     } catch (error) {
       userMessageFromError(error);
     }
+  },
+
+  async ensureBenutzerprofil() {
+    const user = await this.getCurrentUser();
+    const existing = await findProfilByObjectId(user.objectId);
+    const decision = ensureProfile(existing, {
+      fullName: user.fullName,
+      objectId: user.objectId,
+    });
+    if (!decision.created && existing) return existing;
+    return createProfil(decision.profile);
+  },
+
+  async saveBenutzerprofil(patch) {
+    const current = await this.ensureBenutzerprofil();
+    const next = applyProfilePatch(current, patch);
+    if (!next.ok) {
+      throw new ApiError("Nur Admin kann die Rolle ändern.", "forbidden");
+    }
+    return updateProfil(next.profile);
   },
 
   async listSectors() {
@@ -176,7 +215,14 @@ export const dataverseApi: McsApi = {
 
   async getCalculation(id: string) {
     try {
-      return await getPlatformCalculation(id);
+      const item = await getPlatformCalculation(id);
+      if (!item) return null;
+      const extra = readCalculationDefaults(id);
+      if (!extra) return item;
+      return {
+        ...item,
+        defaultBookingType: item.defaultBookingType ?? extra.defaultBookingType,
+      };
     } catch (error) {
       if (error instanceof ApiError) throw error;
       userMessageFromError(error);
@@ -185,7 +231,22 @@ export const dataverseApi: McsApi = {
 
   async createCalculation(input: CreateCalculationInput) {
     try {
-      return await createPlatformCalculation(input);
+      const defaults = defaultsForNewCalculation(await this.ensureBenutzerprofil());
+      const created = await createPlatformCalculation({
+        ...input,
+        licenseMode: input.licenseMode ?? defaults.licenseMode,
+        createdBy: input.createdBy ?? defaults.createdBy,
+      });
+      const withDefaults = {
+        ...created,
+        createdBy: input.createdBy?.trim() || defaults.createdBy || created.createdBy,
+        licenseMode: input.licenseMode ?? defaults.licenseMode,
+        defaultBookingType: input.defaultBookingType ?? defaults.defaultBookingType,
+      };
+      rememberCalculationDefaults(created.id, {
+        defaultBookingType: withDefaults.defaultBookingType,
+      });
+      return withDefaults;
     } catch (error) {
       if (error instanceof ApiError) throw error;
       userMessageFromError(error);
@@ -194,7 +255,19 @@ export const dataverseApi: McsApi = {
 
   async updateCalculation(id: string, patch: CalculationUpdatePatch) {
     try {
-      await requireEditable(id);
+      const current = await requireEditable(id);
+      if (patch.licenseDiscountApproved === true) {
+        const profil = await this.ensureBenutzerprofil();
+        assertDiscountApproval(
+          profil.rolle,
+          {
+            ...current,
+            licenseDiscountPercent:
+              patch.licenseDiscountPercent ?? current.licenseDiscountPercent,
+          },
+          bausteine,
+        );
+      }
       return await updatePlatformCalculation(id, patch);
     } catch (error) {
       if (error instanceof ApiError) throw error;
@@ -222,8 +295,42 @@ export const dataverseApi: McsApi = {
 
   async submitCalculation(id: string) {
     try {
-      await requireEditable(id);
+      const current = await requireEditable(id);
+      assertCanSubmit(current, bausteine);
       return await setPlatformStatus(id, "in-pruefung");
+    } catch (error) {
+      if (error instanceof ApiError) throw error;
+      userMessageFromError(error);
+    }
+  },
+
+  async approveCalculation(id: string) {
+    try {
+      const profil = await this.ensureBenutzerprofil();
+      if (!showsApprovals(profil.rolle)) {
+        throw new ApiError("Nur Lead oder Admin kann freigeben.", "forbidden");
+      }
+      const current = await getPlatformCalculation(id);
+      if (!current) throw new ApiError("Kalkulation nicht gefunden.", "not-found");
+      if (current.status !== "in-pruefung") {
+        throw new ApiError(
+          "Nur Kalkulationen in Prüfung können freigegeben werden.",
+          "validation",
+        );
+      }
+      return await setPlatformStatus(id, "fertig");
+    } catch (error) {
+      if (error instanceof ApiError) throw error;
+      userMessageFromError(error);
+    }
+  },
+
+  async requestPreisabgleich() {
+    try {
+      const profil = await this.ensureBenutzerprofil();
+      if (!canPreisabgleich(profil.rolle)) {
+        throw new ApiError("Nur Admin kann den Preisabgleich auslösen.", "forbidden");
+      }
     } catch (error) {
       if (error instanceof ApiError) throw error;
       userMessageFromError(error);

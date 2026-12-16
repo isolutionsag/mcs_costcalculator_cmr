@@ -1,21 +1,32 @@
 import { useCallback, useEffect, useRef, useState } from "react";
+import { Mic } from "lucide-react";
+import { useSearchParams } from "react-router-dom";
 import { ChatThread } from "@/components/ai/chat-thread";
 import { LiveCallBar, useLiveCall } from "@/components/ai/live-call";
 import { SummaryPreview } from "@/components/kalkulation/summary-preview";
-import { BrandMark, Button, Composer } from "@/components/ui";
+import { BrandMark, Button, Composer, SegmentedControl } from "@/components/ui";
+import { ICON_STROKE } from "@/lib/icons";
 import { applyAgentProposal } from "@/lib/agent/apply";
 import { proposeWithFoundry } from "@/lib/agent/foundry";
 import {
   agentProposalSchema,
   mapAgentError,
   type AgentProposal,
+  type AgentRequest,
 } from "@/lib/agent/proposal";
 import { agentStateFromCalculation } from "@/lib/agent/state";
 import { readTranscriptFile } from "@/lib/agent/transcript";
+import {
+  buildTranscriptRequest,
+  TRANSCRIPT_INSTRUCTION,
+} from "@/lib/live/pipeline";
 import { ApiError, getApi } from "@/lib/api";
 import type { Calculation } from "@/lib/data/types";
 import { useCalculationStore } from "@/lib/store/calculation-store";
 import { useStoreHydration } from "@/lib/store/use-hydration";
+import { LiveGespraechPage } from "@/src/pages/LiveGespraechPage";
+
+type AiAnsicht = "assistent" | "gespraech";
 
 function assistantMessage(err: unknown): string {
   const raw = err instanceof Error ? err.message : "";
@@ -34,17 +45,18 @@ function teamsLokal(): boolean {
   return window.location.hostname === "localhost";
 }
 
-async function askLocalAgent(request: {
-  instruction: string;
-  transcript?: string;
-  current: ReturnType<typeof agentStateFromCalculation>;
-}): Promise<AgentProposal> {
+/** Im Play-Host und in der veröffentlichten App. Der Schlüssel liegt in der Verbindung. */
+function agentUeberVerbindung(): boolean {
+  return window.parent !== window || window.location.hostname !== "localhost";
+}
+
+async function askLocalAgent(request: AgentRequest): Promise<AgentProposal> {
   const response = await fetch("/api/agent", {
     method: "POST",
     headers: { "content-type": "application/json" },
     body: JSON.stringify(request),
   });
-  let payload: unknown = null;
+  let payload: unknown;
   try {
     payload = await response.json();
   } catch {
@@ -67,13 +79,28 @@ async function askLocalAgent(request: {
   );
 }
 
-const SUGGESTIONS = [
-  "Betrieb kalkulieren",
-  "Projektkosten schätzen",
-  "Eine Zahl erklären",
-] as const;
-
-export function AiPage() {
+export function AiPage({ kontext }: { kontext?: string }) {
+  const [searchParams, setSearchParams] = useSearchParams();
+  const ansicht: AiAnsicht =
+    searchParams.get("ansicht") === "gespraech" ? "gespraech" : "assistent";
+  function setAnsicht(next: AiAnsicht) {
+    const params = new URLSearchParams(searchParams);
+    if (next === "gespraech") params.set("ansicht", "gespraech");
+    else params.delete("ansicht");
+    setSearchParams(params, { replace: true });
+  }
+  const ansichtSwitch = (
+    <SegmentedControl
+      ariaLabel="AI-Ansicht"
+      size="sm"
+      value={ansicht}
+      onChange={setAnsicht}
+      options={[
+        { value: "assistent", label: "Assistent" },
+        { value: "gespraech", label: "Live-Gespräch" },
+      ]}
+    />
+  );
   const hydrated = useStoreHydration();
   const ai = useCalculationStore((s) => s.ai);
   const draft = useCalculationStore((s) =>
@@ -178,17 +205,27 @@ export function AiPage() {
 
       try {
         const current = await ensureAiDraft();
-        const instruction =
-          trimmed || "Erstelle die Kalkulation aus dem Transkript.";
-        const request = {
-          instruction,
-          transcript: transcriptRef.current || undefined,
-          current: agentStateFromCalculation(current),
-        };
-        const proposal =
-          window.location.hostname === "localhost"
-            ? await askLocalAgent(request)
-            : await proposeWithFoundry(request);
+        const state = agentStateFromCalculation(current);
+        const request = transcriptRef.current
+          ? buildTranscriptRequest(
+              transcriptRef.current,
+              state,
+              trimmed || TRANSCRIPT_INSTRUCTION,
+            )
+          : {
+              instruction: trimmed,
+              current: state,
+            };
+        const bekannt = kontext?.trim();
+        if (bekannt) {
+          const prefix = `Bekannte Angaben der verbundenen Opportunity. Frage nichts davon erneut.\n${bekannt}`;
+          request.instruction = request.instruction
+            ? `${prefix}\n\n${request.instruction}`
+            : prefix;
+        }
+        const proposal = agentUeberVerbindung()
+          ? await proposeWithFoundry(request)
+          : await askLocalAgent(request);
         await commitProposal(proposal);
         addChatMessage({ role: "assistant", content: proposal.reply });
       } catch (err) {
@@ -205,6 +242,7 @@ export function AiPage() {
       addChatMessage,
       commitProposal,
       isTyping,
+      kontext,
     ],
   );
 
@@ -212,6 +250,17 @@ export function AiPage() {
     return (
       <div className="px-8 py-8">
         <p className="text-body text-ink-muted">Laden…</p>
+      </div>
+    );
+  }
+
+  if (ansicht === "gespraech") {
+    return (
+      <div className="flex h-[100dvh] min-h-0 flex-col">
+        <div className="flex shrink-0 items-center border-b border-line px-6 py-3">
+          {ansichtSwitch}
+        </div>
+        <LiveGespraechPage className="min-h-0 flex-1" />
       </div>
     );
   }
@@ -260,6 +309,17 @@ export function AiPage() {
               }}
               onSubmit={(value) => void runAssistant(value)}
               disabled={isTyping}
+              actions={
+                <Button
+                  type="button"
+                  variant="ghost"
+                  disabled={isTyping}
+                  iconLeft={<Mic strokeWidth={ICON_STROKE} />}
+                  onClick={() => setAnsicht("gespraech")}
+                >
+                  Meeting aufnehmen
+                </Button>
+              }
             />
           </div>
 
@@ -277,19 +337,6 @@ export function AiPage() {
               onStop={() => void live.stop()}
             />
           ) : null}
-
-          <div className="mt-6 flex flex-wrap justify-center gap-3">
-            {SUGGESTIONS.map((suggestion) => (
-              <Button
-                key={suggestion}
-                type="button"
-                variant="secondary"
-                onClick={() => void runAssistant(suggestion)}
-              >
-                {suggestion}
-              </Button>
-            ))}
-          </div>
         </div>
       </div>
     );
@@ -303,6 +350,8 @@ export function AiPage() {
             <BrandMark size="sm" />
             <p className="text-body font-medium text-ink">Assistent</p>
           </div>
+          <div className="flex items-center gap-3">
+            {ansichtSwitch}
           <button
             type="button"
             className="min-control text-body text-violet hover:underline focus-visible:outline focus-visible:outline-2 focus-visible:outline-offset-2 focus-visible:outline-violet"
@@ -316,6 +365,7 @@ export function AiPage() {
           >
             Neuer Chat
           </button>
+          </div>
         </div>
         <div className="border-b border-line px-6 py-3">
           {teamsLokal() ? (

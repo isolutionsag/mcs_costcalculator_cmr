@@ -1,0 +1,137 @@
+{
+  "id": "/providers/Microsoft.PowerApps/apis/shared_workiqmcp",
+  "name": "shared_workiqmcp",
+  "type": "Microsoft.PowerApps/apis",
+  "properties": {
+    "displayName": "Work IQ MCP",
+    "swagger": {
+      "swagger": "2.0",
+      "info": {
+        "title": "Work IQ MCP",
+        "description": "Work IQ MCP server for Microsoft 365 operations. Supports operations on mail, calendar, files, chats, and more. Availability and capabilities are subject to change.",
+        "version": "1.0.0",
+        "contact": {
+          "name": "Work IQ Engineering Team",
+          "email": "workiqeng@microsoft.com"
+        },
+        "x-ms-api-annotation": {
+          "status": "Production"
+        }
+      },
+      "host": "2ef7b7ba9391e1d78f8e2ccc317b6d.4f.environment.api.powerplatform.com",
+      "basePath": "/connectors/runtime/invoke/scalegroups/switzerland/shards/05/apis/workiqmcp/connections/",
+      "schemes": [
+        "https"
+      ],
+      "consumes": [
+        "application/json"
+      ],
+      "produces": [
+        "application/json"
+      ],
+      "paths": {
+        "/{connectionId}/mcp": {
+          "post": {
+            "summary": "Work IQ MCP Server",
+            "description": "The Work IQ MCP Server exposes a set of tools for AI agents, IDEs, and CLIs. Learn more at https://learn.microsoft.com/en-us/microsoft-365/copilot/extensibility/work-iq-api-overview",
+            "operationId": "InvokeWorkIQMCP",
+            "tags": [
+              "WorkIQTool",
+              "Agentic",
+              "McpStreamable"
+            ],
+            "x-ms-name-for-model": "WorkIQMCP",
+            "x-ms-description-for-model": "The Work IQ MCP Server exposes a set of tools for AI agents, IDEs, and CLIs — read, create, update, and delete M365 entities (mail, calendar, files, chats, and more), search and retrieve OpenAPI entity schemas, list available agents, ask M365 Copilot natural language questions, or route requests to specific declarative agents. This is part of the Work IQ tools, providing shared work intelligence and actions for agents. Learn more: https://learn.microsoft.com/en-us/microsoft-365/copilot/extensibility/work-iq-api-overview",
+            "x-ms-agentic-protocol": "mcp-streamable-1.0",
+            "x-ms-visibility": "important",
+            "consumes": [
+              "application/json"
+            ],
+            "produces": [
+              "application/json"
+            ],
+            "responses": {
+              "200": {
+                "description": "Success",
+                "schema": {
+                  "type": "object",
+                  "description": "MCP server response"
+                }
+              }
+            },
+            "externalDocs": {
+              "url": "https://docs.microsoft.com/connectors/workiqmcp/#work-iq-mcp-server"
+            },
+            "parameters": [
+              {
+                "name": "connectionId",
+                "in": "path",
+                "required": true,
+                "x-ms-visibility": "internal",
+                "type": "string"
+              },
+              {
+                "in": "header",
+                "name": "Mcp-Session-Id",
+                "required": false,
+                "type": "string",
+                "description": "This is the session Id",
+                "x-ms-summary": "Session Id"
+              },
+              {
+                "in": "body",
+                "name": "queryRequest",
+                "required": false,
+                "schema": {
+                  "$ref": "#/definitions/QueryRequest"
+                }
+              }
+            ]
+          }
+        }
+      },
+      "x-ms-connector-metadata": [
+        {
+          "propertyName": "Website",
+          "propertyValue": "https://learn.microsoft.com/en-us/microsoft-365/copilot/extensibility/work-iq-api-overview"
+        },
+        {
+          "propertyName": "Privacy policy",
+          "propertyValue": "https://privacy.microsoft.com/"
+        },
+        {
+          "propertyName": "Categories",
+          "propertyValue": "AI;Productivity"
+        }
+      ],
+      "externalDocs": {
+        "url": "https://docs.microsoft.com/connectors/workiqmcp"
+      },
+      "definitions": {
+        "QueryRequest": {
+          "type": "object",
+          "properties": {
+            "jsonrpc": {
+              "type": "string"
+            },
+            "id": {
+              "type": "string"
+            },
+            "method": {
+              "type": "string"
+            },
+            "params": {
+              "type": "object"
+            },
+            "result": {
+              "type": "object"
+            },
+            "error": {
+              "type": "object"
+            }
+          }
+        }
+      }
+    }
+  }
+}

@@ -124,8 +124,22 @@ function fillBlocks(xml: string, blocks: WordPriceBlock[]): string {
   return xml.slice(0, headingSpan.start) + filled + xml.slice(tableClose);
 }
 
+function insertCreatedBy(xml: string, name: string): string {
+  const trimmed = name.trim();
+  if (!trimmed) return xml;
+  const paragraph = `<w:p><w:r><w:t>Erstellt von: ${escapeXml(trimmed)}</w:t></w:r></w:p>`;
+  const end = xml.indexOf("</w:p>");
+  if (end < 0) return xml;
+  const at = end + "</w:p>".length;
+  return xml.slice(0, at) + paragraph + xml.slice(at);
+}
+
 export function fillTemplate(xml: string, prices: WordPrices): string {
-  const filled = fillBlocks(fillLicenses(fillOverview(xml, prices), prices.licenses), prices.blocks);
+  const withAuthor = insertCreatedBy(xml, prices.createdBy);
+  const filled = fillBlocks(
+    fillLicenses(fillOverview(withAuthor, prices), prices.licenses),
+    prices.blocks,
+  );
   if (filled.includes("{{")) {
     throw new Error("Im Word-Dokument sind noch Platzhalter.");
   }

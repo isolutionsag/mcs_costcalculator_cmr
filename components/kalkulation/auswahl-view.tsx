@@ -1,5 +1,5 @@
-import { ChevronDown, Minus } from "lucide-react";
-import { useMemo, useState } from "react";
+import { ChevronDown, Minus, Search } from "lucide-react";
+import { useEffect, useMemo, useState } from "react";
 import {
   AuswahlListe,
   Button,
@@ -99,6 +99,18 @@ function bookingBaustein(baustein: Baustein, optionId: string | null): Baustein 
   return { ...baustein, bookingPrices: option.bookingPrices };
 }
 
+function preferredBookingOf(calculation: Calculation): CatalogBookingType {
+  const value = calculation.defaultBookingType;
+  if (
+    value === "jaehrlichVorauszahlung" ||
+    value === "jaehrlichVerpflichtung" ||
+    value === "monatlichVerpflichtung"
+  ) {
+    return value;
+  }
+  return "jaehrlichVorauszahlung";
+}
+
 function availableBookingTypes(
   baustein: Baustein,
   optionId: string | null = null,
@@ -143,15 +155,27 @@ export function AuswahlView({
   }, [allForStep, step, addonTab]);
 
   const grouping = untergruppenForStep(step);
+  const [catalogQuery, setCatalogQuery] = useState("");
   const [openGroups, setOpenGroups] = useState<Record<string, boolean>>({});
+  const searchLabel =
+    step.productFilter === "Lizenzen"
+      ? "Lizenzen suchen"
+      : step.productFilter === "Addons"
+        ? "Addons suchen"
+        : "Services suchen";
+
+  useEffect(() => {
+    setCatalogQuery("");
+  }, [step.nummer]);
+  const preferredBooking = preferredBookingOf(calculation);
   const [sharedBooking, setSharedBooking] = useState<CatalogBookingType>(
-    "jaehrlichVorauszahlung",
+    preferredBooking,
   );
   const [keepBooking, setKeepBooking] = useState(false);
   const [pending, setPending] = useState<Baustein | null>(null);
   const [pendingOption, setPendingOption] = useState<string | null>(null);
   const [pendingBooking, setPendingBooking] = useState<CatalogBookingType>(
-    "jaehrlichVorauszahlung",
+    preferredBooking,
   );
   const [pendingKeep, setPendingKeep] = useState(false);
 
@@ -187,7 +211,11 @@ export function AuswahlView({
       bookingType:
         bookingType && bookings.includes(bookingType)
           ? bookingType
-          : (current?.bookingType ?? baustein.defaultBookingType ?? null),
+          : (current?.bookingType ??
+            (calculation.defaultBookingType &&
+            bookings.includes(calculation.defaultBookingType)
+              ? calculation.defaultBookingType
+              : baustein.defaultBookingType ?? null)),
       pricingModel:
         current?.pricingModel ??
         (baustein.pricingModelSwitch ? baustein.pricingModel : undefined),
@@ -200,8 +228,18 @@ export function AuswahlView({
 
   const groupedCatalog = useMemo(() => {
     if (!grouping) return null;
-    return groupByUntergruppe(catalog, grouping.resolve, grouping.defs);
-  }, [catalog, grouping]);
+    const groups = groupByUntergruppe(catalog, grouping.resolve, grouping.defs);
+    const query = catalogQuery.trim().toLocaleLowerCase("de-CH");
+    if (!query) return groups;
+    return groups
+      .map(({ def, products }) => ({
+        def,
+        products: products.filter((item) =>
+          item.name.toLocaleLowerCase("de-CH").includes(query),
+        ),
+      }))
+      .filter((group) => group.products.length > 0);
+  }, [catalog, grouping, catalogQuery]);
 
   const selected = allForStep
     .map((baustein) => computeLine(calculation, baustein))
@@ -278,10 +316,32 @@ export function AuswahlView({
     };
   }
 
+  const queryActive = catalogQuery.trim().length > 0;
   const list = groupedCatalog ? (
     <div className="flex flex-col gap-2">
+      <div className="relative mb-2 max-w-md">
+        <label htmlFor="katalog-suche" className="sr-only">
+          {searchLabel}
+        </label>
+        <Search
+          className="pointer-events-none absolute top-1/2 left-3 size-5 -translate-y-1/2 text-ink-muted"
+          strokeWidth={ICON_STROKE}
+          aria-hidden
+        />
+        <input
+          id="katalog-suche"
+          type="search"
+          value={catalogQuery}
+          placeholder={searchLabel}
+          onChange={(event) => setCatalogQuery(event.target.value)}
+          className="min-control w-full rounded-sm border border-line-strong bg-surface py-2 pr-3 pl-10 text-body text-ink placeholder:text-ink-muted focus-visible:outline focus-visible:outline-2 focus-visible:outline-offset-2 focus-visible:outline-violet"
+        />
+      </div>
+      {groupedCatalog.length === 0 ? (
+        <p className="text-body-sm text-ink-muted">Nichts gefunden.</p>
+      ) : null}
       {groupedCatalog.map(({ def, products }) => {
-        const open = openGroups[def.id] ?? true;
+        const open = queryActive || (openGroups[def.id] ?? true);
         const panelId = `auswahl-group-${def.id}`;
         const selectedCount = products.filter(
           (baustein) => calculation.lines[baustein.id]?.included,

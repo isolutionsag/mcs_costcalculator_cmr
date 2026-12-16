@@ -5,6 +5,10 @@ import { DesignPage } from "@/src/pages/DesignPage";
 import { EinstellungenPage } from "@/src/pages/EinstellungenPage";
 import { KalkulationDetailPage } from "@/src/pages/KalkulationDetailPage";
 import { KalkulationenPage } from "@/src/pages/KalkulationenPage";
+import { PresalesAiPage } from "@/src/pages/PresalesAiPage";
+import { PresalesFallPage } from "@/src/pages/PresalesFallPage";
+import { PresalesPage } from "@/src/pages/PresalesPage";
+import { PresalesProzessPage } from "@/src/pages/PresalesProzessPage";
 import { ProduktePage } from "@/src/pages/ProduktePage";
 import { ProduktImportPage } from "@/src/pages/ProduktImportPage";
 import { ProfilPage } from "@/src/pages/ProfilPage";
@@ -39,12 +43,48 @@ export function App() {
           }
         />
         <Route
+          path="/presales"
+          element={
+            <ShellLayout>
+              <PresalesPage />
+            </ShellLayout>
+          }
+        />
+        <Route
+          path="/presales/ai"
+          element={
+            <ShellLayout>
+              <PresalesAiPage />
+            </ShellLayout>
+          }
+        />
+        <Route
+          path="/presales/prozess"
+          element={
+            <ShellLayout>
+              <PresalesProzessPage />
+            </ShellLayout>
+          }
+        />
+        <Route
+          path="/presales/:id"
+          element={
+            <ShellLayout>
+              <PresalesFallPage />
+            </ShellLayout>
+          }
+        />
+        <Route
           path="/ai"
           element={
             <ShellLayout>
               <AiPage />
             </ShellLayout>
           }
+        />
+        <Route
+          path="/live"
+          element={<Navigate to="/ai?ansicht=gespraech" replace />}
         />
         <Route
           path="/produkte"

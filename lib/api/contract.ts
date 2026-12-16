@@ -1,5 +1,10 @@
 import type { OberflaechenProdukt, ProduktFilter } from "@/lib/data/oberflaechen-produkt";
 import type {
+  Benutzerprofil,
+  BenutzerprofilPatch,
+  StandardZahlungsmodell,
+} from "@/lib/profile/profil";
+import type {
   Baustein,
   Calculation,
   CalculationStatus,
@@ -14,6 +19,7 @@ export interface CurrentUser {
   fullName: string;
   email: string;
   objectId: string;
+  tenantId: string;
   systemUserId?: string;
 }
 
@@ -45,6 +51,9 @@ export interface CreateCalculationInput {
   type?: CalculationType;
   licenseMode?: LicenseMode;
   userCount?: number;
+  createdBy?: string;
+  defaultBookingType?: StandardZahlungsmodell;
+  hourlyRate?: number | null;
 }
 
 export interface CalculationUpdatePatch {
@@ -83,6 +92,12 @@ export class ApiError extends Error {
  */
 export interface McsApi {
   getCurrentUser(): Promise<CurrentUser>;
+  ensureBenutzerprofil(): Promise<Benutzerprofil>;
+  saveBenutzerprofil(patch: BenutzerprofilPatch): Promise<Benutzerprofil>;
+  /** Status Freigegeben. Nur Lead und Admin. */
+  approveCalculation(id: string): Promise<Calculation>;
+  /** Preisabgleich. Nur Admin. */
+  requestPreisabgleich(): Promise<void>;
 
   listSectors(): Promise<Sector[]>;
   getSector(id: string): Promise<Sector | undefined>;

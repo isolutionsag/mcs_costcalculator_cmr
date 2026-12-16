@@ -10,7 +10,7 @@ import {
   type AgentRequest,
   type Recognition,
 } from "./proposal";
-import { finishProposal } from "./azure";
+import { finishProposal } from "./finish";
 
 /** Deployment-Name auf loandelessert-3066-resource. Der Schlüssel bleibt in der Verbindung. */
 export const FOUNDRY_MODEL = "mcs-agent";
@@ -118,4 +118,14 @@ export async function proposeWithFoundry(
     `Fakten (JSON):\n${JSON.stringify(recognized)}`,
   );
   return finishProposal(mapped, recognized);
+}
+
+/** Dieselbe Foundry-Verbindung wie die Kalkulation, mit einem anderen Schema. */
+export async function completeWithFoundry<T>(
+  schema: ZodType<T>,
+  schemaName: string,
+  systemPrompt: string,
+  userContent: string,
+): Promise<T> {
+  return completeJson(await chatService(), schema, schemaName, systemPrompt, userContent);
 }

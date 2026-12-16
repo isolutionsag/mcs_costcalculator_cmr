@@ -6,6 +6,7 @@ import { agentApiPlugin } from "./server/agent-plugin.ts";
 import { importLogPlugin } from "./server/import-log-plugin.ts";
 
 export default defineConfig({
+  envPrefix: "VITE_",
   plugins: [react(), tailwindcss(), copilotManagedRuntime(), agentApiPlugin(), importLogPlugin()],
   resolve: {
     alias: {

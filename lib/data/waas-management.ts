@@ -117,7 +117,6 @@ export const waasManagementBausteine: Baustein[] = [
     herkunft: "formel",
     typ: "auswahl",
     defaultOptionId: "spoc-support",
-    defaultIncluded: true,
     auspraegungen: [
       {
         id: "user-help-desk-option",
@@ -166,7 +165,6 @@ export const waasManagementBausteine: Baustein[] = [
     herkunft: "formel",
     typ: "auswahl",
     defaultOptionId: "basic",
-    defaultIncluded: true,
     auspraegungen: [
       { id: "basic", name: "Basic", price: 0, herkunft: "formel" },
       { id: "advanced", name: "Advanced", price: null, herkunft: "formel" },

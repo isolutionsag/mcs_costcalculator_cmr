@@ -97,8 +97,8 @@ describe("Word-Vorlage", () => {
     expect(document).toContain(PAGE_SIZE);
     expect(document).toContain(PAGE_MARGIN);
     expect(document).not.toContain("{{");
+    expect(document).toContain("Erstellt von: MCS Agent");
     expect(document).not.toContain("Elbit");
-    expect(document).not.toContain("MCS Agent");
 
     const header = await zip.file("word/header1.xml")?.async("string");
     expect(header).toBeTruthy();

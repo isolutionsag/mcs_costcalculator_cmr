@@ -4,6 +4,11 @@ import {
   roundMoney,
 } from "@/lib/calc";
 import { azureConsumptionRabattProzent, lizenzrabattProzent } from "@/lib/preise";
+import {
+  catalogDiscountCeiling,
+  discountBand,
+  submitAllowed,
+} from "@/lib/profile/profil";
 import type {
   Baustein,
   Calculation,
@@ -36,6 +41,7 @@ export function isDiscountableLicense(productId: string): boolean {
   return DISCOUNTABLE_LICENSE_IDS.has(productId);
 }
 
+/** @deprecated Die Freigabe hängt an der Profilrolle, nicht am Namen. */
 export function isLicenseDiscountApprover(fullName: string): boolean {
   return fullName.trim().toLowerCase().startsWith("bernhard");
 }
@@ -107,7 +113,7 @@ export function enteredLicenseDiscount(
   return Math.min(100, value);
 }
 
-/** true = Eingabe über der Stufe und noch nicht von Bernhard freigegeben. */
+/** true = rot, oder über der grünen Stufe und noch nicht freigegeben. */
 export function licenseDiscountBlocked(
   calculation: Calculation,
   catalog: Baustein[],
@@ -117,7 +123,12 @@ export function licenseDiscountBlocked(
     licenseAnnualRevenue(calculation, catalog),
     calculation.licenseMode,
   );
-  return entered > tier && !calculation.licenseDiscountApproved;
+  const band = discountBand(
+    entered,
+    tier,
+    catalogDiscountCeiling(calculation.licenseMode),
+  );
+  return !submitAllowed(band, Boolean(calculation.licenseDiscountApproved));
 }
 
 /** Stufe, die auf alle rabattfähigen Lizenzen gilt. Keine freie Eingabe. */

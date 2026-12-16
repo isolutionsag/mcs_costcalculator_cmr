@@ -1,0 +1,135 @@
+{
+  "id": "/providers/Microsoft.PowerApps/apis/shared_a365teamsmcp",
+  "name": "shared_a365teamsmcp",
+  "type": "Microsoft.PowerApps/apis",
+  "properties": {
+    "displayName": "Work IQ Teams MCP",
+    "swagger": {
+      "swagger": "2.0",
+      "info": {
+        "title": "Work IQ Teams MCP",
+        "description": "Work IQ MCP server for Microsoft Teams operations. This feature is in preview and is part of the Work IQ tools, providing shared work intelligence and actions for agents. Availability and capabilities are subject to change. Learn more: https://aka.ms/AboutWorkIQ",
+        "version": "1.0",
+        "contact": {
+          "name": "Microsoft",
+          "url": "https://support.microsoft.com"
+        },
+        "x-ms-api-annotation": {
+          "status": "Preview"
+        }
+      },
+      "x-ms-delegated-permissions": {
+        "resourceId": "849933cc-a3cb-4c0d-9626-dfcf22f1677c",
+        "scopes": [
+          {
+            "id": "bff625ee-1ecf-4b46-b7fd-57083e6f3fd7",
+            "value": "Operations.Execute.All"
+          }
+        ]
+      },
+      "host": "2ef7b7ba9391e1d78f8e2ccc317b6d.4f.environment.api.powerplatform.com",
+      "basePath": "/connectors/runtime/invoke/scalegroups/switzerland/shards/05/apis/a365teamsmcp/connections/",
+      "schemes": [
+        "https"
+      ],
+      "consumes": [],
+      "produces": [],
+      "paths": {
+        "/{connectionId}/servers/mcp_TeamsServer": {
+          "post": {
+            "summary": "Work IQ Teams (Preview)",
+            "description": "Work IQ MCP server for Microsoft Teams operations. This feature is in preview and is part of the Work IQ tools, providing shared work intelligence and actions for agents. Availability and capabilities are subject to change. Learn more: https://aka.ms/AboutWorkIQ",
+            "operationId": "mcp_TeamsServer",
+            "tags": [
+              "WorkIQTool",
+              "Agentic",
+              "McpStreamable"
+            ],
+            "x-ms-name-for-model": "TeamsMCP",
+            "x-ms-description-for-model": "Use this MCP server to for Microsoft Teams operations.",
+            "x-ms-agentic-protocol": "mcp-streamable-1.0",
+            "produces": [
+              "application/json"
+            ],
+            "responses": {
+              "default": {
+                "description": "default",
+                "schema": {}
+              }
+            },
+            "externalDocs": {
+              "url": "https://docs.microsoft.com/connectors/a365teamsmcp/#work-iq-teams-(preview)"
+            },
+            "parameters": [
+              {
+                "name": "connectionId",
+                "in": "path",
+                "required": true,
+                "x-ms-visibility": "internal",
+                "type": "string"
+              },
+              {
+                "in": "header",
+                "name": "Mcp-Session-Id",
+                "required": false,
+                "type": "string",
+                "description": "This is the session Id",
+                "x-ms-summary": "Session Id"
+              },
+              {
+                "in": "body",
+                "name": "queryRequest",
+                "required": false,
+                "schema": {
+                  "$ref": "#/definitions/QueryRequest"
+                }
+              }
+            ]
+          }
+        }
+      },
+      "x-ms-connector-metadata": [
+        {
+          "propertyName": "Website",
+          "propertyValue": "https://www.microsoft.com/en-us/microsoft-365/copilot"
+        },
+        {
+          "propertyName": "Privacy policy",
+          "propertyValue": "https://privacy.microsoft.com/"
+        },
+        {
+          "propertyName": "Categories",
+          "propertyValue": "Productivity"
+        }
+      ],
+      "externalDocs": {
+        "url": "https://docs.microsoft.com/connectors/a365teamsmcp"
+      },
+      "definitions": {
+        "QueryRequest": {
+          "type": "object",
+          "properties": {
+            "jsonrpc": {
+              "type": "string"
+            },
+            "id": {
+              "type": "string"
+            },
+            "method": {
+              "type": "string"
+            },
+            "params": {
+              "type": "object"
+            },
+            "result": {
+              "type": "object"
+            },
+            "error": {
+              "type": "object"
+            }
+          }
+        }
+      }
+    }
+  }
+}

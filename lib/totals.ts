@@ -88,6 +88,7 @@ export function computeLine(
     status: calculation.status,
     line,
     relatedItems: related,
+    hourlyRate: calculation.hourlyRate,
   });
   const billed = applyMinimumFlat(
     baustein,

@@ -281,7 +281,14 @@ export interface Calculation {
    * 0 = kein Rabatt. Über der Stufe nur mit Freigabe einreichbar.
    */
   licenseDiscountPercent?: number | null;
-  /** true = Bernhard hat einen Rabatt über der Stufe freigegeben. */
+  /** true = Lead oder Admin hat einen Rabatt über der grünen Stufe freigegeben. */
   licenseDiscountApproved?: boolean;
+  /** Vorbelegung aus dem Benutzerprofil, vom Benutzer in der neuen Kalkulation änderbar. */
+  defaultBookingType?:
+    | "jaehrlichVorauszahlung"
+    | "jaehrlichVerpflichtung"
+    | "monatlichVerpflichtung";
+  /** Stundensatz aus dem Profil. Gilt für Zeilen «pro Stunde», solange kein Snapshot liegt. */
+  hourlyRate?: number | null;
   lines: Record<string, LineState>;
 }

@@ -11,8 +11,6 @@ import { SummaryView } from "@/components/kalkulation/summary-view";
 import {
   Button,
   ExportMenu,
-  NumberInput,
-  SegmentedControl,
   Status,
   Stepper,
   TableSkeleton,
@@ -20,21 +18,15 @@ import {
 import {
   ApiError,
   getApi,
-  getBaustein,
   requestedDataSource,
   getSector,
   getStep,
-  listBausteineForStep,
   listSteps,
 } from "@/lib/api";
-import { hasNpoBookingPrice, isPerUserBaustein } from "@/lib/calc";
-import type {
-  Calculation,
-  LicenseMode,
-  LineState,
-} from "@/lib/data/types";
+import type { Calculation, LineState } from "@/lib/data/types";
 import { exportAndDownload } from "@/lib/export/run-export";
 import { formatChf } from "@/lib/format";
+import { showsApprovals, type Rolle } from "@/lib/profile/profil";
 import { useAutosave } from "@/lib/hooks/use-autosave";
 import {
   hasOneTimeSelection,
@@ -63,6 +55,7 @@ export function KalkulationDetailPage({
   const [error, setError] = useState<string | null>(null);
   const [banner, setBanner] = useState<string | null>(null);
   const [exporting, setExporting] = useState<string | null>(null);
+  const [role, setRole] = useState<Rolle | null>(null);
 
   const steps = listSteps();
   const stepNumber = Math.min(
@@ -71,13 +64,10 @@ export function KalkulationDetailPage({
   );
   const step = getStep(stepNumber) ?? steps[0];
   const readonly = calculation?.status !== "entwurf";
-  const {
-    status,
-    queueLine,
-    queueLicenseMode,
-    queueUserCount,
-    saveNow,
-  } = useAutosave(calculation, Boolean(readonly));
+  const { status, queueLine, saveNow } = useAutosave(
+    calculation,
+    Boolean(readonly),
+  );
 
   const [addonTab, setAddonTab] = useState(step.tabs?.[0]?.id ?? "security");
 
@@ -89,9 +79,15 @@ export function KalkulationDetailPage({
       if (requestedDataSource(import.meta.env.VITE_DATA_SOURCE) === "platform") {
         await api.listBausteine();
       }
+      const profil = await api.ensureBenutzerprofil().catch(() => null);
+      if (profil) setRole(profil.rolle);
       const item = await api.getCalculation(id);
-      if (item) setCalculation(item);
-      else {
+      if (item) {
+        setCalculation({
+          ...item,
+          defaultBookingType: item.defaultBookingType ?? profil?.standardZahlungsmodell,
+        });
+      } else {
         setCalculation(null);
         setError("Kalkulation nicht gefunden");
       }
@@ -138,61 +134,6 @@ export function KalkulationDetailPage({
     [queueLine],
   );
 
-  const setUserCount = useCallback(
-    (raw: number) => {
-      const nextCount = Math.max(1, Math.floor(raw) || 1);
-      setCalculation((current) => {
-        if (!current || current.status !== "entwurf") return current;
-        const previous = Math.max(1, current.userCount ?? 1);
-        if (nextCount === previous) return current;
-        const lines = { ...current.lines };
-        for (const [id, line] of Object.entries(lines)) {
-          if (!line.included || line.quantity !== previous) continue;
-          const baustein = getBaustein(id);
-          if (
-            !baustein ||
-            !isPerUserBaustein(baustein, line.pricingModel)
-          ) {
-            continue;
-          }
-          const nextLine = { ...line, quantity: nextCount };
-          lines[id] = nextLine;
-          queueLine(id, nextLine);
-        }
-        queueUserCount(nextCount);
-        return { ...current, userCount: nextCount, lines };
-      });
-    },
-    [queueLine, queueUserCount],
-  );
-
-  const patchLicenseMode = useCallback(
-    (mode: LicenseMode) => {
-      setCalculation((current) => {
-        if (!current || current.status !== "entwurf") return current;
-        const lines = { ...current.lines };
-        if (mode === "npo") {
-          const licenseStep = listSteps().find((item) => item.hasProfitNpoSwitch);
-          if (licenseStep) {
-            for (const baustein of listBausteineForStep(licenseStep)) {
-              const line = lines[baustein.id];
-              const hasNpo =
-                hasNpoBookingPrice(baustein) || baustein.priceNpo != null;
-              if (line?.included && !hasNpo) {
-                const nextLine = { ...line, included: false };
-                lines[baustein.id] = nextLine;
-                queueLine(baustein.id, nextLine);
-              }
-            }
-          }
-        }
-        queueLicenseMode(mode);
-        return { ...current, licenseMode: mode, lines };
-      });
-    },
-    [queueLicenseMode, queueLine],
-  );
-
   const sectorLabel = useMemo(() => {
     if (step.sectorId === "alle") return "Alle";
     return getSector(step.sectorId)?.name ?? step.sectorId;
@@ -215,6 +156,18 @@ export function KalkulationDetailPage({
     navigate(`/kalkulation/${id}?schritt=${nummer}`);
   }
 
+  async function withAuthor(source: Calculation): Promise<Calculation> {
+    try {
+      const profil = await getApi().ensureBenutzerprofil();
+      if (profil.anzeigename.trim()) {
+        return { ...source, createdBy: profil.anzeigename.trim() };
+      }
+    } catch (err) {
+      console.error(err);
+    }
+    return source;
+  }
+
   async function handleExport(kind: "docx" | "xlsx" | "pdf") {
     if (!calculation || exporting) return;
     setExporting(kind);
@@ -224,9 +177,9 @@ export function KalkulationDetailPage({
         await saveNow();
         const refreshed = await getApi().getCalculation(calculation.id);
         if (refreshed) setCalculation(refreshed);
-        await exportAndDownload(refreshed ?? calculation, kind);
+        await exportAndDownload(await withAuthor(refreshed ?? calculation), kind);
       } else {
-        await exportAndDownload(calculation, kind);
+        await exportAndDownload(await withAuthor(calculation), kind);
       }
       setBanner(
         kind === "docx"
@@ -284,7 +237,7 @@ export function KalkulationDetailPage({
           Zurück zur Liste
         </Link>
 
-        <div className="mt-4 flex flex-wrap items-start justify-between gap-4">
+        <div className="mt-4 flex flex-wrap items-end justify-between gap-4">
           <div>
             <h1 className="text-title text-ink">{calculation.name}</h1>
             <p className="mt-1 text-body text-ink-muted">
@@ -294,39 +247,32 @@ export function KalkulationDetailPage({
                 : ""}
             </p>
           </div>
-          <div className="flex flex-wrap items-end gap-3">
-            <div className="flex items-end gap-2">
-              <label
-                htmlFor="user-count"
-                className="pb-2 text-caption text-ink-muted"
-              >
-                User
-              </label>
-              <NumberInput
-                id="user-count"
-                className="w-20"
-                min={1}
-                step={1}
-                disabled={readonly}
-                aria-label="Anzahl User"
-                value={calculation.userCount ?? 1}
-                onChange={(event) => setUserCount(Number(event.target.value))}
-              />
-            </div>
-            <SegmentedControl
-              size="sm"
-              disabled={readonly}
-              ariaLabel="Lizenzmodell"
-              value={calculation.licenseMode}
-              onChange={patchLicenseMode}
-              options={[
-                { value: "profit", label: "Kommerziell" },
-                { value: "npo", label: "NPO" },
-              ]}
-            />
-          </div>
           <div className="flex flex-col items-end gap-2">
             <Status variant={calculation.status} />
+            {calculation.status === "in-pruefung" && role && showsApprovals(role) ? (
+              <Button
+                type="button"
+                variant="primary"
+                onClick={() => {
+                  void (async () => {
+                    try {
+                      const approved = await getApi().approveCalculation(calculation.id);
+                      setCalculation(approved);
+                      setBanner("Kalkulation freigegeben.");
+                    } catch (err) {
+                      console.error(err);
+                      setBanner(
+                        err instanceof ApiError
+                          ? err.message
+                          : "Freigabe fehlgeschlagen. Erneut versuchen",
+                      );
+                    }
+                  })();
+                }}
+              >
+                Freigeben
+              </Button>
+            ) : null}
             <p className="text-caption text-ink-muted" aria-live="polite">
               {status === "saving"
                 ? "Speichern…"

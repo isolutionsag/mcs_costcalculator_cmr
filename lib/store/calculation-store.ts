@@ -29,8 +29,6 @@ export interface AiSession {
 export interface AppSettings {
   language: "de";
   showDiscountByDefault: boolean;
-  /** Name im Word-Export, Zeile «Erstellt von». */
-  authorName: string;
 }
 
 interface CalculationStore {
@@ -60,7 +58,6 @@ interface CalculationStore {
   setHighlights: (ids: string[]) => void;
   clearHighlights: () => void;
   setShowDiscountByDefault: (value: boolean) => void;
-  setAuthorName: (value: string) => void;
 }
 
 const defaultAi: AiSession = {
@@ -74,7 +71,6 @@ const defaultAi: AiSession = {
 const defaultSettings: AppSettings = {
   language: "de",
   showDiscountByDefault: true,
-  authorName: "",
 };
 
 export const useCalculationStore = create<CalculationStore>()(
@@ -198,11 +194,6 @@ export const useCalculationStore = create<CalculationStore>()(
           settings: { ...state.settings, showDiscountByDefault: value },
         }));
       },
-      setAuthorName: (value) => {
-        set((state) => ({
-          settings: { ...state.settings, authorName: value },
-        }));
-      },
     }),
     {
       name: "mcs-calculations-v02",
@@ -220,7 +211,12 @@ export const useCalculationStore = create<CalculationStore>()(
             messages: stored?.ai?.messages ?? [],
             highlightedBausteinIds: stored?.ai?.highlightedBausteinIds ?? [],
           },
-          settings: { ...defaultSettings, ...stored?.settings },
+          settings: {
+            language: "de",
+            showDiscountByDefault:
+              stored?.settings?.showDiscountByDefault ??
+              defaultSettings.showDiscountByDefault,
+          },
         };
       },
       partialize: (state) => ({

@@ -215,16 +215,21 @@ function isText(value: string | undefined): value is string {
   return typeof value === "string" && value.length > 0;
 }
 
-async function main(): Promise<void> {
+export async function runStoredPreisabgleich(): Promise<SyncResult> {
   loadEnvFiles();
   const config = readMarketplaceConfig();
   const client = createMarketplaceClient({ config });
-  const result = await syncPrices({
+  return syncPrices({
     client,
     store: new FilePriceStore(),
     mappings: await readMappings(),
     marketplaceId: config.marketplaceId,
   });
+}
+
+async function main(): Promise<void> {
+  const result = await runStoredPreisabgleich();
+  const config = readMarketplaceConfig();
   console.log(
     [
       `updated ${result.updated.length}`,

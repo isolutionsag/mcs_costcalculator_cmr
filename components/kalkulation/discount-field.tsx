@@ -63,7 +63,7 @@ export function DiscountField({
           const next = Number(raw);
           if (Number.isNaN(next)) return;
           if (next > max) {
-            setError(`Maximal ${max} % Rabatt`);
+            setError(`Rot, maximal ${max} %. Für alle gesperrt.`);
             onChange(max);
             return;
           }

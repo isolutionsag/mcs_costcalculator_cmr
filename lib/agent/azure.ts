@@ -2,6 +2,8 @@ import { AzureOpenAI } from "openai";
 import { zodResponseFormat } from "openai/helpers/zod";
 import type { ZodType } from "zod";
 import { buildAgentSystemPrompt, buildRecognitionPrompt } from "./catalog";
+import { chatDeploymentName, normalizeAzureEndpoint } from "./endpoint";
+import { finishProposal } from "./finish";
 import { correctRecognition } from "./hearing";
 import {
   agentProposalSchema,
@@ -11,30 +13,13 @@ import {
   type AgentRequest,
   type Recognition,
 } from "./proposal";
-import {
-  applyIncidentFacts,
-  declinesOwnership,
-  describeResult,
-  ensureWanted,
-  excludeNotFromUs,
-  keepMentioned,
-  openTopics,
-  sanitizeAgentProposal,
-  unmatchedWants,
-} from "./validate";
+
+export { finishProposal };
 
 function requireEnv(name: string): string {
   const value = process.env[name];
   if (!value) throw new Error(`missing_env:${name}`);
   return value;
-}
-
-function normalizeAzureEndpoint(raw: string): string {
-  return raw
-    .trim()
-    .replace(/\/$/, "")
-    .replace(/\/openai\/v1$/i, "")
-    .replace(/\/openai$/i, "");
 }
 
 export type AgentTrace = {
@@ -53,43 +38,6 @@ function azureClient(): AzureOpenAI {
   });
 }
 
-/** Dieselbe Nachbearbeitung wie im produktiven Aufruf. */
-export function finishProposal(
-  mapped: AgentProposal,
-  recognized: Recognition,
-): AgentProposal {
-  const mentioned = keepMentioned(mapped, recognized.wants);
-  const excluded = excludeNotFromUs(mentioned, recognized.notFromUs);
-  const wanted = ensureWanted(
-    excluded.proposal,
-    recognized.wants,
-    recognized.notFromUs,
-  );
-  const clean = sanitizeAgentProposal(wanted);
-  const incidentDeclined = [
-    ...recognized.incidentDeclined,
-    ...recognized.notFromUs.filter((entry) => !declinesOwnership(entry)),
-  ];
-  const withIncident = applyIncidentFacts(
-    clean.proposal,
-    recognized.incidentWants,
-    incidentDeclined,
-  );
-  const missing = openTopics(
-    [
-      ...withIncident.missing,
-      ...recognized.unclear,
-      ...unmatchedWants(recognized.wants, withIncident.changes),
-    ],
-    withIncident.changes,
-  ).filter((item, index, all) => item && all.indexOf(item) === index);
-  const proposal = { ...withIncident, missing, userCount: recognized.userCount };
-  return {
-    ...proposal,
-    reply: describeResult(proposal, [...excluded.notes, ...clean.notes]),
-  };
-}
-
 export async function proposeWithAzure(
   input: AgentRequest,
 ): Promise<AgentProposal> {
@@ -106,7 +54,7 @@ export async function proposeWithAzureTrace(
   if (!instruction && !transcript) throw new Error("empty_request");
 
   const client = azureClient();
-  const deployment = requireEnv("AZURE_OPENAI_DEPLOYMENT");
+  const deployment = chatDeploymentName();
   const userParts: string[] = [];
   if (transcript) userParts.push(`Transkript:\n${transcript}`);
   if (instruction) userParts.push(`Anweisung:\n${instruction}`);
@@ -135,7 +83,7 @@ export async function mapFactsWithAzure(
   facts: Recognition,
 ): Promise<AgentTrace> {
   const client = azureClient();
-  const deployment = requireEnv("AZURE_OPENAI_DEPLOYMENT");
+  const deployment = chatDeploymentName();
   const mapped = await mapFacts(client, deployment, facts);
   return {
     recognized: facts,
@@ -181,4 +129,21 @@ async function completeJson<T>(
   const content = completion.choices[0]?.message?.content;
   if (!content) throw new Error("empty_completion");
   return schema.parse(JSON.parse(content)) as T;
+}
+
+/** Dieselbe Azure-Verbindung wie die Kalkulation, mit einem anderen Schema. */
+export async function completeWithAzure<T>(
+  schema: ZodType<T>,
+  schemaName: string,
+  systemPrompt: string,
+  userContent: string,
+): Promise<T> {
+  return completeJson(
+    azureClient(),
+    chatDeploymentName(),
+    schema,
+    schemaName,
+    systemPrompt,
+    userContent,
+  );
 }

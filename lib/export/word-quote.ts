@@ -33,6 +33,7 @@ export interface WordPrices {
   blocks: WordPriceBlock[];
   total: string;
   totalAmount: number | null;
+  createdBy: string;
 }
 
 export function priceBlockOf(baustein: Baustein): PriceBlockId | "licenses" {
@@ -145,5 +146,6 @@ export function buildWordPrices(calculation: Calculation): WordPrices {
     blocks,
     total: totalAmount == null ? "TBD" : formatAmount(totalAmount),
     totalAmount,
+    createdBy: calculation.createdBy.trim(),
   };
 }

@@ -1,4 +1,4 @@
-import { useState } from "react";
+import { useEffect, useState } from "react";
 import {
   Button,
   Dialog,
@@ -13,6 +13,7 @@ import { ApiError, getApi } from "@/lib/api";
 import { CRM_DATAVERSE_ENVIRONMENT_ID } from "@/lib/data/crm";
 import type { CrmCustomer } from "@/lib/data/repository";
 import type { LicenseMode } from "@/lib/data/types";
+import type { StandardZahlungsmodell } from "@/lib/profile/profil";
 
 const crmBereit = CRM_DATAVERSE_ENVIRONMENT_ID.trim().length > 0;
 
@@ -28,6 +29,7 @@ export function NewCalculationDialog({
   const [contactPerson, setContactPerson] = useState("");
   const [userCount, setUserCount] = useState("1");
   const [licenseMode, setLicenseMode] = useState<LicenseMode>("profit");
+  const [booking, setBooking] = useState<StandardZahlungsmodell>("jaehrlichVorauszahlung");
   const [errors, setErrors] = useState<{ name?: string; customer?: string }>(
     {},
   );
@@ -41,9 +43,23 @@ export function NewCalculationDialog({
     setContactPerson("");
     setUserCount("1");
     setLicenseMode("profit");
+    setBooking("jaehrlichVorauszahlung");
     setErrors({});
     setFormError(null);
   }
+
+  useEffect(() => {
+    if (!open) return;
+    void getApi()
+      .ensureBenutzerprofil()
+      .then((profil) => {
+        setLicenseMode(profil.standardKundentyp);
+        setBooking(profil.standardZahlungsmodell);
+      })
+      .catch((error: unknown) => {
+        console.error(error);
+      });
+  }, [open]);
 
   async function handleCreate() {
     const nextErrors: { name?: string; customer?: string } = {};
@@ -64,6 +80,7 @@ export function NewCalculationDialog({
         ...(chosenId ? { crmId: chosenId } : {}),
         contactPerson,
         licenseMode,
+        defaultBookingType: booking,
         userCount: parsedUsers,
       });
       setOpen(false);
@@ -94,7 +111,7 @@ export function NewCalculationDialog({
       </DialogTrigger>
       <DialogContent
         title="Neue Kalkulation"
-        description="Name, Kunde, Ansprechperson, User und Modell."
+        description="Name, Kunde, Ansprechperson und User."
       >
         <div className="flex flex-col gap-4">
           <TextField

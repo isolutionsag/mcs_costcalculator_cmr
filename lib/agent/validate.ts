@@ -302,6 +302,75 @@ export function ensureWanted(
   return { ...proposal, changes: [...proposal.changes, ...extra] };
 }
 
+/**
+ * Mehrdeutige Wünsche werden nicht in die Kalkulation geschrieben.
+ * Die Auswahl bleibt eine Frage an den Kunden.
+ */
+export function holdAmbiguous(
+  proposal: AgentProposal,
+  wants: string[],
+): { proposal: AgentProposal; questions: string[]; wants: string[] } {
+  const hitsOf = (want: string) => {
+    if (negatesProduct(want)) return [];
+    return agentBausteine().filter(
+      (baustein) =>
+        mentions(want.toLowerCase(), baustein.id) &&
+        !runsItThemselves(want, baustein.id),
+    );
+  };
+
+  const uniqueIds = new Set<string>();
+  const ambiguous: { want: string; ids: string[] }[] = [];
+  for (const want of wants) {
+    const hits = hitsOf(want);
+    if (hits.length === 0) continue;
+    if (hits.length === 1) {
+      uniqueIds.add(hits[0].id);
+      continue;
+    }
+    const text = want.toLowerCase();
+    const named = hits.filter((baustein) => {
+      if (text.includes(baustein.name.toLowerCase())) return true;
+      return aliasesFor(baustein.id).some(
+        (alias) => alias.length >= 4 && text.includes(alias.toLowerCase()),
+      );
+    });
+    if (named.length === 1) {
+      uniqueIds.add(named[0].id);
+      continue;
+    }
+    ambiguous.push({ want, ids: hits.map((item) => item.id) });
+  }
+
+  const drop = new Set<string>();
+  const questions: string[] = [];
+  const questioned: string[] = [];
+  for (const item of ambiguous) {
+    const removable = item.ids.filter((id) => !uniqueIds.has(id));
+    if (removable.length === 0 || questioned.includes(item.want)) continue;
+    questioned.push(item.want);
+    for (const change of proposal.changes) {
+      if (change.included && removable.includes(change.id)) drop.add(change.id);
+    }
+    questions.push(`Welche Variante ist gemeint: ${item.want}?`);
+  }
+
+  if (drop.size === 0 && questions.length === 0) {
+    return { proposal, questions: [], wants: [] };
+  }
+
+  return {
+    proposal: {
+      ...proposal,
+      changes: proposal.changes.filter(
+        (change) => !change.included || !drop.has(change.id),
+      ),
+    },
+    questions,
+    wants: questioned,
+  };
+}
+
 /** Behält nur Zeilen, deren Name oder Alias in den Wünschen vorkommt. */
 export function keepMentioned(
   proposal: AgentProposal,

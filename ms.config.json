@@ -23,7 +23,8 @@
         "mcs_preishistorie",
         "mcs_marketplacezuordnung",
         "account",
-        "opportunity"
+        "opportunity",
+        "mcs_benutzerprofil"
       ],
       "authenticationType": "Oauth",
       "dataSets": {
@@ -43,6 +44,9 @@
             },
             "mcs_marketplacezuordnung": {
               "tableName": "mcs_marketplacezuordnungs"
+            },
+            "mcs_benutzerprofil": {
+              "tableName": "mcs_benutzerprofils"
             }
           }
         },
@@ -63,6 +67,31 @@
       "displayName": "Azure AI Foundry Inference",
       "dataSources": [
         "azureaifoundryinference"
+      ],
+      "dataSets": {}
+    },
+    "6d69c11e-d210-4f89-ab86-b8cf4c778c19": {
+      "id": "/providers/Microsoft.PowerApps/apis/shared_a365teamsmcp",
+      "displayName": "Work IQ Teams MCP",
+      "dataSources": [
+        "a365teamsmcp"
+      ],
+      "authenticationType": "certOauth",
+      "dataSets": {}
+    },
+    "f5dfd4c3-82bc-4c24-adc9-aa9f3050e665": {
+      "id": "/providers/Microsoft.PowerApps/apis/shared_workiqmcp",
+      "displayName": "Work IQ MCP",
+      "dataSources": [
+        "workiqmcp"
+      ],
+      "dataSets": {}
+    },
+    "6fa0768c-9094-44a6-bef8-927413e0f275": {
+      "id": "/providers/Microsoft.PowerApps/apis/shared_onedriveforbusiness",
+      "displayName": "OneDrive for Business",
+      "dataSources": [
+        "onedriveforbusiness"
       ],
       "dataSets": {}
     }

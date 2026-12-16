@@ -10,7 +10,15 @@ import type {
   StepDefinition,
 } from "@/lib/data/types";
 import { createDefaultLines } from "@/lib/defaults";
-import { isLicenseDiscountApprover } from "@/lib/data/lizenz-rabatt";
+import { assertCanSubmit, assertDiscountApproval } from "@/lib/profile/gates";
+import {
+  applyProfilePatch,
+  defaultsForNewCalculation,
+  ensureProfile,
+  showsApprovals,
+  canPreisabgleich,
+  type Benutzerprofil,
+} from "@/lib/profile/profil";
 import {
   ApiError,
   assertEditable,
@@ -62,12 +70,26 @@ function saveCalculations(items: Calculation[]): void {
   localStorage.setItem(STORAGE_KEY, JSON.stringify(items));
 }
 
+let profiles: Benutzerprofil[] = [];
+
+function findProfile(objectId: string): Benutzerprofil | null {
+  return profiles.find((item) => item.entraObjectId === objectId) ?? null;
+}
+
 /** Test-Hilfe: Speicher zurücksetzen. */
 export function resetMockCalculations(): void {
   memoryStore = null;
+  profiles = [];
   if (typeof localStorage !== "undefined") {
     localStorage.removeItem(STORAGE_KEY);
   }
+}
+
+/** Test-Hilfe: Profil der Mock-Benutzerin überschreiben. */
+export function setMockProfileForTests(profile: Benutzerprofil): void {
+  const index = profiles.findIndex((item) => item.entraObjectId === profile.entraObjectId);
+  if (index < 0) profiles.push(profile);
+  else profiles[index] = profile;
 }
 
 function filterAndSort(
@@ -107,8 +129,35 @@ export const mockApi: McsApi = {
       fullName: "Loan Delessert",
       email: "loan.delessert@isolutions.ch",
       objectId: "mock-object-id",
+      tenantId: "mock-tenant",
       systemUserId: "mock-system-user-id",
     };
+  },
+
+  async ensureBenutzerprofil() {
+    const user = await this.getCurrentUser();
+    const decision = ensureProfile(findProfile(user.objectId), {
+      fullName: user.fullName,
+      objectId: user.objectId,
+    });
+    if (!decision.created && decision.profile.id) return decision.profile;
+    const created = {
+      ...decision.profile,
+      id: `profil-${profiles.length + 1}`,
+    };
+    profiles.push(created);
+    return created;
+  },
+
+  async saveBenutzerprofil(patch) {
+    const current = await this.ensureBenutzerprofil();
+    const next = applyProfilePatch(current, patch);
+    if (!next.ok) {
+      throw new ApiError("Nur Admin kann die Rolle ändern.", "forbidden");
+    }
+    const index = profiles.findIndex((item) => item.id === current.id);
+    profiles[index] = next.profile;
+    return next.profile;
   },
 
   async listSectors(): Promise<Sector[]> {
@@ -172,6 +221,7 @@ export const mockApi: McsApi = {
   },
 
   async createCalculation(input: CreateCalculationInput) {
+    const defaults = defaultsForNewCalculation(await this.ensureBenutzerprofil());
     const calculation: Calculation = {
       id:
         typeof crypto !== "undefined" && "randomUUID" in crypto
@@ -183,9 +233,10 @@ export const mockApi: McsApi = {
       contactPerson: input.contactPerson.trim(),
       type: input.type ?? "Managed Services",
       status: "entwurf",
-      createdBy: "Loan Delessert",
+      createdBy: input.createdBy?.trim() || defaults.createdBy,
       createdAt: new Date().toISOString(),
-      licenseMode: input.licenseMode ?? "profit",
+      licenseMode: input.licenseMode ?? defaults.licenseMode,
+      defaultBookingType: input.defaultBookingType ?? defaults.defaultBookingType,
       userCount: Math.max(1, input.userCount ?? 1),
       lines: createDefaultLines(),
     };
@@ -201,13 +252,12 @@ export const mockApi: McsApi = {
     if (index < 0) throw new ApiError("Kalkulation nicht gefunden.", "not-found");
     assertEditable(all[index]);
     if (patch.licenseDiscountApproved === true) {
-      const user = await this.getCurrentUser();
-      if (!isLicenseDiscountApprover(user.fullName)) {
-        throw new ApiError(
-          "Nur Bernhard kann diesen Rabatt freigeben.",
-          "forbidden",
-        );
-      }
+      const profil = await this.ensureBenutzerprofil();
+      assertDiscountApproval(
+        profil.rolle,
+        { ...all[index], licenseDiscountPercent: patch.licenseDiscountPercent ?? all[index].licenseDiscountPercent },
+        bausteine,
+      );
     }
     all[index] = { ...all[index], ...patch };
     saveCalculations(all);
@@ -245,6 +295,7 @@ export const mockApi: McsApi = {
     if (index < 0) throw new ApiError("Kalkulation nicht gefunden.", "not-found");
     assertEditable(all[index]);
     const current = all[index];
+    assertCanSubmit(current, bausteine);
     const nextLines = { ...current.lines };
     for (const baustein of bausteine) {
       const line = nextLines[baustein.id];
@@ -252,7 +303,10 @@ export const mockApi: McsApi = {
       nextLines[baustein.id] = {
         ...line,
         pricingModel: line.pricingModel ?? baustein.pricingModel,
-        priceSnapshot: baustein.price,
+        priceSnapshot:
+          current.hourlyRate != null && /stunde|hour/i.test(baustein.unitLabel)
+            ? current.hourlyRate
+            : baustein.price,
         priceSnapshotNpo: baustein.priceNpo ?? null,
         flatPriceSnapshot: baustein.flatPrice ?? null,
       };
@@ -264,6 +318,29 @@ export const mockApi: McsApi = {
     };
     saveCalculations(all);
     return structuredClone(all[index]);
+  },
+
+  async approveCalculation(id: string) {
+    const profil = await this.ensureBenutzerprofil();
+    if (!showsApprovals(profil.rolle)) {
+      throw new ApiError("Nur Lead oder Admin kann freigeben.", "forbidden");
+    }
+    const all = loadCalculations();
+    const index = all.findIndex((item) => item.id === id);
+    if (index < 0) throw new ApiError("Kalkulation nicht gefunden.", "not-found");
+    if (all[index].status !== "in-pruefung") {
+      throw new ApiError("Nur Kalkulationen in Prüfung können freigegeben werden.", "validation");
+    }
+    all[index] = { ...all[index], status: "fertig" };
+    saveCalculations(all);
+    return structuredClone(all[index]);
+  },
+
+  async requestPreisabgleich() {
+    const profil = await this.ensureBenutzerprofil();
+    if (!canPreisabgleich(profil.rolle)) {
+      throw new ApiError("Nur Admin kann den Preisabgleich auslösen.", "forbidden");
+    }
   },
 
   async listProducts(filters = {}) {

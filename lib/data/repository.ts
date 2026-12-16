@@ -36,6 +36,13 @@ function readDataSource(): string | undefined {
   }
 }
 
+/** CRM-Lesen ist an, wenn die App im Host läuft oder VITE_DATA_SOURCE genau `platform` ist. */
+export function readsCrm(
+  source: string | undefined | null = readDataSource(),
+): boolean {
+  return useCrm(source);
+}
+
 /** CRM-account nur, wenn die Variable genau `platform` ist. `dataverse` bleibt der Kalkulationsschalter. */
 export function customersUsePlatform(
   value: string | undefined | null = readDataSource(),
